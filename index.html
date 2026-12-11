@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reading - LumenHist Academy</title>
+<title>Reading</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -84,6 +84,12 @@
   .solve-actions .btn { width: 100%; }
   .empty { padding: 20px 18px; border: 2px dashed var(--ink); border-radius: 16px; background: var(--white); color: var(--ink-soft); }
   .empty strong { display: block; color: var(--ink); margin-bottom: 2px; }
+  .saran { display: grid; gap: 10px; background: var(--white); border: 2px solid var(--ink); border-radius: 16px; padding: 16px; box-shadow: 3px 3px 0 var(--ink); }
+  .saran h2 { font-size: 1.2rem; font-weight: 700; }
+  .saran p { color: var(--ink-soft); font-size: .9rem; }
+  .saran textarea { width: 100%; min-height: 96px; resize: vertical; font: 400 1rem var(--font-body); color: var(--ink); background: var(--paper); border: 2px solid var(--ink); border-radius: 12px; padding: 10px 12px; }
+  .saran-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .saran-bar .read-note { margin: 0; }
   .foot { margin-top: 30px; font-size: .86rem; color: var(--ink-soft); display: grid; gap: 6px; }
 
   @media (min-width: 900px) { body { font-size: 17px; } .main { padding-top: 36px; } .reads { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -113,6 +119,15 @@
       <p class="read-note" id="bc-note" hidden>Artikel lama hanya tersedia dari Mongabay Indonesia.</p>
     </div>
     <ul class="reads" id="reads"></ul>
+    <section class="saran" aria-labelledby="saran-h">
+      <h2 id="saran-h">Kritik dan saran</h2>
+      <p>Tulis pesanmu, lalu tekan kirim. X akan terbuka ke pesan pribadi (DM) untuk @Alfarr256 dengan isi yang sudah terisi. Kamu perlu akun X, dan pesan baru terkirim setelah kamu menekan kirim di sana.</p>
+      <textarea id="saran-teks" maxlength="250" placeholder="Tulis kritik atau saran di sini..." aria-label="Kritik dan saran"></textarea>
+      <div class="saran-bar">
+        <span class="read-note" id="saran-hitung">0/250</span>
+        <button class="btn btn-main" type="button" id="saran-kirim">Kirim lewat X</button>
+      </div>
+    </section>
     <div class="foot">
       <p id="bc-update"></p>
       <p>Riwayat artikel yang sudah dibaca hanya tersimpan di perangkat ini. <button class="linklike" type="button" id="reset-dibaca">Kosongkan riwayat</button></p>
@@ -317,6 +332,22 @@
   document.getElementById("reset-dibaca").addEventListener("click", function () {
     if (!window.confirm("Kosongkan riwayat artikel yang sudah dibaca di perangkat ini?")) return;
     DIBACA = {}; simpanSet("lh-dibaca", "{}"); renderReading();
+  });
+
+  // ---------- kritik dan saran: membuka X dengan pesan terisi ----------
+  var saranTeks = document.getElementById("saran-teks");
+  saranTeks.addEventListener("input", function () {
+    document.getElementById("saran-hitung").textContent = saranTeks.value.length + "/250";
+  });
+  // ID numerik akun X (bukan @username). Ganti GANTI_ID_X dengan angka ID akunmu.
+  var X_ID = "1972625505812987904";
+  document.getElementById("saran-kirim").addEventListener("click", function () {
+    var t = saranTeks.value.trim();
+    if (!t) { saranTeks.focus(); return; }
+    var url = /^\d+$/.test(X_ID)
+      ? "https://x.com/messages/compose?recipient_id=" + X_ID + "&text=" + encodeURIComponent(t)
+      : "https://x.com/Alfarr256"; // cadangan bila ID belum diisi
+    window.open(url, "_blank", "noopener,noreferrer");
   });
 
   // ---------- perpindahan tampilan berdasarkan #hash ----------
