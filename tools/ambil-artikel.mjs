@@ -147,7 +147,7 @@ const ambilWp = (host, periode) => sekali("wp " + host + periode, async () => {
   const HARI = 86400000, now = Date.now();
   const sesudah = new Date(now - periode * 30 * HARI).toISOString().slice(0, 19);
   const sebelum = new Date(now - (periode - 1) * 30 * HARI).toISOString().slice(0, 19);
-  const api = host + "/wp-json/wp/v2/posts?per_page=100&orderby=date&order=desc&_fields=date_gmt,link,title,excerpt&after=" + sesudah + "&before=" + sebelum;
+  const api = host + "/wp-json/wp/v2/posts?per_page=100&orderby=date&order=desc&_fields=date_gmt,link,title,excerpt,content&after=" + sesudah + "&before=" + sebelum;
   const r = await fetch(api, { headers: { "user-agent": UA_FEED, accept: "application/json" }, signal: AbortSignal.timeout(20000) });
   if (!r.ok) throw new Error("status " + r.status);
   const d = await r.json();
@@ -169,6 +169,7 @@ async function ambilArsip(sumber, periode) {
       id: idDari(link || ""), judul: bersih(p.title && p.title.rendered), link,
       ringkasan: bersih(p.excerpt && p.excerpt.rendered).slice(0, 400),
       tanggal: p.date_gmt ? p.date_gmt + "Z" : null, sumber: sumber.name, sub: sumber.sub || null, periode,
+      _isi: sumber.teks ? ekstrak(String((p.content && p.content.rendered) || "")).join("\n\n") : "",
     };
   }).filter((a) => a.judul && /^https?:\/\//i.test(a.link || ""));
   return { ok: true, items: saringItems(items, sumber) };
@@ -240,7 +241,7 @@ async function tulisJika(path, artikel, ekstra) {
   await writeFile(path, JSON.stringify(Object.assign({ diperbarui: new Date().toISOString() }, ekstra, { articles: artikel })));
   return true;
 }
-const bersihkanInternal = (a) => { const { _teks, ...rest } = a; return rest; };
+const bersihkanInternal = (a) => { const { _teks, _isi, ...rest } = a; return rest; };
 
 async function main() {
   await mkdir(`${DATA}/artikel`, { recursive: true });
@@ -261,32 +262,11 @@ async function main() {
     daftar[lang + "-" + kat] = arts.slice(0, 60);
   }
 
-  // 2) teks lengkap (hanya sumber bertanda teks: true)
-  const butuh = new Map();
-  Object.values(daftar).flat().forEach((a) => { if (a._teks) butuh.set(a.id, a); });
-  const ada = new Set((await readdir(`${DATA}/teks`)).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)));
-  const kosong = new Set(((await bacaJson(`${DATA}/teks-kosong.json`)) || []));
-  const antri = [...butuh.values()].filter((a) => !ada.has(a.id) && !kosong.has(a.id));
-  console.log("teks:", butuh.size, "artikel bersumber terbuka,", antri.length, "perlu diambil");
-  await pool(antri, 5, async (a) => {
-    const h = await simpanTeks(a);
-    if (h === "ok") ada.add(a.id); else if (h === "kosong") kosong.add(a.id);
-  });
-  // buang teks yang artikelnya sudah tidak ada di daftar
-  for (const id of ada) if (!butuh.has(id)) { await rm(`${DATA}/teks/${id}.json`, { force: true }); ada.delete(id); }
-  const kosongBaru = [...kosong].filter((id) => butuh.has(id));
-  await writeFile(`${DATA}/teks-kosong.json`, JSON.stringify(kosongBaru));
-
-  for (const [kunci, arts] of Object.entries(daftar)) {
-    const keluar = arts.map((a) => { const o = bersihkanInternal(a); if (ada.has(a.id)) o.teks = true; return o; });
-    await tulisJika(`${DATA}/artikel/${kunci}.json`, keluar);
-  }
-
-  // 3) arsip Mongabay (hanya bahasa Indonesia)
+  // 2) arsip Mongabay (hanya bahasa Indonesia), isi artikel ikut diambil dari API-nya
+  const arsip = {};
   for (const kat of ["saintek", "soshum"]) {
     const sumberArsip = SUMBER.id[kat].filter((s) => s.arsip);
-    const path = `${DATA}/arsip/id-${kat}.json`;
-    const lama = (await bacaJson(path)) || { articles: [] };
+    const lama = (await bacaJson(`${DATA}/arsip/id-${kat}.json`)) || { articles: [] };
     let semua = [], adaGagal = 0;
     for (const p of PERIODE_ARSIP) {
       const hasil = await Promise.all(sumberArsip.map((s) => ambilArsip(s, p)));
@@ -298,8 +278,39 @@ async function main() {
     const seen = new Set();
     semua = semua.filter((a) => (seen.has(a.link) ? false : (seen.add(a.link), true)));
     semua.sort((a, b) => (b.tanggal || "").localeCompare(a.tanggal || ""));
-    await tulisJika(path, semua.map(bersihkanInternal));
+    arsip[kat] = semua;
   }
+
+  // 3) teks lengkap (hanya sumber bertanda teks: true)
+  const butuh = new Map();   // artikel terbaru yang teksnya harus diunduh dari situs
+  Object.values(daftar).flat().forEach((a) => { if (a._teks) butuh.set(a.id, a); });
+  const dipakai = new Set(butuh.keys());   // semua id teks yang masih boleh disimpan
+  const ada = new Set((await readdir(`${DATA}/teks`)).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)));
+  const kosong = new Set(((await bacaJson(`${DATA}/teks-kosong.json`)) || []));
+
+  // arsip: isinya sudah ada dari API, tinggal ditulis
+  for (const arts of Object.values(arsip)) for (const a of arts) {
+    dipakai.add(a.id);
+    if (!ada.has(a.id) && a._isi && a._isi.length >= 400) {
+      await writeFile(`${DATA}/teks/${a.id}.json`, JSON.stringify({ judul: a.judul, teks: a._isi, kata: a._isi.split(/\s+/).length }));
+      ada.add(a.id);
+    }
+  }
+
+  const antri = [...butuh.values()].filter((a) => !ada.has(a.id) && !kosong.has(a.id));
+  console.log("teks:", butuh.size, "artikel terbaru bersumber terbuka,", antri.length, "perlu diambil");
+  await pool(antri, 5, async (a) => {
+    const h = await simpanTeks(a);
+    if (h === "ok") ada.add(a.id); else if (h === "kosong") kosong.add(a.id);
+  });
+  // buang teks yang artikelnya sudah tidak ada di daftar maupun arsip
+  for (const id of [...ada]) if (!dipakai.has(id)) { await rm(`${DATA}/teks/${id}.json`, { force: true }); ada.delete(id); }
+  await writeFile(`${DATA}/teks-kosong.json`, JSON.stringify([...kosong].filter((id) => butuh.has(id))));
+
+  // 4) tulis daftar dan arsip
+  const tandai = (arts) => arts.map((a) => { const o = bersihkanInternal(a); if (ada.has(a.id)) o.teks = true; else delete o.teks; return o; });
+  for (const [kunci, arts] of Object.entries(daftar)) await tulisJika(`${DATA}/artikel/${kunci}.json`, tandai(arts));
+  for (const [kat, arts] of Object.entries(arsip)) await tulisJika(`${DATA}/arsip/id-${kat}.json`, tandai(arts));
 }
 
 export { parseFeed, ekstrak, saringItems };
