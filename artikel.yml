@@ -1,0 +1,33 @@
+name: Perbarui artikel
+
+on:
+  schedule:
+    - cron: "15 1,9,17 * * *"   # 3x sehari (UTC)
+  workflow_dispatch:             # bisa dijalankan manual dari tab Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: artikel
+  cancel-in-progress: false
+
+jobs:
+  perbarui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Ambil RSS dan teks artikel
+        run: node tools/ambil-artikel.mjs
+      - name: Simpan perubahan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data
+          if git diff --cached --quiet; then echo "Tidak ada perubahan"; exit 0; fi
+          git commit -m "Perbarui artikel"
+          git push
