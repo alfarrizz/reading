@@ -196,6 +196,7 @@ function ekstrak(html) {
     const tag = m[1].toLowerCase();
     const t = bersih(m[2]);
     if (!t) continue;
+    if ((tag === "p" || tag === "li" || tag === "blockquote") && !bersih(m[2].replace(/<a\b[\s\S]*?<\/a>/gi, " "))) continue; // hanya tautan (artikel terkait)
     if (tag === "p" || tag === "blockquote") { if (t.length >= 40) paras.push(t); }
     else if (tag === "li") { if (t.length >= 60) paras.push(t); }
     else if (t.length >= 4 && t.length <= 140) paras.push(t);
@@ -205,6 +206,11 @@ function ekstrak(html) {
     if (/^(baca juga|read more|related|advertisement|iklan|share|bagikan|sign up|subscribe|copyright)/i.test(p)) return;
     if (hasil[hasil.length - 1] !== p) hasil.push(p);
   });
+  // judul "artikel terkait" di akhir: pendek dan tidak ditutup tanda baca kalimat
+  while (hasil.length > 1) {
+    const akhir = hasil[hasil.length - 1];
+    if (akhir.length < 200 && !/[.!?"”’)…:]$/.test(akhir)) hasil.pop(); else break;
+  }
   return hasil;
 }
 
@@ -285,6 +291,13 @@ async function main() {
   const butuh = new Map();   // artikel terbaru yang teksnya harus diunduh dari situs
   Object.values(daftar).flat().forEach((a) => { if (a._teks) butuh.set(a.id, a); });
   const dipakai = new Set(butuh.keys());   // semua id teks yang masih boleh disimpan
+  const VERSI = "2";
+  if ((await bacaJson(`${DATA}/teks-versi.json`)) !== VERSI) {
+    for (const f of await readdir(`${DATA}/teks`)) await rm(`${DATA}/teks/${f}`, { force: true });
+    await writeFile(`${DATA}/teks-kosong.json`, "[]");
+    await writeFile(`${DATA}/teks-versi.json`, JSON.stringify(VERSI));
+    console.log("aturan ekstraksi berubah: teks lama dibuat ulang");
+  }
   const ada = new Set((await readdir(`${DATA}/teks`)).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)));
   const kosong = new Set(((await bacaJson(`${DATA}/teks-kosong.json`)) || []));
 
