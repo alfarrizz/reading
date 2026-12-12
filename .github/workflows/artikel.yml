@@ -2,7 +2,7 @@ name: Perbarui artikel
 
 on:
   schedule:
-    - cron: "15 1,9,17 * * *"   # 3x sehari (UTC)
+    - cron: "23 */4 * * *"   # 6x sehari (UTC)
   workflow_dispatch:             # bisa dijalankan manual dari tab Actions
 
 permissions:
