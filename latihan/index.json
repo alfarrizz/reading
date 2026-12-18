@@ -10,7 +10,15 @@
     "kimia"
    ],
    "soal": 5,
-   "waktu_menit": 10
+   "waktu_menit": null
+  },
+  {
+   "id": "fisika-01",
+   "judul": "Hambatan dalam baterai dan daya keluaran",
+   "kat": "saintek",
+   "mapel": "fisika",
+   "soal": 5,
+   "waktu_menit": null
   }
  ]
 }
