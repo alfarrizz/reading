@@ -1,0 +1,75 @@
+{
+  "id": "fisika-03",
+  "kat": "saintek",
+  "subtes": "Literasi Ilmu Pengetahuan",
+  "mapel": [
+    "fisika"
+  ], 
+  "judul": "Penerjun Payung: Hukum Newton dan Kecepatan Terminal",
+  "teks": [
+    "Hukum I Newton menyatakan bahwa benda yang resultan gayanya nol akan tetap diam atau bergerak lurus beraturan. Hukum II Newton menyatakan bahwa percepatan benda berbanding lurus dengan resultan gaya dan berbanding terbalik dengan massanya, $\\sum F = m a$. Hukum III Newton menyatakan bahwa jika benda A mengerjakan gaya pada benda B, benda B mengerjakan gaya yang sama besar dan berlawanan arah pada benda A. Kedua gaya dalam pasangan aksi–reaksi selalu bekerja pada benda yang berbeda, sehingga keduanya tidak pernah saling meniadakan dalam resultan gaya pada satu benda.",
+    "Penerjun payung memperlihatkan ketiga hukum tersebut. Selain gaya berat $W = m g$ yang mengarah ke bawah, penerjun mengalami gaya hambat udara yang mengarah berlawanan dengan arah geraknya. Pada kecepatan tinggi, gaya hambat dapat dimodelkan sebagai $F_h = k v^2$, dengan $k$ koefisien hambatan (satuan $\\text{kg/m}$) yang bergantung pada bentuk benda, luas penampang, dan massa jenis udara. Dengan arah ke bawah sebagai arah positif, Hukum II Newton memberikan $m a = m g - k v^2$. Percepatan makin kecil seiring bertambahnya kecepatan, dan menjadi nol ketika $k v^2 = m g$. Kecepatan pada keadaan itu disebut kecepatan terminal, $v_t = \\sqrt{\\dfrac{m g}{k}}$. Pada kecepatan terminal, yang nol adalah percepatan, bukan kecepatan.",
+    "Dalam sebuah latihan, seorang penerjun bermassa total $80\\ \\text{kg}$ melompat dari pesawat yang terbang mendatar, sehingga kecepatan vertikal awalnya nol. Selama terjun bebas dengan badan terbuka, $k = 0{,}5\\ \\text{kg/m}$. Parasut dibuka ketika kecepatan penerjun $20\\ \\text{m/s}$, dan sejak saat itu $k = 8\\ \\text{kg/m}$. Untuk penyederhanaan, perubahan $k$ dianggap terjadi seketika, $g = 10\\ \\text{m/s}^2$, dan perubahan massa jenis udara terhadap ketinggian serta gaya apung udara diabaikan.",
+    "(Seluruh angka dalam teks ini bersifat ilustratif dan bukan hasil penelitian nyata.)"
+  ],
+  "sumber": "Hukum Newton, model hambatan udara kuadratik, dan konsep kecepatan terminal mengacu pada buku teks fisika standar (mis. Halliday, Resnick, dan Walker, Fundamentals of Physics; Serway dan Jewett, Physics for Scientists and Engineers). Skenario penerjun, massa, koefisien hambatan, dan kecepatan saat parasut dibuka disusun orisinal dan bersifat ilustratif.",
+  "kredit": "",
+  "waktu_menit": 12,
+  "soal": [
+    {
+      "no": 1,
+      "tanya": "Pada saat penerjun mencapai kecepatan terminal selama terjun bebas dengan badan terbuka, pernyataan yang paling tepat adalah ...",
+      "opsi": [
+        "A. Gaya hambat udara bernilai nol karena penerjun tidak lagi mengalami percepatan.",
+        "B. Gaya berat dan gaya hambat merupakan pasangan aksi–reaksi karena sama besar dan berlawanan arah.",
+        "C. Tidak ada gaya yang bekerja pada penerjun, sehingga geraknya lurus beraturan menurut Hukum I Newton.",
+        "D. Resultan gaya nol, tetapi gaya berat dan gaya hambat tetap bekerja dan bukan pasangan aksi–reaksi karena bekerja pada benda yang sama.",
+        "E. Gaya hambat sedikit lebih besar daripada gaya berat sehingga penerjun bergerak ke bawah dengan kecepatan tetap."
+      ]
+    },
+    {
+      "no": 2,
+      "tanya": "Besar percepatan penerjun ke arah bawah pada saat kecepatannya $20\\ \\text{m/s}$, sebelum parasut dibuka, adalah ...",
+      "opsi": [
+        "A. $2{,}5\\ \\text{m/s}^2$",
+        "B. $7{,}5\\ \\text{m/s}^2$",
+        "C. $9{,}9\\ \\text{m/s}^2$",
+        "D. $10\\ \\text{m/s}^2$",
+        "E. $12{,}5\\ \\text{m/s}^2$"
+      ]
+    },
+    {
+      "no": 3,
+      "tanya": "Sesaat setelah parasut dibuka pada kecepatan $20\\ \\text{m/s}$, percepatan penerjun adalah ...",
+      "opsi": [
+        "A. $30\\ \\text{m/s}^2$ ke bawah",
+        "B. $40\\ \\text{m/s}^2$ ke atas",
+        "C. $50\\ \\text{m/s}^2$ ke atas",
+        "D. $150\\ \\text{m/s}^2$ ke atas",
+        "E. $30\\ \\text{m/s}^2$ ke atas"
+      ]
+    },
+    {
+      "no": 4,
+      "tanya": "Penerjun kedua bermassa total $125\\ \\text{kg}$ terjun bebas dengan posisi badan terbuka yang sama ($k = 0{,}5\\ \\text{kg/m}$). Kecepatan terminal penerjun kedua dan alasannya adalah ...",
+      "opsi": [
+        "A. $50\\ \\text{m/s}$, karena kecepatan terminal sebanding dengan akar perbandingan berat terhadap koefisien hambatan.",
+        "B. $40\\ \\text{m/s}$, karena pada keadaan terminal kecepatan tidak bergantung pada massa benda.",
+        "C. $62{,}5\\ \\text{m/s}$, karena kecepatan terminal sebanding dengan massa penerjun.",
+        "D. $98\\ \\text{m/s}$, karena kecepatan terminal sebanding dengan kuadrat massa penerjun.",
+        "E. $26\\ \\text{m/s}$, karena massa yang lebih besar menambah inersia sehingga kecepatan terminal menurun."
+      ]
+    },
+    {
+      "no": 5,
+      "tanya": "Berdasarkan model dalam teks, grafik kecepatan terhadap waktu yang paling tepat menggambarkan gerak penerjun dari saat melompat hingga jauh setelah parasut dibuka adalah ...",
+      "opsi": [
+        "A. Naik dengan kemiringan tetap hingga $20\\ \\text{m/s}$, lalu turun dengan kemiringan tetap hingga $10\\ \\text{m/s}$.",
+        "B. Naik dengan kemiringan menurun hingga $20\\ \\text{m/s}$, lalu turun mendadak ke $10\\ \\text{m/s}$ dan mendatar.",
+        "C. Naik dengan kemiringan menurun hingga $20\\ \\text{m/s}$, lalu turun dengan kemiringan makin landai mendekati $10\\ \\text{m/s}$.",
+        "D. Naik dengan kemiringan menurun hingga $20\\ \\text{m/s}$, lalu turun dengan kemiringan makin curam hingga mencapai $10\\ \\text{m/s}$.",
+        "E. Naik dengan kemiringan menurun hingga $20\\ \\text{m/s}$, lalu turun hingga $0\\ \\text{m/s}$ karena gaya hambat lebih besar daripada berat."
+      ]
+    }
+  ]
+}
