@@ -193,8 +193,6 @@
   .opsi .teks { flex: 1 1 auto; min-width: 0; }
   .opsi.dipilih { background: var(--lavender); border-color: var(--ink); box-shadow: 0 3px 0 var(--ink); }
   .opsi.dipilih .huruf { background: var(--ink); border-color: var(--ink); color: #fff; }
-  .opsi.dicoret .teks { text-decoration: line-through; opacity: .45; }
-  .opsi.dicoret { background: #f3f4f8; }
   .opsi.benar { background: var(--mint); border-color: #2f8f64; box-shadow: none; }
   .opsi.salah { background: var(--rose); border-color: #c9546a; box-shadow: none; }
   .bahas { border: 1.5px dashed #b9bdcc; border-radius: 20px; padding: 14px 16px; margin-top: 4px; }
@@ -713,17 +711,13 @@
       var li = el("li", "soal"); li.setAttribute("data-no", String(s.no)); li.hidden = true;
       var hd = el("div", "soal-head"); hd.appendChild(el("strong", null, "Soal " + s.no)); hd.appendChild(el("span", null, lipLabelMapel(j)));
       li.appendChild(hd);
-      var tools = el("div", "soal-tools"), rc = el("input"), coretAktif = false;
+      var tools = el("div", "soal-tools"), rc = el("input");
       rc.type = "checkbox"; rc.name = "r" + s.no; rc.hidden = true; rc.addEventListener("change", perbaruiNav);
       var bRagu = el("button", "alat"); bRagu.type = "button";
-      bRagu.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4h11l-2 4.5L17 13H6"/></svg><span>Ragu</span>';
+      bRagu.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg><span>Ragu</span>';
       bRagu.setAttribute("aria-pressed", "false");
       bRagu.addEventListener("click", function () { rc.checked = !rc.checked; bRagu.classList.toggle("aktif", rc.checked); bRagu.setAttribute("aria-pressed", String(rc.checked)); perbaruiNav(); });
-      var bCoret = el("button", "alat"); bCoret.type = "button";
-      bCoret.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16M4 16h16M3 3l18 18"/></svg><span>Coret</span>';
-      bCoret.setAttribute("aria-pressed", "false");
-      bCoret.addEventListener("click", function () { coretAktif = !coretAktif; bCoret.classList.toggle("aktif", coretAktif); bCoret.setAttribute("aria-pressed", String(coretAktif)); });
-      tools.appendChild(bRagu); tools.appendChild(bCoret); tools.appendChild(rc);
+      tools.appendChild(bRagu); tools.appendChild(rc);
       li.appendChild(tools);
       li.appendChild(el("p", "soal-q", s.tanya));
       var grup = el("div", "opsi-grup");
@@ -732,12 +726,7 @@
         inp.type = "radio"; inp.name = "q" + s.no; inp.value = huruf;
         inp.addEventListener("change", function () {
           Array.prototype.forEach.call(grup.children, function (c) { c.classList.remove("dipilih"); });
-          lab.classList.remove("dicoret"); lab.classList.add("dipilih"); perbaruiNav();
-        });
-        lab.addEventListener("click", function (ev) {
-          if (!coretAktif || lt.selesai) return;
-          ev.preventDefault(); lab.classList.toggle("dicoret");
-          if (lab.classList.contains("dicoret") && inp.checked) { inp.checked = false; lab.classList.remove("dipilih"); perbaruiNav(); }
+          lab.classList.add("dipilih"); perbaruiNav();
         });
         lab.appendChild(inp);
         lab.appendChild(el("span", "huruf", huruf));
