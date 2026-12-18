@@ -1,0 +1,30 @@
+{
+  "id": "bio-kim-02",
+  "jawaban": [
+    {
+      "no": 1,
+      "kunci": "C",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta $\\Psi_s$ cairan sel, yang harus dicari dari konsentrasi plasmolisis insipien.\n\nLangkah 2 — Menemukan bukti:\nAlinea 3 menetapkan plasmolisis insipien pada konsentrasi yang membuat 50% sel terplasmolisis, dan saat itu $\\Psi_s$ cairan sel sama dengan $\\Psi_s$ larutan luar. Tabel 1 menunjukkan 50% pada sukrosa 0,25 M.\n\nLangkah 3 — Menganalisis:\nUntuk sukrosa $i = 1$, sehingga $\\Psi_s = -i\\,C\\,R\\,T = -(1)(0{,}25)(25) = -6{,}25$ bar.\n\nLangkah 4 — Menentukan jawaban:\nJawaban C benar, yaitu −6,25 bar.\n\nMengapa opsi lain salah?\nA. Memakai 0,40 M, yaitu saat seluruh sel terplasmolisis, bukan saat 50%.\n\nB. Memakai 0,30 M, saat 78% sel terplasmolisis, padahal kriterianya 50%.\n\nD. Memakai 0,20 M, saat baru 22% sel terplasmolisis.\n\nE. Memakai 0,15 M, saat plasmolisis baru terlihat pada 4% sel."
+    },
+    {
+      "no": 2,
+      "kunci": "A",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta $\\Psi_p$ sel setelah kesetimbangan dalam sukrosa 0,10 M.\n\nLangkah 2 — Menemukan bukti:\nDari soal 1, $\\Psi_s$ cairan sel = −6,25 bar dan dianggap tetap karena volume sel tidak berubah. Larutan di wadah terbuka memiliki $\\Psi_p = 0$ (alinea 2).\n\nLangkah 3 — Menganalisis:\n$\\Psi_w$ larutan = $\\Psi_s$ larutan = $-(1)(0{,}10)(25) = -2{,}50$ bar. Pada kesetimbangan, $\\Psi_w$ sel = −2,50 bar. Maka $\\Psi_p = \\Psi_w - \\Psi_s = -2{,}50 - (-6{,}25) = +3{,}75$ bar.\n\nLangkah 4 — Menentukan jawaban:\nJawaban A benar, yaitu +3,75 bar.\n\nMengapa opsi lain salah?\nB. Itu nilai $\\Psi_s$ larutan (tanpa tanda), bukan $\\Psi_p$ sel.\n\nC. Itu $\\Psi_p$ bila sel berada di air murni ($\\Psi_w = 0$), bukan di sukrosa 0,10 M.\n\nD. Tanda terbalik. Sel yang masih turgid ditekan dinding sel sehingga $\\Psi_p$ positif.\n\nE. Menjumlahkan 2,50 dan 6,25, padahal seharusnya dikurangkan."
+    },
+    {
+      "no": 3,
+      "kunci": "E",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta nilai $i$ NaCl dari data dan penjelasan yang tepat atas nilai itu.\n\nLangkah 2 — Menemukan bukti:\nSukrosa mencapai 50% plasmolisis pada 0,25 M (Tabel 1, $i = 1$), NaCl pada 0,14 M (Tabel 2). Pada kondisi itu $\\Psi_s$ larutan sama dengan $\\Psi_s$ cairan sel.\n\nLangkah 3 — Menganalisis:\n$(1)(0{,}25) = i\\,(0{,}14)$, sehingga $i = 0{,}25/0{,}14 \\approx 1{,}79$. Nilai ideal 2 hanya berlaku bila dua ion bergerak bebas tanpa saling memengaruhi (alinea 2). NaCl elektrolit kuat sehingga terurai hampir sempurna. Tarikan elektrostatik antarion mengurangi jumlah partikel efektif.\n\nLangkah 4 — Menentukan jawaban:\nJawaban E benar karena nilai dan penjelasannya sesuai.\n\nMengapa opsi lain salah?\nA. Membalik rasio (0,14/0,25 = 0,56). NaCl menghasilkan lebih banyak partikel daripada sukrosa.\n\nB. Nilainya benar, tetapi NaCl elektrolit kuat sehingga tidak terionisasi sebagian.\n\nC. Data menghasilkan 1,79, bukan 2,00. Nilai 2 hanya berlaku pada kondisi ideal.\n\nD. Mengalikan 1,79 dengan 2, padahal faktor 2 sudah tercakup dalam $i$. Dua ion tidak mungkin menghasilkan 3,57 partikel efektif."
+    },
+    {
+      "no": 4,
+      "kunci": "B",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta penyebab menurunnya persentase sel terplasmolisis pada NaCl 0,30 M.\n\nLangkah 2 — Menemukan bukti:\nTabel 3: sukrosa 0,40 M tetap 100% sampai menit ke-180, sedangkan NaCl 0,30 M turun dari 100% ke 85% lalu 40%.\n\nLangkah 3 — Menganalisis:\nSel dan kondisinya sama, yang berbeda hanya zat terlarut. Protoplas hanya mengembang kembali bila air masuk, yaitu bila $\\Psi_s$ cairan sel turun. Itu terjadi bila zat terlarut masuk ke sel. Ion Na⁺ dan Cl⁻ perlahan masuk, sedangkan sukrosa tidak. Dengan $i \\approx 1{,}79$, NaCl 0,30 M setara sukrosa sekitar 0,54 M, lebih pekat daripada sukrosa 0,40 M.\n\nLangkah 4 — Menentukan jawaban:\nJawaban B benar karena masuknya ion menjelaskan perbedaan antara dua perlakuan.\n\nMengapa opsi lain salah?\nA. Sel mati tidak dapat mengembang kembali secara osmosis. Kontrol rebus juga menunjukkan sel mati tidak berplasmolisis.\n\nC. Tidak ada data pelonggaran dinding, dan hal itu tidak menjelaskan mengapa sukrosa tidak menimbulkan efek serupa.\n\nD. Perhitungannya terbalik. NaCl 0,30 M setara sekitar 0,54 M sukrosa, sehingga $\\Psi_s$-nya lebih rendah, bukan lebih tinggi.\n\nE. Permeabilitas terhadap air hanya memengaruhi kecepatan. Arah air ditentukan oleh selisih potensial air."
+    },
+    {
+      "no": 5,
+      "kunci": "D",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta tafsiran hasil kontrol rebus, yaitu tidak ada plasmolisis dan pigmen ungu merembes.\n\nLangkah 2 — Menemukan bukti:\nAlinea terakhir menyebut tidak ada sel rebus yang terplasmolisis dan larutan perendam menjadi ungu. Antosianin normalnya tertahan di vakuola (alinea 3).\n\nLangkah 3 — Menganalisis:\nPigmen yang merembes menandakan membran rusak dan tidak lagi selektif permeabel. Tanpa membran selektif, zat terlarut melintas bebas sehingga tidak terbentuk gradien potensial air yang menarik air keluar. Plasmolisis memerlukan membran hidup.\n\nLangkah 4 — Menentukan jawaban:\nJawaban D benar karena menyatakan syarat membran hidup.\n\nMengapa opsi lain salah?\nA. Dinding sel permeabel terhadap air dan zat terlarut. Ketiadaan plasmolisis disebabkan rusaknya membran, bukan peran dinding.\n\nB. Membalik sebab-akibat. Pigmen merembes karena membran rusak, dan jumlahnya terlalu kecil untuk mengubah potensial osmotik larutan 0,40 M secara berarti.\n\nC. Panas mendenaturasi protein dan merusak membran, sehingga turgor hilang, bukan meningkat.\n\nE. Sifat larutan sukrosa ditentukan oleh konsentrasinya, bukan keadaan sel. Yang hilang pada sel rebus adalah selektivitas membran."
+    }
+  ]
+}
