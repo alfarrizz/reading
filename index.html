@@ -7,6 +7,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 <style>
   :root {
     --paper: #f7f5fd; --ink: #2b2a4c; --ink-soft: #5d5b80;
@@ -112,9 +115,6 @@
   .hasil { background: var(--butter); border: 2px solid var(--ink); border-radius: 16px; padding: 16px; display: grid; gap: 8px; box-shadow: 3px 3px 0 var(--ink); }
   .hasil[hidden] { display: none; }
   .soal[hidden], .lt-soal-panel[hidden] { display: none; }
-  .lt-split { display: block; }
-  .lt-teks { position: sticky; top: 0; z-index: 5; max-height: 42vh; max-height: 42dvh; overflow-y: auto; box-shadow: 0 8px 0 var(--paper); }
-  .lt-soal-panel { margin-top: 16px; scroll-margin-top: 46vh; display: grid; gap: 12px; }
   .lt-nav { display: flex; flex-wrap: wrap; gap: 8px; }
   .lt-nav button { min-width: 44px; min-height: 44px; border: 2px solid var(--ink); border-radius: 12px; background: var(--white); font: 700 .95rem var(--font-body); cursor: pointer; }
   .lt-nav button.terjawab { background: var(--lavender); }
@@ -127,6 +127,26 @@
   .lt-aksi .btn { width: 100%; }
   .lt-aksi .btn:disabled { opacity: .45; cursor: default; box-shadow: none; transform: none; }
   .hasil h2 { font-size: 1.3rem; font-weight: 800; }
+  .btn[hidden] { display: none; }
+  body.latihan-mode { height: 100vh; height: 100dvh; display: flex; flex-direction: column; overflow: hidden; }
+  body.latihan-mode .top { flex: none; }
+  body.latihan-mode .main { flex: 1 1 0; min-height: 0; width: 100%; padding-top: 10px; padding-bottom: 10px; display: flex; flex-direction: column; }
+  body.latihan-mode #view-lip-latihan { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; gap: 8px; }
+  body.latihan-mode #view-lip-latihan[hidden] { display: none; }
+  .lt-head { flex: none; }
+  .lt-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .lt-bar .back-link { margin-bottom: 0; }
+  .lt-tools { display: flex; gap: 8px; }
+  .lt-head h1 { font-size: 1.05rem; margin-top: 4px; }
+  .lt-head .read-meta { display: none; }
+  .lt-split { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; gap: 8px; }
+  .lt-teks { flex: 4 1 0; min-height: 0; overflow-y: auto; padding: 12px 14px; border-radius: 16px; }
+  .lt-split .reader-src { flex: none; margin: 0; font-size: .8rem; }
+  .lt-soal-panel { flex: 5 1 0; min-height: 0; display: flex; flex-direction: column; gap: 8px; }
+  .lt-soal-panel[hidden] { display: none; }
+  .lt-scroll { flex: 1 1 0; min-height: 0; overflow-y: auto; display: grid; gap: 10px; align-content: start; padding: 2px 6px 6px 2px; }
+  .lt-bawah { flex: none; display: grid; gap: 8px; }
+  .reader-body .katex-display { margin: .5em 0; overflow-x: auto; overflow-y: hidden; }
 
   @media (min-width: 900px) { body { font-size: 17px; } .main { padding-top: 36px; } .reads { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .read-card { transition: none; } }
@@ -210,29 +230,34 @@
 
   <!-- LITERASI ILMU PENGETAHUAN: LATIHAN -->
   <div class="view reader" id="view-lip-latihan" hidden>
-    <header>
-      <a class="back-link" id="lt-back" href="#reading">&larr; Kembali</a>
+    <header class="lt-head">
+      <div class="lt-bar">
+        <a class="back-link" id="lt-back" href="#reading">&larr; Kembali</a>
+        <span class="lt-tools">
+          <button class="btn btn-small" type="button" id="lt-minus" aria-label="Perkecil huruf">A&minus;</button>
+          <button class="btn btn-small" type="button" id="lt-plus" aria-label="Perbesar huruf">A+</button>
+        </span>
+      </div>
       <div class="read-meta" id="lt-meta"></div>
       <h1 id="lt-title"></h1>
     </header>
-    <div class="reader-tools">
-      <button class="btn btn-small" type="button" id="lt-minus" aria-label="Perkecil huruf">A&minus;</button>
-      <button class="btn btn-small" type="button" id="lt-plus" aria-label="Perbesar huruf">A+</button>
-    </div>
-    <section class="hasil" id="lt-hasil" hidden></section>
     <section class="lt-split">
       <article class="reader-body lt-teks" id="lt-body"></article>
+      <p class="reader-src" id="lt-src"></p>
       <div class="lt-soal-panel" id="lt-panel" hidden>
-        <nav class="lt-nav" id="lt-nav" aria-label="Nomor soal"></nav>
-        <ol class="soal-list" id="lt-soal"></ol>
-        <div class="lt-aksi">
-          <button class="btn" type="button" id="lt-prev">&larr; Sebelumnya</button>
-          <button class="btn btn-main" type="button" id="lt-next">Berikutnya &rarr;</button>
+        <div class="lt-scroll" id="lt-scroll">
+          <section class="hasil" id="lt-hasil" hidden></section>
+          <nav class="lt-nav" id="lt-nav" aria-label="Nomor soal"></nav>
+          <ol class="soal-list" id="lt-soal"></ol>
         </div>
-        <button class="btn" type="button" id="lt-ulang" hidden>Kerjakan ulang</button>
+        <div class="lt-bawah">
+          <div class="lt-aksi">
+            <button class="btn" type="button" id="lt-prev">&larr; Sebelumnya</button>
+            <button class="btn btn-main" type="button" id="lt-next">Berikutnya &rarr;</button>
+          </div>
+        </div>
       </div>
     </section>
-    <p class="reader-src" id="lt-src"></p>
   </div>
 
 </main>
@@ -521,7 +546,7 @@
     var body = document.getElementById("lt-body");
     body.innerHTML = ""; document.getElementById("lt-soal").innerHTML = ""; document.getElementById("lt-nav").innerHTML = "";
     document.getElementById("lt-hasil").hidden = true;
-    document.getElementById("lt-panel").hidden = true; document.getElementById("lt-ulang").hidden = true;
+    document.getElementById("lt-panel").hidden = true;
     document.getElementById("lt-title").textContent = "";
     document.getElementById("lt-meta").innerHTML = ""; document.getElementById("lt-src").textContent = "";
     body.appendChild(el("p", null, "Memuat latihan..."));
@@ -534,6 +559,13 @@
       body.innerHTML = ""; body.appendChild(el("p", null, "Latihan belum bisa dimuat. Periksa koneksi, lalu muat ulang halaman."));
     });
   }
+
+  // rumus: KaTeX (dimuat dari CDN); penulisan $...$ di dalam teks/soal/pembahasan
+  var MATH_OPS = { delimiters: [{ left: "$$", right: "$$", display: true }, { left: "$", right: "$", display: false }], throwOnError: false };
+  function renderMath(node) { if (node && window.renderMathInElement) { try { window.renderMathInElement(node, MATH_OPS); } catch (e) {} } }
+  window.addEventListener("load", function () { // bila KaTeX baru selesai dimuat setelah latihan tampil
+    if (lt.paket) { renderMath(document.getElementById("lt-body")); renderMath(document.getElementById("lt-soal")); }
+  });
 
   function buatGambar(g) {
     var url = "";
@@ -578,7 +610,7 @@
     next.textContent = lt.selesai ? "Berikutnya \u2192" : (akhir ? "Kumpulkan jawaban" : "Berikutnya \u2192");
     next.disabled = lt.selesai && akhir;
     perbaruiNav();
-    if (gulir) document.getElementById("lt-panel").scrollIntoView({ behavior: "smooth", block: "start" });
+    document.getElementById("lt-scroll").scrollTop = 0; // panel soal kembali ke atas; teks di atas tidak bergeser
   }
 
   function renderLatihan(j) {
@@ -597,7 +629,7 @@
     var teks = typeof j.teks === "string" ? j.teks.split(/\n{2,}/) : (j.teks || []);
     teks.forEach(function (par) { par = String(par).trim(); if (par) body.appendChild(el("p", null, par)); });
     (j.gambar || []).forEach(function (g) { var f = buatGambar(g); if (f) body.appendChild(f); });
-    document.getElementById("lt-src").textContent = j.sumber ? "(" + j.sumber + ")" : "";
+    if (j.sumber) body.appendChild(el("p", "reader-src", "(" + j.sumber + ")"));
 
     var box = document.getElementById("lt-soal"); box.innerHTML = "";
     var nav = document.getElementById("lt-nav"); nav.innerHTML = "";
@@ -627,8 +659,8 @@
 
     document.getElementById("lt-hasil").hidden = true;
     document.getElementById("lt-panel").hidden = false;
-    document.getElementById("lt-ulang").hidden = true;
     lt.selesai = false; lt.t0 = Date.now(); // waktu dicatat diam-diam, hanya tampil di hasil
+    renderMath(body); renderMath(box);
     tampilSoal(0, false);
     window.scrollTo(0, 0);
   }
@@ -697,13 +729,16 @@
       " | skor " + benar + "/" + total + " | waktu " + fmtWaktu(detik) + " | ragu: " + (ragu.length ? ragu.join(",") : "-");
     var salin = el("button", "btn btn-small", "Salin ringkasan hasil");
     salin.type = "button"; salin.addEventListener("click", function () { salinTeks(ringkas, salin); });
-    h.appendChild(salin); h.hidden = false;
+    h.appendChild(salin);
+    var ulang = el("button", "btn", "Kerjakan ulang"); ulang.type = "button";
+    ulang.addEventListener("click", openLatihan); h.appendChild(ulang);
+    h.hidden = false;
 
     var all = lipHasil(), arr = all[j.id] || [];
     arr.push({ benar: benar, total: total, detik: detik, t: Date.now(), jawab: jawab, ragu: ragu });
     all[j.id] = arr.slice(-10); simpanSet("lh-lip-hasil", JSON.stringify(all));
 
-    document.getElementById("lt-ulang").hidden = false;
+    renderMath(box);
     var pertama = 0;
     for (var i = 0; i < (j.soal || []).length; i++) { if (lt.status[j.soal[i].no] !== "benar") { pertama = i; break; } }
     tampilSoal(pertama, false);
@@ -714,7 +749,6 @@
     if (!lt.selesai && lt.cur === lt.n - 1) kumpulkanLatihan(); else tampilSoal(lt.cur + 1, true);
   });
   document.getElementById("lt-prev").addEventListener("click", function () { tampilSoal(lt.cur - 1, true); });
-  document.getElementById("lt-ulang").addEventListener("click", openLatihan);
   document.getElementById("lt-minus").addEventListener("click", function () { setReadSize(readSize() - .1); });
   document.getElementById("lt-plus").addEventListener("click", function () { setReadSize(readSize() + .1); });
 
@@ -752,6 +786,7 @@
     ["reading", "baca", "lip-mapel", "lip-daftar", "lip-latihan"].forEach(function (v) {
       document.getElementById("view-" + v).hidden = v !== view;
     });
+    document.body.classList.toggle("latihan-mode", view === "lip-latihan"); // latihan: dua panel setinggi layar
     if (view === "reading") {
       document.title = "Reading - LumenHist Academy";
       if (!loadedOnce) { loadedOnce = true; muatArtikel(); } else renderReading();
