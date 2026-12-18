@@ -78,6 +78,17 @@
    "mapel": "fisika", 
    "soal": 5,
    "waktu_menit": null
+  }, 
+  {
+   "id": "bio-kim-02",
+   "judul": "Mengukur Potensial Osmotik Sel Tumbuhan melalui Plasmolisis",
+   "kat": "saintek",
+   "mapel": [
+    "biologi",
+    "kimia"
+   ],
+   "soal": 5,
+   "waktu_menit": null
   }
  ]
 }
