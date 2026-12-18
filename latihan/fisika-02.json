@@ -2,7 +2,9 @@
   "id": "fisika-02",
   "kat": "saintek",
   "subtes": "Literasi Ilmu Pengetahuan",
-  "mapel": "fisika",
+  "mapel": [
+    "fisika"
+  ], 
   "judul": "Venturimeter: Membaca Debit dari Selisih Tekanan",
   "teks": [
     "Zat cair yang mengalir dalam pipa memenuhi dua hukum dasar. Untuk zat cair yang tak termampatkan, kekekalan massa menghasilkan persamaan kontinuitas: debit Q = A × v bernilai sama di setiap penampang pipa, dengan A luas penampang dan v kecepatan rata-rata aliran. Kekekalan energi pada aliran ideal, yaitu aliran tunak, tak termampatkan, dan tanpa kekentalan, menghasilkan persamaan Bernoulli: P + ½ρv² + ρgh bernilai tetap sepanjang suatu garis alir, dengan P tekanan, ρ massa jenis, g percepatan gravitasi, dan h ketinggian. Setiap suku berdimensi energi per satuan volume, sehingga kenaikan satu suku harus diimbangi penurunan suku lainnya.",
