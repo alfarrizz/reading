@@ -27,6 +27,14 @@
    "mapel": "kimia",
    "soal": 5,
    "waktu_menit": null
+  },
+  {
+   "id": "biologi-01",
+   "judul": "Strategi tumbuhan mangrove menghadapi cekaman salinitas",
+   "kat": "saintek",
+   "mapel": "biologi",
+   "soal": 5,
+   "waktu_menit": null
   }
  ]
 }
