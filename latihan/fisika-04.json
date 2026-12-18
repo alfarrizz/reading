@@ -5,71 +5,71 @@
   "mapel": [
     "fisika"
   ], 
-  "judul": "Roda Gila: Menyimpan Energi dalam Putaran",
+  "judul": "Roda Gila sebagai Penyimpan Energi: Antara Kekuatan Bahan dan Hukum Rotasi",
   "teks": [
-    "Roda gila (flywheel) adalah cakram atau cincin berputar yang menyimpan energi dalam bentuk energi kinetik rotasi, $E = \\frac{1}{2} I \\omega^2$, dengan $I$ momen inersia terhadap sumbu putar dan $\\omega$ laju sudut. Momen inersia tidak hanya bergantung pada massa, tetapi juga pada sebaran massa terhadap sumbu. Untuk cakram pejal homogen $I = \\frac{1}{2} m R^2$, sedangkan untuk cincin tipis yang seluruh massanya berada di tepi $I = m R^2$. Pada massa, jari-jari, dan laju sudut yang sama, cincin tipis karenanya menyimpan energi dua kali lipat energi cakram pejal. Karena $E$ sebanding dengan $\\omega^2$, menggandakan laju sudut menjadikan energi empat kali lipat, sedangkan menggandakan massa hanya menggandakan energi. Roda gila dimanfaatkan, antara lain, pada penstabil frekuensi jaringan listrik dan sistem pemulihan energi pengereman kendaraan.",
-    "Laju putar tidak dapat dinaikkan tanpa batas. Setiap elemen massa pada roda yang berputar memerlukan gaya sentripetal, dan gaya itu hanya dapat disediakan oleh tegangan tarik di dalam material. Pada model cincin tipis, tegangan tarik keliling (hoop stress) di dalam cincin adalah $\\sigma = \\rho v^2$, dengan $\\rho$ massa jenis material dan $v = \\omega R$ laju linear tepi. Jika material hanya diizinkan menahan tegangan $\\sigma_{izin}$ (nilai yang sudah memperhitungkan faktor keamanan), laju tepi maksimum adalah $v_{maks} = \\sqrt{\\sigma_{izin}/\\rho}$. Besaran ini ditentukan oleh bahan dan tidak bergantung pada ukuran roda. Substitusi $I = mR^2$ dan $\\omega = v/R$ ke dalam rumus energi memberikan $E = \\frac{1}{2} m v^2$, sehingga pada kondisi operasi maksimum energi per satuan massa cincin tipis adalah $E/m = \\sigma_{izin}/(2\\rho)$. Dengan kata lain, mutu bahan roda gila ditentukan oleh rasio kekuatan terhadap massa jenisnya, bukan oleh kekuatannya saja atau ringannya saja.",
-    "Sebagai gambaran, tiga bahan berikut dipertimbangkan untuk roda gila cincin tipis. Nilainya bersifat ilustratif dan disederhanakan, bukan hasil pengukuran. Baja memiliki massa jenis 7.800 kg/m³ dan tegangan izin 624 MPa; paduan aluminium memiliki massa jenis 2.700 kg/m³ dan tegangan izin 216 MPa; komposit serat karbon memiliki massa jenis 1.600 kg/m³ dan tegangan izin 640 MPa. Satu megapascal (1 MPa) setara dengan $10^6$ Pa.",
-    "Energi juga dapat berpindah antarbenda yang berputar. Misalkan roda gila A yang berputar bebas dengan laju sudut $\\omega_0$ dan energi $E_0$ dikopel secara mendadak melalui kopling gesek dengan roda B yang semula diam pada sumbu yang sama, lalu keduanya berputar bersama dengan laju sudut akhir $\\omega_f$. Gaya gesek pada kopling hanya menimbulkan torsi internal yang sama besar dan berlawanan arah pada kedua roda. Selama proses singkat itu, torsi luar terhadap sumbu dapat diabaikan, sehingga momentum sudut total sistem kekal: $I_A\\omega_0 = (I_A + I_B)\\omega_f$. Energi kinetik akhir menjadi $E_f = E_0 \\cdot \\frac{I_A}{I_A + I_B}$, lebih kecil daripada $E_0$. Selisihnya muncul sebagai panas pada permukaan gesek kopling. Karena itu, sistem penyimpanan energi modern lebih menyukai generator-motor bertorsi terkendali, yang mengubah sebagian besar energi rotasi menjadi energi listrik tanpa pengopelan gesek mendadak.",
-    "Walaupun ditempatkan di ruang hampa dengan bantalan magnetik, roda gila tetap mengalami torsi hambat $\\tau$ akibat sisa gesekan dan hambatan udara. Menurut hukum II Newton untuk gerak rotasi, $\\Sigma\\tau = I\\alpha$, sehingga perlambatan sudut akibat torsi hambat adalah $\\alpha = \\tau/I$. Adapun energi yang hilang tiap detik sama dengan daya hambat $P = \\tau\\omega$. Kedua hubungan ini menunjukkan bahwa momen inersia yang besar memperlambat penurunan laju putar, tetapi tidak dengan sendirinya mengurangi daya yang terbuang pada laju putar tertentu."
+    "Roda gila (flywheel) menyimpan energi dalam bentuk energi kinetik rotasi, $E = \\tfrac{1}{2} I \\omega^2$, dengan $I$ momen inersia dan $\\omega$ laju sudut. Momen inersia bergantung pada massa sekaligus pada sebaran massa terhadap sumbu putar. Untuk piringan pejal homogen, $I = \\tfrac{1}{2} M R^2$, sedangkan untuk cincin tipis yang seluruh massanya berada pada jari-jari $R$, $I = M R^2$. Karena itu, pada massa, jari-jari, dan laju sudut yang sama, cincin menyimpan energi lebih besar daripada piringan. Teknologi ini dipakai untuk meredam fluktuasi daya pada jaringan listrik dan sebagai penyangga energi pada kendaraan atau mesin industri.",
+    "Energi yang dapat disimpan tidak bisa ditambah tanpa batas dengan memutar roda gila lebih cepat. Pada laju sudut tinggi, gaya sentrifugal menimbulkan tegangan tarik di dalam bahan. Pada cincin tipis, tegangan tarik tepi besarnya $\\sigma = \\rho v^2$, dengan $\\rho$ massa jenis bahan dan $v = \\omega R$ laju linear tepi. Bila $\\sigma$ mencapai kekuatan tarik yang diizinkan, $\\sigma_{maks}$, roda gila berisiko pecah dan serpihannya sangat berbahaya. Oleh sebab itu laju tepi maksimum yang aman adalah $v_{maks} = \\sqrt{\\sigma_{maks}/\\rho}$. Untuk menekan hambatan udara dan gesekan, roda gila modern biasanya ditempatkan dalam ruang vakum dengan bantalan magnetik, tetapi gesekan bantalan yang tersisa tetap menghasilkan torsi hambat.",
+    "Sebagai ilustrasi, tinjau dua bahan hipotetis untuk cincin tipis. Baja memiliki $\\sigma_{maks} = 720$ MPa dan $\\rho = 8.000$ kg/m³. Komposit serat karbon memiliki $\\sigma_{maks} = 1.296$ MPa dan $\\rho = 1.600$ kg/m³. Seluruh angka dalam teks ini, termasuk spesifikasi prototipe di bawah, merupakan data ilustratif untuk latihan dan bukan hasil pengukuran.",
+    "Sebuah prototipe roda gila berupa cincin tipis baja bermassa 100 kg dan berjari-jari 0,6 m. Prototipe dipercepat dari keadaan diam oleh motor yang memberikan torsi konstan. Selama berputar, bantalan memberikan torsi gesek yang dianggap konstan dan melawan arah putaran. Percepatan sudut ditentukan oleh torsi neto, $\\alpha = \\tau_{neto}/I$. Setelah mencapai laju sudut maksimum yang aman, roda gila dapat dihubungkan secara mendadak melalui kopling ke sebuah beban putar yang semula diam. Pada pengopelan seperti ini tidak ada torsi luar yang bekerja pada sistem, sehingga momentum sudut total sistem kekal, sedangkan sebagian energi kinetik berubah menjadi panas dan bunyi pada kopling.",
+    "Dalam pemakaian, energi tidak dapat diambil seluruhnya. Generator yang dihubungkan ke roda gila hanya bekerja efisien pada rentang laju sudut tertentu. Di bawah rentang tersebut, tegangan keluarannya terlalu rendah untuk dialirkan ke beban. Dengan demikian, energi yang berguna adalah selisih energi pada batas atas dan batas bawah rentang kerja generator, bukan seluruh energi yang tersimpan."
   ],
-  "sumber": "Disusun orisinal berdasarkan konsep dinamika rotasi pada Halliday, D., Resnick, R., & Walker, J., Fundamentals of Physics (momen inersia, hukum II Newton rotasi, kekekalan momentum sudut) dan Genta, G. (1985), Kinetic Energy Storage: Theory and Practice of Advanced Flywheel Systems, Butterworths (batas tegangan dan energi spesifik roda gila). Nilai bahan pada alinea 3 bersifat ilustratif.",
-  "kredit": "Teks orisinal; tidak memuat karya pihak lain.",
+  "sumber": "Teks orisinal. Konsep dinamika rotasi (momen inersia, energi kinetik rotasi, hukum kedua Newton untuk rotasi, kekekalan momentum sudut) mengacu pada Halliday, Resnick, dan Walker, Fundamentals of Physics (bab rotasi), serta kajian umum penyimpanan energi roda gila. Seluruh nilai numerik bersifat hipotetis.",
+  "kredit": "",
   "waktu_menit": 12,
   "soal": [
     {
       "no": 1,
-      "tanya": "Seorang insinyur mengusulkan memperbesar jari-jari sebuah roda gila cincin tipis, dengan bahan dan massa yang sama, agar energi maksimum yang dapat disimpannya bertambah. Berdasarkan alinea 1 dan 2, penilaian yang paling tepat terhadap usulan tersebut adalah ....",
+      "tanya": "Berdasarkan teks, alasan paling tepat bahwa energi per satuan massa ($E/M$) maksimum sebuah cincin tipis tidak berubah ketika massa cincin diperbesar, dengan bahan dan bentuk yang sama, adalah …",
       "opsi": [
-        "A. Efektif, karena $I = mR^2$ bertambah sehingga energi pada laju sudut yang sama ikut bertambah, sedangkan batas putaran roda tidak berubah.",
-        "B. Tidak efektif, karena kenaikan $I$ akibat bertambahnya $R$ diimbangi penurunan $\\omega_{maks}$ yang berbanding terbalik dengan $R$, sedangkan $v_{maks}$ tetap.",
-        "C. Tidak efektif, karena energi hanya ditentukan oleh massa roda sehingga sebaran massa terhadap sumbu putar tidak berpengaruh pada $E$.",
-        "D. Efektif, karena tegangan keliling berkurang pada jari-jari yang lebih besar sehingga cincin dapat diputar lebih cepat daripada semula.",
-        "E. Merugikan, karena $\\omega_{maks}$ turun akibat jari-jari yang lebih besar, sedangkan $I$ tetap sama pada massa yang sama, sehingga energi menurun."
+        "A. laju tepi maksimum ditentukan oleh perbandingan $\\sigma_{maks}$ terhadap $\\rho$, sehingga $E/M = \\tfrac{1}{2}v^2$ hanya bergantung pada sifat bahan",
+        "B. penambahan massa selalu diimbangi turunnya laju sudut maksimum, sehingga energi total yang tersimpan tetap sama besarnya",
+        "C. tegangan tepi bertambah sebanding dengan massa, sehingga bahan yang sama hanya mampu menahan laju yang makin rendah",
+        "D. momen inersia cincin tipis tidak bergantung pada massa, melainkan hanya ditentukan oleh jari-jari cincin tersebut",
+        "E. energi kinetik rotasi ditentukan oleh laju sudut saja, sehingga sebaran massa tidak memengaruhi energi yang tersimpan"
       ]
     },
     {
       "no": 2,
-      "tanya": "Sebuah roda gila cincin tipis dari komposit serat karbon bermassa 150 kg dioperasikan pada tegangan izinnya. Berdasarkan data alinea 3, massa roda gila cincin tipis dari baja yang dapat menyimpan energi maksimum yang sama dengan roda komposit tersebut adalah ....",
+      "tanya": "Sebuah cincin tipis komposit serat karbon bermassa 50 kg dioperasikan pada laju tepi maksimum yang diizinkan. Energi yang tersimpan pada cincin tersebut adalah … kWh (1 kWh = 3,6 MJ).",
       "opsi": [
-        "A. 154 kg",
-        "B. 375 kg",
-        "C. 731 kg",
-        "D. 750 kg",
-        "E. 1.500 kg"
+        "A. 2,8",
+        "B. 5,6",
+        "C. 11,3",
+        "D. 20,3",
+        "E. 40,5"
       ]
     },
     {
       "no": 3,
-      "tanya": "Seorang perancang menyimpulkan bahwa roda gila cincin tipis dari paduan aluminium akan menyimpan energi per kilogram yang lebih besar daripada roda gila baja pada kondisi operasi maksimum, karena aluminium jauh lebih ringan. Evaluasilah kesimpulan tersebut berdasarkan alinea 2 dan 3.",
+      "tanya": "Prototipe baja dipercepat dari diam oleh motor bertorsi konstan 120 N·m, sedangkan torsi gesek bantalan konstan 20 N·m. Waktu yang diperlukan prototipe untuk mencapai laju sudut maksimum yang aman adalah …",
       "opsi": [
-        "A. Tepat, karena massa jenis aluminium yang lebih rendah menghasilkan laju tepi maksimum yang lebih besar sehingga energi per kilogramnya lebih tinggi.",
-        "B. Tidak tepat, karena tegangan izin aluminium lebih rendah daripada baja sehingga energi per kilogramnya pasti lebih rendah pada kondisi maksimum.",
-        "C. Tidak tepat, karena penurunan massa jenis diimbangi penurunan tegangan izin dengan perbandingan yang sama sehingga energi per kilogram keduanya sama.",
-        "D. Tidak tepat, karena energi yang tersimpan bergantung pada massa total roda sehingga roda aluminium yang bermassa lebih kecil menyimpan energi lebih sedikit.",
-        "E. Tepat, karena laju tepi maksimum bergantung pada jari-jari sehingga roda aluminium dapat dibuat lebih besar dan menyimpan energi per kilogram lebih tinggi."
+        "A. 90 s",
+        "B. 129 s",
+        "C. 150 s",
+        "D. 180 s",
+        "E. 225 s"
       ]
     },
     {
       "no": 4,
-      "tanya": "Roda gila A bermomen inersia $60\\ \\mathrm{kg\\,m^2}$ berputar bebas dan menyimpan energi kinetik 2,4 MJ. Roda ini dikopel secara mendadak dengan roda B bermomen inersia $20\\ \\mathrm{kg\\,m^2}$ yang semula diam pada sumbu yang sama. Torsi luar terhadap sumbu dapat diabaikan. Berdasarkan alinea 4, energi yang berubah menjadi panas pada kopling adalah ....",
+      "tanya": "Prototipe yang berputar pada laju sudut maksimum yang aman dihubungkan mendadak melalui kopling ke beban putar yang semula diam dan bermomen inersia 12 kg·m². Laju sudut gabungan sesaat setelah pengopelan dan energi yang hilang pada kopling berturut-turut adalah …",
       "opsi": [
-        "A. 0,6 MJ, yaitu seperempat dari energi awal roda A",
-        "B. 0,8 MJ, yaitu sepertiga dari energi awal roda A",
-        "C. 1,2 MJ, yaitu setengah dari energi awal roda A",
-        "D. 1,8 MJ, yaitu tiga perempat dari energi awal roda A",
-        "E. 0 MJ, karena momentum sudut sistem kekal selama pengopelan"
+        "A. 500 rad/s; tidak ada energi hilang karena momentum sudut kekal",
+        "B. 250 rad/s; 3,0 MJ energi hilang pada kopling",
+        "C. 375 rad/s; tidak ada energi hilang karena momentum sudut kekal",
+        "D. 375 rad/s; 3,375 MJ energi hilang pada kopling",
+        "E. 375 rad/s; 1,125 MJ energi hilang pada kopling"
       ]
     },
     {
       "no": 5,
-      "tanya": "Dua roda gila X dan Y masing-masing bermomen inersia $40\\ \\mathrm{kg\\,m^2}$ dan $100\\ \\mathrm{kg\\,m^2}$ berputar di ruang hampa dengan laju sudut awal yang sama, 200 rad/s. Keduanya dikenai torsi hambat konstan yang sama besar, 2 N·m, dari bantalan. Berdasarkan alinea 5, pernyataan yang benar mengenai keadaan awal kedua roda adalah ....",
+      "tanya": "Prototipe berputar pada laju sudut maksimum yang aman. Generator hanya efisien pada rentang laju sudut dari laju maksimum tersebut hingga separuhnya, dan melayani beban berdaya konstan 75 kW. Gesekan diabaikan. Lama beban dapat dilayani adalah …",
       "opsi": [
-        "A. Roda Y mengalami perlambatan sudut lebih besar karena energi awalnya lebih besar sehingga energinya terbuang lebih cepat.",
-        "B. Kedua roda mengalami perlambatan sudut yang sama, yaitu $0{,}02\\ \\mathrm{rad/s^2}$, karena torsi hambat yang bekerja sama besar.",
-        "C. Roda X kehilangan energi lebih cepat dalam joule per sekon karena perlambatan sudutnya lebih besar daripada roda Y.",
-        "D. Daya hambat roda Y lebih besar daripada roda X karena momen inersianya lebih besar, tetapi fraksi energi awal yang hilang per sekon sama.",
-        "E. Daya hambat kedua roda sama, yaitu 400 W, sedangkan fraksi energi awal yang hilang per sekon lebih kecil pada roda Y karena energi awalnya lebih besar."
+        "A. 15 s",
+        "B. 30 s",
+        "C. 45 s",
+        "D. 60 s",
+        "E. 120 s"
       ]
     }
   ]
