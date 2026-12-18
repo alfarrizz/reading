@@ -62,6 +62,14 @@
    "mapel": "fisika", 
    "soal": 5,
    "waktu_menit": null
+  }, 
+  {
+   "id": "fisika-03",
+   "judul": "Penerjun Payung: Hukum Newton dan Kecepatan Terminal",
+   "kat": "saintek",
+   "mapel": "fisika", 
+   "soal": 5,
+   "waktu_menit": null
   }
  ]
 }
