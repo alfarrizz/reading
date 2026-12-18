@@ -1,0 +1,30 @@
+{
+  "id": "fisika-02",
+  "jawaban": [
+    {
+      "no": 1,
+      "kunci": "E",
+      "bahas": "Teks menyatakan bahwa pada fluida nyata kekentalan dan pusaran mengubah sebagian energi mekanik menjadi panas, dan bahwa debit ideal yang dihitung dari beda tekanan terukur selalu sedikit lebih besar daripada debit sebenarnya (Cd < 1). Artinya, beda tekanan yang terbaca tidak seluruhnya dipakai untuk menaikkan energi kinetik; sebagian mengimbangi energi yang hilang. Jika seluruh beda tekanan dianggap menaikkan energi kinetik, kecepatan yang dihitung akan melebihi kecepatan sebenarnya. Itu persis isi pilihan E. Pilihan A menggambarkan aliran ideal, bukan fluida nyata. Pilihan B membalik arah galat: beda tekanan terukur lebih besar, bukan lebih kecil, daripada yang diperlukan, sehingga debit ideal terhitung terlalu besar, bukan terlalu kecil. Pilihan C berlebihan: kehilangan energi hanya membuat debit sebenarnya sedikit lebih kecil, dan hubungan tetap dapat dikoreksi dengan Cd. Pilihan D bertentangan dengan asumsi zat cair tak termampatkan yang menjadi dasar persamaan kontinuitas."
+    },
+    {
+      "no": 2,
+      "kunci": "B",
+      "bahas": "Dari P1 − P2 = ½ρ(v2² − v1²) dan v2 = (A1/A2)v1 = 4v1, diperoleh P1 − P2 = ½ρv1²(16 − 1) = 7.500 × v1² (dalam satuan SI, dengan ρ = 1.000 kg/m³). Untuk 30.000 Pa, v1² = 30.000 / 7.500 = 4, sehingga v1 = 2 m/s. Luas bagian lebar A1 = π r² = 3,14 × (0,10 m)² = 0,0314 m². Debit ideal = A1 × v1 = 0,0314 × 2 = 0,0628 m³/s = 62,8 L/s. Debit sebenarnya = Cd × debit ideal = 0,96 × 62,8 ≈ 60,3 L/s. Pengecoh: 15,7 L/s muncul dari mengalikan kecepatan v1 dengan luas leher, padahal v1 adalah kecepatan di bagian lebar sehingga harus dikalikan A1. 62,8 L/s adalah debit ideal yang belum dikoreksi dengan Cd. 65,4 L/s muncul dari membagi, bukan mengalikan, dengan Cd (62,8 / 0,96). 140 L/s muncul dari lupa mengkuadratkan perbandingan luas, yaitu memakai (4 − 1) = 3 alih-alih (16 − 1) = 15, sehingga v1 ≈ 4,47 m/s."
+    },
+    {
+      "no": 3,
+      "kunci": "D",
+      "bahas": "Kavitasi dimulai ketika tekanan mutlak di leher mencapai tekanan uap jenuh air, yaitu 2,3 kPa. Dengan P1 tetap 130 kPa, beda tekanan maksimum yang masih aman adalah 130 − 2,3 = 127,7 kPa. Dari hubungan ideal P1 − P2 = 7.500 × v1²: v1² = 127.700 / 7.500 ≈ 17,03, sehingga v1 ideal ≈ 4,13 m/s. Debit ideal = 0,0314 × 4,13 ≈ 0,1296 m³/s ≈ 129,6 L/s. Karena beda tekanan 127,7 kPa adalah nilai terukur sebenarnya, debit sebenarnya = Cd × debit ideal = 0,96 × 129,6 ≈ 124 L/s. Cara lain yang memberi hasil sama: karena Q ∝ √(P1 − P2), Q = 60,3 × √(127,7 / 30) ≈ 60,3 × 2,06 ≈ 124 L/s. Pengecoh: 130 L/s lupa menerapkan Cd. 135 L/s membagi dengan Cd, padahal Cd < 1 menurunkan debit sebenarnya. 257 L/s menganggap beda tekanan sebanding dengan debit (60,3 × 127,7/30), padahal sebanding dengan kuadrat debit. 120 L/s menyamakan ½ρv2² dengan seluruh 127,7 kPa dan mengabaikan suku ½ρv1², sehingga persamaan yang dipakai tidak sesuai dengan P1 − P2 = ½ρ(v2² − v1²)."
+    },
+    {
+      "no": 4,
+      "kunci": "C",
+      "bahas": "Dengan leher 8 cm, A1/A2 = (20/8)² = 6,25 dan (A1/A2)² ≈ 39,06. Pada v1 = 2 m/s: P1 − P2 = ½ × 1.000 × 2² × (39,06 − 1) = 2.000 × 38,06 ≈ 76.100 Pa ≈ 76 kPa, jauh lebih besar daripada 30 kPa pada leher 10 cm. Beda tekanan yang lebih besar untuk debit yang sama membuat pembacaan manometer lebih peka. Namun tekanan di leher lebih rendah (130 − 76 ≈ 54 kPa), sehingga margin terhadap tekanan uap 2,3 kPa menyempit. Batas kavitasi tercapai pada beda tekanan 127,7 kPa: 127.700 = 2.000 × 38,06 × (v1/2)² memberi v1 ≈ 2,6 m/s, lebih rendah daripada batas pada leher 10 cm (≈ 4,1 m/s). Jadi debit maksimum tanpa kavitasi turun. Pilihan A keliru karena penyempitan menaikkan kecepatan di leher dan beda tekanan, bukan menurunkannya. Pilihan B mengabaikan bahwa beda tekanan bergantung pada geometri, bukan hanya debit. Pilihan D memakai skala yang salah: beda tekanan tidak sebanding dengan rasio luas (6,25/4), tetapi dengan (A1/A2)² − 1, sehingga 47 kPa terlalu kecil. Pilihan E benar pada 76 kPa tetapi keliru dalam arah batas kavitasi: kecepatan leher yang lebih tinggi justru menurunkan tekanan lebih jauh sehingga batas debit turun, bukan naik."
+    },
+    {
+      "no": 5,
+      "kunci": "A",
+      "bahas": "Teks menyatakan bahwa Cd bergantung antara lain pada bilangan Reynolds dan bahwa nilai 0,96 diperoleh dari kalibrasi air pada aliran turbulen. Minyak yang jauh lebih kental memiliki bilangan Reynolds lebih kecil pada laju aliran yang sama, sehingga nilai 0,96 tidak dapat dipindahkan begitu saja. Langkah yang tepat adalah memakai massa jenis minyak dalam persamaan dan mengkalibrasi ulang Cd pada rentang laju aliran minyak. Pilihan B keliru karena Cd tidak hanya ditentukan oleh geometri; teks menyebut bilangan Reynolds. Pilihan C memperlakukan sifat tak termampatkan sebagai satu-satunya syarat, padahal pengaruh kekentalan juga menentukan Cd. Pilihan D berlebihan: persamaan Bernoulli tidak hanya berlaku untuk air, dan kekentalan ditangani melalui koreksi Cd, bukan dengan meninggalkan prinsip kekekalan energi. Pilihan E salah arah: mempersempit leher memang menaikkan beda tekanan (lihat soal 4), tetapi tidak menghilangkan pengaruh kekentalan, dan justru memperbesar risiko kavitasi."
+    }
+  ]
+}
