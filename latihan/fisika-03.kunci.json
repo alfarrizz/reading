@@ -1,0 +1,30 @@
+{
+  "id": "fisika-03",
+  "jawaban": [
+    {
+      "no": 1,
+      "kunci": "D",
+      "bahas": "Menurut teks, kecepatan terminal tercapai ketika $k v^2 = m g$, yaitu saat percepatan nol. Dengan percepatan nol, Hukum II Newton memberikan resultan gaya nol, tetapi itu tidak berarti gaya-gayanya hilang: gaya berat ke bawah dan gaya hambat ke atas tetap bekerja dan besarnya sama. Keduanya bukan pasangan aksi–reaksi karena, menurut Hukum III Newton yang dijelaskan di teks, pasangan aksi–reaksi bekerja pada benda yang berbeda, sedangkan berat dan gaya hambat sama-sama bekerja pada penerjun. Pasangan aksi–reaksi dari gaya berat adalah gaya tarik penerjun pada Bumi, dan pasangan dari gaya hambat adalah gaya penerjun pada udara. Pilihan A keliru karena percepatan nol terjadi justru karena gaya hambat sama dengan berat, bukan karena gaya hambat nol. Pilihan B adalah miskonsepsi umum: sama besar dan berlawanan arah belum cukup untuk menjadi pasangan aksi–reaksi. Pilihan C mencampuradukkan resultan gaya nol dengan tidak adanya gaya. Pilihan E keliru karena gaya hambat yang lebih besar daripada berat menghasilkan percepatan ke atas, bukan kecepatan tetap."
+    },
+    {
+      "no": 2,
+      "kunci": "B",
+      "bahas": "Sebelum parasut dibuka, $k = 0{,}5\\ \\text{kg/m}$. Berat $W = m g = 80 \\times 10 = 800\\ \\text{N}$ ke bawah. Gaya hambat $F_h = k v^2 = 0{,}5 \\times 20^2 = 200\\ \\text{N}$ ke atas. Dengan arah ke bawah positif, $a = \\dfrac{m g - k v^2}{m} = \\dfrac{800 - 200}{80} = \\dfrac{600}{80} = 7{,}5\\ \\text{m/s}^2$. Pengecoh: $2{,}5\\ \\text{m/s}^2$ adalah $\\dfrac{k v^2}{m} = \\dfrac{200}{80}$, yaitu perlambatan akibat hambatan saja, bukan percepatan total. $9{,}9\\ \\text{m/s}^2$ muncul bila hambatan dianggap linear terhadap kecepatan, $\\dfrac{800 - 0{,}5 \\times 20}{80} \\approx 9{,}9$, padahal model dalam teks kuadratik. $10\\ \\text{m/s}^2$ mengabaikan hambatan udara sama sekali. $12{,}5\\ \\text{m/s}^2$ muncul dari menjumlahkan gaya hambat dengan berat ($\\dfrac{800 + 200}{80}$), padahal gaya hambat berlawanan arah dengan berat sehingga harus dikurangkan."
+    },
+    {
+      "no": 3,
+      "kunci": "E",
+      "bahas": "Sesaat setelah parasut dibuka, kecepatan masih $20\\ \\text{m/s}$ karena kecepatan tidak dapat berubah seketika (perubahan seketika memerlukan percepatan tak hingga, sedangkan yang berubah seketika dalam model adalah $k$), tetapi $k$ sudah menjadi $8\\ \\text{kg/m}$. Gaya hambat $F_h = 8 \\times 20^2 = 3.200\\ \\text{N}$ ke atas. Berat $W = 800\\ \\text{N}$ ke bawah. Resultan gaya $= 3.200 - 800 = 2.400\\ \\text{N}$ ke atas, sehingga $a = \\dfrac{2.400}{80} = 30\\ \\text{m/s}^2$ ke atas, yaitu berlawanan arah dengan kecepatan sehingga penerjun diperlambat. Pengecoh: $30\\ \\text{m/s}^2$ ke bawah benar dalam besar tetapi salah arah, karena resultan gaya mengarah ke atas. $40\\ \\text{m/s}^2$ muncul dari mengabaikan berat ($\\dfrac{3.200}{80}$). $50\\ \\text{m/s}^2$ muncul dari menjumlahkan berat dengan gaya hambat ($\\dfrac{3.200 + 800}{80}$). $150\\ \\text{m/s}^2$ muncul dari memakai kecepatan terminal fase badan terbuka ($40\\ \\text{m/s}$) sebagai kecepatan saat parasut dibuka, $\\dfrac{8 \\times 40^2 - 800}{80} = 150$, padahal teks menyebut parasut dibuka pada $20\\ \\text{m/s}$."
+    },
+    {
+      "no": 4,
+      "kunci": "A",
+      "bahas": "Kecepatan terminal $v_t = \\sqrt{\\dfrac{m g}{k}}$. Untuk massa $125\\ \\text{kg}$: $m g = 125 \\times 10 = 1.250\\ \\text{N}$, sehingga $v_t = \\sqrt{\\dfrac{1.250}{0{,}5}} = \\sqrt{2.500} = 50\\ \\text{m/s}$. Sebagai pembanding, penerjun $80\\ \\text{kg}$ memiliki $v_t = \\sqrt{\\dfrac{800}{0{,}5}} = 40\\ \\text{m/s}$. Massa naik $\\dfrac{125}{80} = 1{,}5625$ kali, sedangkan kecepatan terminal naik $\\sqrt{1{,}5625} = 1{,}25$ kali. Pengecoh: $40\\ \\text{m/s}$ menganggap kecepatan terminal tidak bergantung pada massa, padahal $v_t \\propto \\sqrt{m}$ pada $k$ tetap. $62{,}5\\ \\text{m/s}$ menganggap $v_t \\propto m$ ($40 \\times \\dfrac{125}{80}$). $98\\ \\text{m/s}$ menganggap $v_t \\propto m^2$ ($40 \\times 1{,}5625^2 \\approx 98$). $26\\ \\text{m/s}$ menganggap kecepatan terminal berbanding terbalik dengan massa ($40 \\times \\dfrac{80}{125} \\approx 26$); penalaran inersia ini keliru karena massa yang lebih besar juga berarti berat yang lebih besar, dan berat lebih besar memerlukan gaya hambat lebih besar, yaitu kecepatan lebih tinggi, untuk diimbangi."
+    },
+    {
+      "no": 5,
+      "kunci": "C",
+      "bahas": "Kemiringan grafik kecepatan terhadap waktu sama dengan percepatan. Sebelum parasut dibuka, $a = 10 - \\dfrac{0{,}5}{80}v^2 = 10 - 0{,}00625\\,v^2$ (ke bawah positif). Percepatan positif tetapi mengecil seiring bertambahnya $v$, sehingga kecepatan naik dengan kemiringan menurun (pada $v = 20\\ \\text{m/s}$, $a = 7{,}5\\ \\text{m/s}^2$). Setelah parasut dibuka, $a = 10 - \\dfrac{8}{80}v^2 = 10 - 0{,}1\\,v^2$. Pada $v = 20\\ \\text{m/s}$, $a = -30\\ \\text{m/s}^2$, yaitu perlambatan. Ketika $v$ berkurang, besar perlambatan $0{,}1\\,v^2 - 10$ ikut mengecil dan menjadi nol pada $v = 10\\ \\text{m/s}$, yaitu kecepatan terminal baru $\\sqrt{\\dfrac{800}{8}}$. Jadi kecepatan turun dengan kemiringan makin landai mendekati $10\\ \\text{m/s}$ tanpa melampauinya. Pilihan A salah karena kemiringan tetap berarti percepatan konstan, padahal percepatan bergantung pada $v$. Pilihan B salah karena kecepatan tidak dapat berubah seketika; yang berubah seketika dalam model hanyalah percepatan. Pilihan D membalik tren: besar percepatan justru mengecil, bukan membesar, ketika $v$ mendekati $10\\ \\text{m/s}$. Pilihan E salah karena saat $v = 10\\ \\text{m/s}$ gaya hambat sudah sama dengan berat ($8 \\times 10^2 = 800\\ \\text{N}$), sehingga penerjun tidak berhenti dan tidak melambat lebih jauh."
+    }
+  ]
+}
