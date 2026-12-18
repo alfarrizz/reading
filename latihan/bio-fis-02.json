@@ -1,0 +1,74 @@
+{
+  "id": "saintek-02",
+  "kat": "saintek",
+  "subtes": "Literasi Ilmu Pengetahuan",
+  "mapel": "Kedokteran dan Teknologi (Teknologi Biomedis)",
+  "judul": "Ketika Mesin Membaca Retina: Makna Hasil Skrining Berbasis Kecerdasan Buatan",
+  "teks": [
+    "Retinopati diabetik adalah kerusakan pembuluh darah retina akibat kadar gula darah yang tinggi dalam jangka panjang. Penyakit ini sering tidak bergejala pada tahap awal, tetapi dapat berujung pada kebutaan bila terlambat ditangani. Karena itu, pasien diabetes dianjurkan menjalani skrining berkala berupa pemotretan fundus retina. Keterbatasan jumlah dokter spesialis mata di fasilitas kesehatan tingkat pertama mendorong pengembangan perangkat lunak kecerdasan buatan yang membaca foto fundus dan memberinya skor 0–100. Foto dinyatakan positif apabila skornya mencapai atau melampaui suatu ambang, dan pasien dengan hasil positif dirujuk ke dokter mata.",
+    "Mutu uji semacam ini diukur terhadap standar baku, yaitu pemeriksaan oleh dokter spesialis mata. Sensitivitas adalah proporsi pasien sakit yang menghasilkan hasil positif, sedangkan spesifisitas adalah proporsi orang tidak sakit yang menghasilkan hasil negatif. Dari sudut pandang pasien, pertanyaan yang lebih relevan berbeda: seberapa besar kemungkinan seseorang benar-benar sakit setelah hasilnya positif? Pertanyaan ini dijawab oleh nilai prediksi positif (NPP), yaitu proporsi hasil positif yang berasal dari orang sakit. Padanannya, nilai prediksi negatif (NPN), adalah proporsi hasil negatif yang berasal dari orang tidak sakit. Berbeda dari sensitivitas dan spesifisitas, kedua nilai prediksi ini ikut dipengaruhi oleh prevalensi penyakit pada populasi yang diperiksa.",
+    "Perangkat lunak tersebut divalidasi di sebuah rumah sakit rujukan, tempat 20% pasien yang diperiksa menderita retinopati diabetik yang perlu dirujuk. Pada ambang 30, sensitivitasnya 97% dan spesifisitasnya 80%. Pada ambang 50, nilainya masing-masing 90% dan 92%. Pada ambang 70, nilainya masing-masing 78% dan 98%. Untuk keperluan perencanaan, nilai-nilai ini diasumsikan tetap berlaku ketika alat dipakai di puskesmas, yang prevalensi retinopati pada pasien diabetes terdaftarnya diperkirakan 4%. Setiap pasien dengan hasil positif harus dirujuk ke dokter mata, sedangkan pasien dengan hasil negatif dijadwalkan skrining ulang setahun kemudian.",
+    "Dinas kesehatan setempat lalu menguji coba kamera fundus portabel di sebuah kabupaten. Dari 1.000 pasien yang dipotret, 150 foto tidak dapat dinilai oleh perangkat lunak karena kualitas gambarnya buruk, sehingga foto-foto tersebut dikeluarkan dari analisis. Sensitivitas sebesar 90% dilaporkan berdasarkan 850 foto yang tersisa. Laporan itu tidak memuat hasil pemeriksaan dokter mata terhadap 150 pasien yang fotonya dikeluarkan.",
+    "(Seluruh angka dalam teks ini bersifat ilustratif untuk keperluan latihan dan bukan hasil penelitian nyata.)"
+  ],
+  "sumber": "Konsep sensitivitas, spesifisitas, nilai prediksi positif dan negatif, serta pengaruh prevalensi mengacu pada prinsip epidemiologi standar (mis. Gordis, Epidemiology) dan prinsip skrining penyakit (Wilson dan Jungner, Principles and Practice of Screening for Disease, WHO, 1968). Narasi, skenario, dan seluruh angka disusun orisinal dan bersifat ilustratif.",
+  "kredit": "",
+  "waktu_menit": 12,
+  "soal": [
+    {
+      "no": 1,
+      "tanya": "Simpulan yang paling sesuai dengan keseluruhan isi teks adalah ...",
+      "opsi": [
+        "A. Kinerja perangkat lunak kecerdasan buatan menurun di fasilitas kesehatan tingkat pertama, sehingga pemakaiannya sebaiknya dibatasi di rumah sakit rujukan.",
+        "B. Perangkat lunak dengan sensitivitas dan spesifisitas yang tinggi menjamin bahwa sebagian besar pasien dengan hasil positif benar-benar menderita penyakit.",
+        "C. Makna hasil skrining ditentukan oleh ambang, prevalensi penyakit, dan kelengkapan data yang dievaluasi, bukan oleh sensitivitas dan spesifisitas semata.",
+        "D. Ambang skor yang lebih tinggi selalu lebih menguntungkan karena mengurangi hasil positif palsu tanpa mengorbankan pasien yang sebenarnya sakit.",
+        "E. Skrining dengan perangkat lunak kecerdasan buatan dapat menggantikan pemeriksaan dokter mata selama sensitivitasnya mencapai 90% atau lebih."
+      ]
+    },
+    {
+      "no": 2,
+      "tanya": "Perangkat lunak dipakai pada ambang 50 untuk 10.000 pasien diabetes terdaftar di puskesmas dengan prevalensi retinopati 4%. Di antara pasien yang hasilnya positif, proporsi yang benar-benar sakit adalah sekitar ...",
+      "opsi": [
+        "A. 8%",
+        "B. 32%",
+        "C. 47%",
+        "D. 74%",
+        "E. 90%"
+      ]
+    },
+    {
+      "no": 3,
+      "tanya": "Dinas kesehatan hanya mampu menangani paling banyak 600 pasien rujukan untuk setiap 10.000 pasien yang diskrining, dan semua hasil positif harus dirujuk. Dengan prevalensi 4%, ambang yang paling sesuai beserta alasannya adalah ...",
+      "opsi": [
+        "A. Ambang 30, karena sensitivitasnya tertinggi (97%) sehingga paling sedikit pasien sakit yang terlewat dan jumlah rujukan masih dapat ditangani.",
+        "B. Ambang 50, karena kombinasi sensitivitas dan spesifisitasnya paling seimbang sehingga jumlah rujukan mendekati kapasitas yang tersedia.",
+        "C. Ambang 50, karena sensitivitas 90% berarti rujukan hanya sekitar 400 pasien, setara jumlah pasien sakit, sehingga kapasitas mencukupi.",
+        "D. Ambang 70, karena spesifisitas 98% menjamin hampir seluruh pasien yang dirujuk benar-benar sakit sehingga tidak ada rujukan yang sia-sia.",
+        "E. Ambang 70, karena hanya ambang ini yang jumlah rujukannya (sekitar 504 pasien) tidak melampaui kapasitas, dengan konsekuensi sekitar 88 pasien sakit tidak terjaring."
+      ]
+    },
+    {
+      "no": 4,
+      "tanya": "Seandainya alat pada ambang 50 dipakai hanya untuk pasien yang telah menderita diabetes lebih dari sepuluh tahun, dengan prevalensi retinopati 20%, dibandingkan pemakaian pada seluruh pasien terdaftar (prevalensi 4%) dengan sensitivitas dan spesifisitas yang sama, perubahan yang terjadi adalah ...",
+      "opsi": [
+        "A. NPP meningkat menjadi sekitar 74%, sedangkan NPN menurun menjadi sekitar 97%.",
+        "B. NPP meningkat menjadi sekitar 74%, dan NPN juga meningkat karena semakin banyak pasien sakit yang terdeteksi.",
+        "C. NPP menurun karena lebih banyak pasien sakit menghasilkan hasil negatif palsu, sedangkan NPN meningkat.",
+        "D. NPP tetap sekitar 32% karena sensitivitas dan spesifisitas tidak berubah, sedangkan NPN meningkat.",
+        "E. NPP meningkat menjadi sekitar 90% mengikuti sensitivitas, sedangkan NPN menurun menjadi sekitar 92% mengikuti spesifisitas."
+      ]
+    },
+    {
+      "no": 5,
+      "tanya": "Berdasarkan uji coba kamera fundus portabel dalam teks, simpulan yang paling dapat dipertanggungjawabkan mengenai sensitivitas 90% yang dilaporkan adalah ...",
+      "opsi": [
+        "A. Sensitivitas 90% berlaku bagi seluruh 1.000 pasien yang dipotret dengan kamera portabel dalam uji coba tersebut.",
+        "B. Sensitivitas kamera portabel pasti lebih rendah daripada 90% karena 150 foto tidak dapat dinilai oleh perangkat lunak.",
+        "C. Banyaknya foto yang tidak dapat dinilai membuktikan bahwa kamera portabel tidak layak digunakan untuk skrining.",
+        "D. Sensitivitas pada seluruh pasien belum dapat dipastikan, karena status penyakit 150 pasien yang fotonya dikeluarkan tidak diketahui.",
+        "E. Pengeluaran 150 foto tidak memengaruhi sensitivitas, karena hanya mengurangi jumlah sampel dan tidak mengubah proporsi yang dihitung."
+      ]
+    }
+  ]
+}
