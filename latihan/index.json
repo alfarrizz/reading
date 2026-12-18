@@ -54,6 +54,14 @@
    ],
    "soal": 5,
    "waktu_menit": null
+  }, 
+  {
+   "id": "fisika-02",
+   "judul": "Venturimeter: Membaca Debit dari Selisih Tekanan",
+   "kat": "saintek",
+   "mapel": " fisika", 
+   "soal": 5,
+   "waktu_menit": null
   }
  ]
 }
