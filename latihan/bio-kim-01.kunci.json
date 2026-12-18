@@ -4,27 +4,27 @@
   {
    "no": 1,
    "kunci": "D",
-   "bahas": "Baca Gambar 1 di x = 6 mM: kurva K = 45, kurva E = 30 µmol/menit. Penurunan = (45 − 30)/45 = 1/3 ≈ 33%. Jebakan: menghitung penurunan terhadap 30 (50%) atau selisih 15 dianggap persen."
+   "bahas": "Baca Gambar 1 di $x = 6$ mM: kurva K = 45, kurva E = 30 µmol/menit. Penurunan = $\\frac{45-30}{45} = \\frac{1}{3} \\approx 33\\%$. Jebakan: menghitung penurunan terhadap 30 (50%) atau selisih 15 dianggap persen."
   },
   {
    "no": 2,
    "kunci": "A",
-   "bahas": "Vmaks ≈ 60 µmol/menit (dari data 300 mM: laju mendekati 60 di kedua kondisi). Km = [S] saat laju = 30. Kurva K mencapai 30 pada 2 mM; kurva E mencapai 30 pada 6 mM. Jebakan: tertukar urutan K dan E, atau mengira Km adalah nilai laju."
+   "bahas": "$V_{maks} \\approx 60$ µmol/menit (dari data 300 mM: laju mendekati 60 di kedua kondisi). $K_m$ = $[S]$ saat laju = 30. Kurva K mencapai 30 pada 2 mM; kurva E mencapai 30 pada 6 mM. Jebakan: tertukar urutan K dan E, atau mengira $K_m$ adalah nilai laju."
   },
   {
    "no": 3,
    "kunci": "A",
-   "bahas": "Km tampak naik (2 → 6 mM) dan Vmaks tetap ≈ 60 (59,6 vs 58,8 pada 300 mM): ciri inhibisi kompetitif. Inhibitor nonkompetitif justru menurunkan Vmaks dan tidak mengubah Km. Opsi B dan C salah mengaitkan ciri."
+   "bahas": "$K_m$ tampak naik (2 → 6 mM) dan $V_{maks}$ tetap ≈ 60 (59,6 vs 58,8 pada 300 mM): ciri inhibisi kompetitif. Inhibitor nonkompetitif justru menurunkan $V_{maks}$ dan tidak mengubah $K_m$. Opsi B dan C salah mengaitkan ciri."
   },
   {
    "no": 4,
    "kunci": "D",
-   "bahas": "Laju K pada 4 mM = 60×4/(2+4) = 40. Kondisi E: 40 = 60S/(6+S) → 240 + 40S = 60S → S = 12 mM (di Gambar 1, tarik garis y = 40 ke kurva E, x = 12). Jadi perlu 3× lebih pekat, sebanding dengan kenaikan Km 3×."
+   "bahas": "Laju K pada 4 mM: $V = \\frac{60 \\times 4}{2+4} = 40$. Kondisi E: $40 = \\frac{60S}{6+S}$ → $240 + 40S = 60S$ → $S = 12$ mM (di Gambar 1, tarik garis $y = 40$ ke kurva E, lalu baca $x = 12$). Jadi perlu 3× lebih pekat, sebanding dengan kenaikan $K_m$ 3×."
   },
   {
    "no": 5,
    "kunci": "C",
-   "bahas": "Inhibisi kompetitif bersifat reversibel dan bergantung rasio konsentrasi. Pada metanol sangat tinggi laju E tetap mendekati Vmaks yang sama (58,8 µmol/menit). Etanol memperlambat, bukan menghentikan. A salah (tidak permanen), B dan D salah (Vmaks tidak berubah), E salah (pengaruh tetap ada, hanya makin kecil pada [S] tinggi)."
+   "bahas": "Inhibisi kompetitif bersifat reversibel dan bergantung rasio konsentrasi. Pada metanol sangat tinggi laju E tetap mendekati $V_{maks}$ yang sama (58,8 µmol/menit). Etanol memperlambat, bukan menghentikan. A salah (tidak permanen), B dan D salah ($V_{maks}$ tidak berubah), E salah (pengaruh tetap ada, hanya makin kecil pada $[S]$ tinggi)."
   }
  ]
 }
