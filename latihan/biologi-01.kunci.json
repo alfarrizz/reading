@@ -1,0 +1,30 @@
+{
+  "id": "biologi-01",
+  "jawaban": [
+    {
+      "no": 1,
+      "kunci": "C",
+      "bahas": "Grafik menunjukkan indeks 62 pada 0 ppt, 100 pada 15 ppt, 91 pada 30 ppt, dan 50 pada 45 ppt. Nilai tertinggi di antara perlakuan yang diuji adalah 15 ppt. Namun, percobaan ini hanya menguji empat tingkat salinitas pada kondisi dan bahan bibit tertentu. Karena itu, hasilnya tidak membuktikan bahwa 15 ppt merupakan optimum bagi semua populasi, tahap pertumbuhan, atau kondisi lapangan."
+    },
+    {
+      "no": 2,
+      "kunci": "B",
+      "bahas": "Air bergerak mengikuti gradien potensial air dari potensial air yang lebih tinggi ke yang lebih rendah. Penambahan garam membuat potensial osmotik larutan tanah lebih negatif dan menurunkan potensial air totalnya. Akibatnya, perbedaan potensial air antara tanah dan jaringan akar mengecil atau dapat menjadi tidak menguntungkan, sehingga penyerapan air lebih sulit walaupun tanah terlihat basah."
+    },
+    {
+      "no": 3,
+      "kunci": "A",
+      "bahas": "Osmolit kompatibel seperti prolin dan gula terlarut dapat terakumulasi untuk membantu menurunkan potensial osmotik sel. Dengan demikian, sel dapat mempertahankan turgor dan hubungan air tanpa harus menaikkan konsentrasi ion anorganik bebas di sitoplasma secara berlebihan. Istilah kompatibel merujuk pada relatif kecilnya gangguan senyawa tersebut terhadap fungsi sel pada rentang konsentrasi fisiologis, bukan berarti senyawa itu sama sekali tidak memiliki efek metabolik."
+    },
+    {
+      "no": 4,
+      "kunci": "B",
+      "bahas": "Sekresi melalui kelenjar garam memindahkan sebagian garam dari jaringan menuju permukaan daun sehingga dapat tertinggal sebagai kristal atau tercuci. Kompartementasi vakuola berbeda: ion dipindahkan ke ruang vakuola di dalam sel, sehingga konsentrasi ion di sitoplasma dapat dijaga lebih rendah. Vakuola tidak menghancurkan unsur Na; ion tetap berupa ion dan hanya dipindahkan lokasinya."
+    },
+    {
+      "no": 5,
+      "kunci": "C",
+      "bahas": "Penurunan relatif dihitung terhadap nilai acuan: (100 − 50) / 100 × 100% = 50%. Jadi, indeks biomassa pada 45 ppt adalah setengah dari nilai pada 15 ppt, atau mengalami penurunan 50%. Perhitungan ini membandingkan indeks biomassa, bukan menyatakan bahwa laju fotosintesis turun dengan persentase yang sama."
+    }
+  ]
+}

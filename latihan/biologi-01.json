@@ -1,0 +1,83 @@
+{
+  "id": "biologi-01",
+  "kat": "saintek",
+  "subtes": "Literasi Ilmu Pengetahuan",
+  "mapel": [
+    "biologi"
+  ],
+  "judul": "Strategi tumbuhan mangrove menghadapi cekaman salinitas",
+  "teks": [
+    "Hutan mangrove tumbuh pada zona pasang-surut yang kadar garam tanahnya dapat berubah mengikuti pasang, hujan, penguapan, dan masukan air tawar. Lingkungan ini menghadirkan dua tantangan fisiologis yang saling berkaitan. Pertama, larutan tanah yang pekat memiliki potensial air lebih rendah sehingga akar lebih sulit menyerap air, meskipun tanah tampak selalu basah. Kedua, ion seperti Na⁺ dan Cl⁻ yang masuk berlebihan dapat mengganggu keseimbangan ion, aktivitas enzim, dan fungsi membran sel.",
+    "Mangrove tidak mengatasi salinitas dengan satu mekanisme yang sama. Pada Avicennia marina, sebagian garam yang telah masuk ke tumbuhan dapat dikeluarkan melalui kelenjar garam khusus pada permukaan daun. Garam yang disekresikan dapat tertinggal sebagai kristal dan kemudian terbilas hujan atau terbawa angin. Sebaliknya, pada sejumlah mangrove seperti Rhizophora, pengendalian masuknya garam melalui jaringan akar merupakan strategi penting. Perbedaan ini tidak berarti satu kelompok hanya memiliki satu mekanisme; eksklusi pada akar, pengaturan ion di dalam jaringan, dan pembuangan garam dapat berkontribusi dengan proporsi berbeda menurut spesies dan kondisi.",
+    "Ion Na⁺ yang lolos dari penyaringan akar tetap perlu dikelola di tingkat sel. Salah satu cara adalah memindahkan sebagian ion ke vakuola, yaitu kompartemen bermembran di dalam sel. Pemisahan ini membantu menjaga konsentrasi Na⁺ di sitoplasma agar tidak terlalu tinggi. Sel juga dapat mengakumulasi zat terlarut organik yang relatif tidak mengganggu metabolisme pada konsentrasi tertentu, misalnya prolin dan gula terlarut. Senyawa semacam ini disebut osmolit kompatibel. Akumulasinya membantu menurunkan potensial osmotik sel sehingga air tetap dapat masuk atau dipertahankan, tanpa harus menaikkan konsentrasi ion anorganik di sitoplasma secara berlebihan.",
+    "Cekaman garam yang berat tetap dapat menurunkan fotosintesis. Penurunan potensial air dapat memicu penutupan sebagian stomata, sehingga difusi CO₂ ke daun berkurang. Pada paparan yang berkepanjangan, ketidakseimbangan ion dan pembentukan spesies oksigen reaktif juga dapat merusak komponen sel, termasuk perangkat fotosintesis. Karena itu, toleransi mangrove merupakan hasil kerja bersama pengaturan air, pengelolaan ion, penyesuaian osmotik, dan perlindungan sel.",
+    "Untuk mengilustrasikan respons pertumbuhan, sekelompok peneliti menumbuhkan bibit A. marina dalam larutan dengan empat tingkat salinitas. Faktor lain—cahaya, suhu, nutrisi, umur bibit, dan lama perlakuan—dibuat sama. Setelah periode pengamatan, biomassa kering rata-rata dinyatakan sebagai indeks relatif; nilai tertinggi dalam kelompok perlakuan ditetapkan 100. Hasilnya ditampilkan pada Gambar 1. Angka tersebut merupakan data hipotetis untuk latihan analisis, bukan klaim bahwa satu tingkat salinitas selalu menjadi kondisi optimum bagi seluruh populasi A. marina.",
+    "Data pertumbuhan perlu ditafsirkan dalam batas rancangan percobaan. Indeks biomassa hanya menggambarkan hasil akumulasi pertumbuhan selama periode tertentu; data itu tidak secara langsung mengukur laju fotosintesis, jumlah garam yang disekresikan, ataupun konsentrasi Na⁺ di sitoplasma. Untuk menguji mekanisme, peneliti perlu menambahkan pengukuran seperti potensial air daun, pertukaran gas, kandungan ion pada jaringan, dan laju sekresi garam."
+  ],
+  "sumber": "Disusun orisinal berdasarkan literatur fisiologi toleransi salinitas mangrove, pengaturan air, eksklusi dan sekresi garam, kompartementasi ion, serta osmolit kompatibel. Grafik menggunakan data hipotetis untuk latihan.",
+  "gambar": [
+    {
+      "id": "G1",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"430\" viewBox=\"0 0 720 430\">\n<rect width=\"720\" height=\"430\" fill=\"#fff\"/>\n<text x=\"360\" y=\"28\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"19\" font-weight=\"bold\" fill=\"#222\">Respons bibit Avicennia marina terhadap salinitas</text>\n<text x=\"360\" y=\"51\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\" fill=\"#555\">Data ilustratif dari percobaan hipotetis; bukan nilai baku spesies</text>\n<line x1=\"90\" y1=\"325\" x2=\"650\" y2=\"325\" stroke=\"#222\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"85\" x2=\"90\" y2=\"325\" stroke=\"#222\" stroke-width=\"2\"/>\n<g stroke=\"#ddd\" stroke-width=\"1\">\n<line x1=\"90\" y1=\"277\" x2=\"650\" y2=\"277\"/><line x1=\"90\" y1=\"229\" x2=\"650\" y2=\"229\"/>\n<line x1=\"90\" y1=\"181\" x2=\"650\" y2=\"181\"/><line x1=\"90\" y1=\"133\" x2=\"650\" y2=\"133\"/>\n<line x1=\"90\" y1=\"85\" x2=\"650\" y2=\"85\"/>\n</g>\n<g font-family=\"Arial\" font-size=\"13\" fill=\"#333\">\n<text x=\"78\" y=\"330\" text-anchor=\"end\">0</text><text x=\"78\" y=\"282\" text-anchor=\"end\">20</text>\n<text x=\"78\" y=\"234\" text-anchor=\"end\">40</text><text x=\"78\" y=\"186\" text-anchor=\"end\">60</text>\n<text x=\"78\" y=\"138\" text-anchor=\"end\">80</text><text x=\"78\" y=\"90\" text-anchor=\"end\">100</text>\n<text x=\"130\" y=\"349\" text-anchor=\"middle\">0</text><text x=\"290\" y=\"349\" text-anchor=\"middle\">15</text>\n<text x=\"450\" y=\"349\" text-anchor=\"middle\">30</text><text x=\"610\" y=\"349\" text-anchor=\"middle\">45</text>\n</g>\n<polyline points=\"130,176.2 290,85 450,106.6 610,205\" fill=\"none\" stroke=\"#237a57\" stroke-width=\"4\"/>\n<g fill=\"#237a57\" stroke=\"#fff\" stroke-width=\"2\">\n<circle cx=\"130\" cy=\"176.2\" r=\"7\"/><circle cx=\"290\" cy=\"85\" r=\"7\"/><circle cx=\"450\" cy=\"106.6\" r=\"7\"/><circle cx=\"610\" cy=\"205\" r=\"7\"/>\n</g>\n<g font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" fill=\"#222\">\n<text x=\"130\" y=\"160\" text-anchor=\"middle\">62</text><text x=\"290\" y=\"70\" text-anchor=\"middle\">100</text>\n<text x=\"450\" y=\"91\" text-anchor=\"middle\">91</text><text x=\"610\" y=\"190\" text-anchor=\"middle\">50</text>\n</g>\n<text x=\"370\" y=\"390\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\" fill=\"#222\">Salinitas larutan (ppt)</text>\n<text transform=\"translate(22 205) rotate(-90)\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\" fill=\"#222\">Indeks biomassa kering relatif</text>\n</svg>",
+      "keterangan": "Gambar 1. Indeks biomassa kering relatif bibit Avicennia marina pada empat tingkat salinitas; data hipotetis."
+    }
+  ],
+  "waktu_menit": 12,
+  "soal": [
+    {
+      "no": 1,
+      "tanya": "Berdasarkan Gambar 1, kesimpulan yang paling tepat adalah ...",
+      "opsi": [
+        "A. Biomassa bibit meningkat sebanding dengan salinitas pada seluruh rentang perlakuan.",
+        "B. Salinitas 0 ppt merupakan kondisi terbaik karena tidak ada ion Na⁺ yang masuk ke akar.",
+        "C. Pada percobaan ini, indeks biomassa tertinggi ditemukan pada 15 ppt, tetapi hasil tersebut tidak cukup untuk menetapkan optimum universal bagi spesies tersebut.",
+        "D. Penurunan biomassa pada 45 ppt membuktikan bahwa seluruh bibit mengalami kematian sebelum pengukuran.",
+        "E. Salinitas tidak memengaruhi pertumbuhan karena semua kelompok menerima intensitas cahaya yang sama."
+      ]
+    },
+    {
+      "no": 2,
+      "tanya": "Tanah mangrove dapat tampak jenuh air, tetapi akar tetap mengalami kesulitan menyerap air ketika salinitas pori tanah meningkat. Penjelasan yang paling sesuai adalah ...",
+      "opsi": [
+        "A. Garam menaikkan potensial air tanah sehingga air bergerak menjauhi akar.",
+        "B. Larutan tanah yang lebih pekat memiliki potensial air lebih rendah, sehingga gradien potensial air untuk masuk ke akar menjadi kurang menguntungkan.",
+        "C. Ion Na⁺ mengubah air menjadi senyawa yang tidak dapat melewati membran biologis.",
+        "D. Kadar garam tinggi selalu menutup seluruh saluran air pada membran akar secara permanen.",
+        "E. Air hanya dapat diserap akar jika konsentrasi garam tanah sama dengan konsentrasi sitoplasma."
+      ]
+    },
+    {
+      "no": 3,
+      "tanya": "Mengapa akumulasi prolin atau gula terlarut dapat membantu sel mangrove menghadapi salinitas tanpa menimbulkan gangguan ionik sebesar akumulasi Na⁺ di sitoplasma?",
+      "opsi": [
+        "A. Osmolit kompatibel membantu penyesuaian osmotik dan, pada konsentrasi fisiologis, relatif tidak mengganggu fungsi makromolekul sel.",
+        "B. Prolin mengubah seluruh Na⁺ menjadi ion K⁺ melalui reaksi enzimatik.",
+        "C. Gula terlarut menghilangkan kebutuhan sel terhadap membran plasma.",
+        "D. Osmolit kompatibel meningkatkan potensial air sitoplasma hingga air keluar dari sel.",
+        "E. Prolin menggantikan fungsi vakuola sebagai tempat penyimpanan seluruh ion anorganik."
+      ]
+    },
+    {
+      "no": 4,
+      "tanya": "Pernyataan yang paling tepat membedakan sekresi garam oleh daun dan kompartementasi ion ke dalam vakuola adalah ...",
+      "opsi": [
+        "A. Keduanya mengeluarkan Na⁺ langsung ke atmosfer melalui stomata.",
+        "B. Sekresi garam memindahkan ion ke permukaan tumbuhan, sedangkan kompartementasi vakuola memisahkan ion dari sitoplasma di dalam sel.",
+        "C. Sekresi garam hanya berlangsung di akar, sedangkan vakuola hanya terdapat pada daun.",
+        "D. Kompartementasi vakuola menghancurkan ion Na⁺ melalui reaksi metabolisme.",
+        "E. Keduanya merupakan proses pasif yang tidak memerlukan protein transpor membran."
+      ]
+    },
+    {
+      "no": 5,
+      "tanya": "Indeks biomassa pada 15 ppt adalah 100, sedangkan pada 45 ppt adalah 50. Jika indeks pada 15 ppt dijadikan acuan, penurunan relatif indeks biomassa pada 45 ppt adalah ...",
+      "opsi": [
+        "A. 25%",
+        "B. 40%",
+        "C. 50%",
+        "D. 75%",
+        "E. 100%"
+      ]
+    }
+  ]
+}
