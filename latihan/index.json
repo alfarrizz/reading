@@ -70,6 +70,14 @@
    "mapel": "fisika", 
    "soal": 5,
    "waktu_menit": null
+  }, 
+  {
+   "id": "fisika-04",
+   "judul": "Roda Gila: Menyimpan Energi dalam Putaran",
+   "kat": "saintek",
+   "mapel": "fisika", 
+   "soal": 5,
+   "waktu_menit": null
   }
  ]
 }
