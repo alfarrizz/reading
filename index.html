@@ -148,6 +148,65 @@
   .lt-bawah { flex: none; display: grid; gap: 8px; }
   .reader-body .katex-display { margin: .5em 0; overflow-x: auto; overflow-y: hidden; }
 
+  /* ---- Tampilan latihan gaya satu halaman (bacaan lipat + kartu opsi) ---- */
+  body.latihan-mode { background: #f8f9fb; }
+  body.latihan-mode .top { display: none; }
+  body.latihan-mode .main { max-width: 760px; padding: 0; }
+  body.latihan-mode #view-lip-latihan { gap: 0; }
+  .lt-head { padding: 10px 16px 6px; background: #fff; border-bottom: 3px solid #e7e9f0; }
+  .lt-bar { gap: 10px; }
+  .lt-bar .back-link { font-size: .95rem; }
+  .lt-prog { margin-left: auto; font: 800 1rem var(--font-display); border: 1.5px solid #dfe2ea; border-radius: 999px; padding: 8px 18px; background: #fff; }
+  .lt-prog[hidden] { display: none; }
+  .lt-ukuran { min-width: 42px; min-height: 40px; border: 1.5px solid #dfe2ea; border-radius: 999px; background: #fff; font: 700 .9rem var(--font-body); cursor: pointer; }
+  .lt-head h1 { font-size: 1rem; margin: 6px 0 2px; font-weight: 700; }
+  .lt-head .read-meta { display: none; }
+  .lt-split { gap: 0; }
+  .lt-scroll { display: block; overflow-y: auto; padding: 16px 16px 24px; -webkit-overflow-scrolling: touch; }
+  .lt-bacaan { background: #fff; border: 1.5px solid #dfe2ea; border-radius: 28px; padding: 6px 22px 22px; margin-bottom: 22px; }
+  .lt-bacaan-head { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 56px; padding: 14px 0 6px; border: 0; background: none; cursor: pointer; text-align: left; font: inherit; }
+  .lt-bacaan-head[hidden] { display: none; }
+  .lt-bacaan-head strong { font: 800 1.05rem var(--font-display); }
+  .lt-bacaan-info { margin-left: auto; font-size: .88rem; color: var(--ink-soft); }
+  .lt-chev { flex: none; transition: transform .18s ease; }
+  .lt-bacaan.tutup .lt-chev { transform: rotate(180deg); }
+  .lt-bacaan.tutup .lt-teks, .lt-bacaan.tutup .reader-src { display: none; }
+  .lt-bacaan .lt-teks { flex: none; overflow: visible; border: 0; border-radius: 0; padding: 12px 0 0; background: none; }
+  .lt-bacaan .lt-teks p { line-height: 2; }
+  .lt-bacaan .reader-src { margin: 12px 0 0; }
+  .lt-panel[hidden] { display: none; }
+  .soal-list { gap: 0; }
+  .soal { background: none; border: 0; box-shadow: none; padding: 0; gap: 14px; }
+  .soal-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .soal-head strong { font: 800 1.35rem var(--font-display); }
+  .soal-head span { color: var(--ink-soft); font-size: 1rem; }
+  .soal-tools { display: flex; gap: 10px; font-size: .9rem; }
+  .soal-tools .alat { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; min-width: 66px; padding: 10px 12px; border: 0; border-radius: 22px; background: #eef0f5; font: 700 .9rem var(--font-body); color: var(--ink); cursor: pointer; }
+  .soal-tools .alat.aktif { background: var(--butter); box-shadow: inset 0 0 0 2px var(--ink); }
+  .soal-tools .alat:disabled { opacity: .45; cursor: default; }
+  .soal-tools .alat svg { width: 24px; height: 24px; }
+  .soal-q { font: 700 1.1rem/1.75 var(--font-body); font-size: calc(var(--read-size, 1.05rem) + .05rem); white-space: pre-line; }
+  .opsi-grup { gap: 14px; }
+  .opsi { position: relative; align-items: center; gap: 16px; padding: 18px 20px; min-height: 76px; border: 1.5px solid #dfe2ea; border-radius: 28px; background: #fff; font-size: calc(var(--read-size, 1.05rem) + .05rem); line-height: 1.8; -webkit-tap-highlight-color: transparent; }
+  .opsi input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none; }
+  .opsi .huruf { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 1.5px solid #cfd3de; border-radius: 50%; font: 700 1.05rem var(--font-body); background: #fff; }
+  .opsi .teks { flex: 1 1 auto; min-width: 0; }
+  .opsi.dipilih { background: var(--lavender); border-color: var(--ink); box-shadow: 0 3px 0 var(--ink); }
+  .opsi.dipilih .huruf { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .opsi.dicoret .teks { text-decoration: line-through; opacity: .45; }
+  .opsi.dicoret { background: #f3f4f8; }
+  .opsi.benar { background: var(--mint); border-color: #2f8f64; box-shadow: none; }
+  .opsi.salah { background: var(--rose); border-color: #c9546a; box-shadow: none; }
+  .bahas { border: 1.5px dashed #b9bdcc; border-radius: 20px; padding: 14px 16px; margin-top: 4px; }
+  .lt-nav { margin-top: 26px; }
+  .lt-bawah { flex: none; display: grid; grid-template-columns: 64px 1fr; gap: 14px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px)); background: #fff; border-top: 1.5px solid #e7e9f0; }
+  .lt-bawah[hidden] { display: none; }
+  .lt-btn-prev, .lt-btn-next { min-height: 60px; border-radius: 999px; font: 800 1.1rem var(--font-body); cursor: pointer; }
+  .lt-btn-prev { border: 1.5px solid #dfe2ea; background: #fff; font-size: 1.5rem; color: var(--ink); }
+  .lt-btn-next { border: 0; background: var(--ink); color: #fff; }
+  .lt-btn-next.belum { background: #e3e5ec; color: var(--ink-soft); }
+  .lt-btn-prev:disabled, .lt-btn-next:disabled { opacity: .45; cursor: default; }
+
   @media (min-width: 900px) { body { font-size: 17px; } .main { padding-top: 36px; } .reads { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .read-card { transition: none; } }
 </style>
@@ -233,29 +292,35 @@
     <header class="lt-head">
       <div class="lt-bar">
         <a class="back-link" id="lt-back" href="#reading">&larr; Kembali</a>
+        <span class="lt-prog" id="lt-prog" hidden></span>
         <span class="lt-tools">
-          <button class="btn btn-small" type="button" id="lt-minus" aria-label="Perkecil huruf">A&minus;</button>
-          <button class="btn btn-small" type="button" id="lt-plus" aria-label="Perbesar huruf">A+</button>
+          <button class="lt-ukuran" type="button" id="lt-minus" aria-label="Perkecil huruf">A&minus;</button>
+          <button class="lt-ukuran" type="button" id="lt-plus" aria-label="Perbesar huruf">A+</button>
         </span>
       </div>
       <div class="read-meta" id="lt-meta"></div>
       <h1 id="lt-title"></h1>
     </header>
     <section class="lt-split">
-      <article class="reader-body lt-teks" id="lt-body"></article>
-      <p class="reader-src" id="lt-src"></p>
-      <div class="lt-soal-panel" id="lt-panel" hidden>
-        <div class="lt-scroll" id="lt-scroll">
+      <div class="lt-scroll" id="lt-scroll">
+        <div class="lt-bacaan" id="lt-bacaan">
+          <button class="lt-bacaan-head" type="button" id="lt-bacaan-head" aria-expanded="true" aria-controls="lt-body" hidden>
+            <strong>Bacaan</strong>
+            <span class="lt-bacaan-info" id="lt-bacaan-info"></span>
+            <svg class="lt-chev" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <article class="reader-body lt-teks" id="lt-body"></article>
+          <p class="reader-src" id="lt-src"></p>
+        </div>
+        <div class="lt-panel" id="lt-panel" hidden>
           <section class="hasil" id="lt-hasil" hidden></section>
-          <nav class="lt-nav" id="lt-nav" aria-label="Nomor soal"></nav>
           <ol class="soal-list" id="lt-soal"></ol>
+          <nav class="lt-nav" id="lt-nav" aria-label="Nomor soal"></nav>
         </div>
-        <div class="lt-bawah">
-          <div class="lt-aksi">
-            <button class="btn" type="button" id="lt-prev">&larr; Sebelumnya</button>
-            <button class="btn btn-main" type="button" id="lt-next">Berikutnya &rarr;</button>
-          </div>
-        </div>
+      </div>
+      <div class="lt-bawah" id="lt-bawah" hidden>
+        <button class="lt-btn-prev" type="button" id="lt-prev" aria-label="Soal sebelumnya">&larr;</button>
+        <button class="lt-btn-next" type="button" id="lt-next">Selanjutnya &rarr;</button>
       </div>
     </section>
   </div>
@@ -547,6 +612,8 @@
     body.innerHTML = ""; document.getElementById("lt-soal").innerHTML = ""; document.getElementById("lt-nav").innerHTML = "";
     document.getElementById("lt-hasil").hidden = true;
     document.getElementById("lt-panel").hidden = true;
+    document.getElementById("lt-bawah").hidden = true; document.getElementById("lt-bacaan-head").hidden = true;
+    document.getElementById("lt-prog").hidden = true; document.getElementById("lt-bacaan").classList.remove("tutup");
     document.getElementById("lt-title").textContent = "";
     document.getElementById("lt-meta").innerHTML = ""; document.getElementById("lt-src").textContent = "";
     body.appendChild(el("p", null, "Memuat latihan..."));
@@ -599,6 +666,8 @@
       btns[i].className = c.join(" ");
       btns[i].setAttribute("aria-current", String(i === lt.cur));
     });
+    var cs = j.soal && j.soal[lt.cur], nx = document.getElementById("lt-next");
+    if (cs && nx) nx.classList.toggle("belum", !lt.selesai && !document.querySelector('input[name="q' + cs.no + '"]:checked'));
   }
 
   function tampilSoal(i, gulir) {
@@ -607,7 +676,9 @@
     Array.prototype.forEach.call(document.querySelectorAll("#lt-soal > li"), function (li, idx) { li.hidden = idx !== lt.cur; });
     var akhir = lt.cur === lt.n - 1, next = document.getElementById("lt-next");
     document.getElementById("lt-prev").disabled = lt.cur === 0;
-    next.textContent = lt.selesai ? "Berikutnya \u2192" : (akhir ? "Kumpulkan jawaban" : "Berikutnya \u2192");
+    next.textContent = lt.selesai ? "Selanjutnya \u2192" : (akhir ? "Kumpulkan jawaban" : "Selanjutnya \u2192");
+    var pg = document.getElementById("lt-prog"); pg.hidden = false; pg.textContent = (lt.cur + 1) + "/" + lt.n;
+    document.getElementById("lt-bacaan-info").textContent = "Soal " + (lt.cur + 1) + " dari " + lt.n + " untuk bacaan ini";
     next.disabled = lt.selesai && akhir;
     perbaruiNav();
     document.getElementById("lt-scroll").scrollTop = 0; // panel soal kembali ke atas; teks di atas tidak bergeser
@@ -626,6 +697,9 @@
     setReadSize(readSize());
 
     var body = document.getElementById("lt-body"); body.innerHTML = "";
+    document.getElementById("lt-bacaan").classList.remove("tutup");
+    document.getElementById("lt-bacaan-head").hidden = false; document.getElementById("lt-bacaan-head").setAttribute("aria-expanded", "true");
+    document.getElementById("lt-bawah").hidden = false;
     var teks = typeof j.teks === "string" ? j.teks.split(/\n{2,}/) : (j.teks || []);
     teks.forEach(function (par) { par = String(par).trim(); if (par) body.appendChild(el("p", null, par)); });
     (j.gambar || []).forEach(function (g) { var f = buatGambar(g); if (f) body.appendChild(f); });
@@ -637,22 +711,41 @@
     lt.n = daftar.length; lt.cur = 0; lt.status = {};
     daftar.forEach(function (s, idx) {
       var li = el("li", "soal"); li.setAttribute("data-no", String(s.no)); li.hidden = true;
-      li.appendChild(el("p", "soal-q", s.no + ". " + s.tanya));
+      var hd = el("div", "soal-head"); hd.appendChild(el("strong", null, "Soal " + s.no)); hd.appendChild(el("span", null, lipLabelMapel(j)));
+      li.appendChild(hd);
+      var tools = el("div", "soal-tools"), rc = el("input"), coretAktif = false;
+      rc.type = "checkbox"; rc.name = "r" + s.no; rc.hidden = true; rc.addEventListener("change", perbaruiNav);
+      var bRagu = el("button", "alat"); bRagu.type = "button";
+      bRagu.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4h11l-2 4.5L17 13H6"/></svg><span>Ragu</span>';
+      bRagu.setAttribute("aria-pressed", "false");
+      bRagu.addEventListener("click", function () { rc.checked = !rc.checked; bRagu.classList.toggle("aktif", rc.checked); bRagu.setAttribute("aria-pressed", String(rc.checked)); perbaruiNav(); });
+      var bCoret = el("button", "alat"); bCoret.type = "button";
+      bCoret.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16M4 16h16M3 3l18 18"/></svg><span>Coret</span>';
+      bCoret.setAttribute("aria-pressed", "false");
+      bCoret.addEventListener("click", function () { coretAktif = !coretAktif; bCoret.classList.toggle("aktif", coretAktif); bCoret.setAttribute("aria-pressed", String(coretAktif)); });
+      tools.appendChild(bRagu); tools.appendChild(bCoret); tools.appendChild(rc);
+      li.appendChild(tools);
+      li.appendChild(el("p", "soal-q", s.tanya));
       var grup = el("div", "opsi-grup");
       (s.opsi || []).forEach(function (o) {
-        var lab = el("label", "opsi"), inp = el("input");
-        inp.type = "radio"; inp.name = "q" + s.no; inp.value = String(o).charAt(0).toUpperCase();
+        var lab = el("label", "opsi"), inp = el("input"), huruf = String(o).charAt(0).toUpperCase();
+        inp.type = "radio"; inp.name = "q" + s.no; inp.value = huruf;
         inp.addEventListener("change", function () {
           Array.prototype.forEach.call(grup.children, function (c) { c.classList.remove("dipilih"); });
-          lab.classList.add("dipilih"); perbaruiNav();
+          lab.classList.remove("dicoret"); lab.classList.add("dipilih"); perbaruiNav();
         });
-        lab.appendChild(inp); lab.appendChild(el("span", null, o)); grup.appendChild(lab);
+        lab.addEventListener("click", function (ev) {
+          if (!coretAktif || lt.selesai) return;
+          ev.preventDefault(); lab.classList.toggle("dicoret");
+          if (lab.classList.contains("dicoret") && inp.checked) { inp.checked = false; lab.classList.remove("dipilih"); perbaruiNav(); }
+        });
+        lab.appendChild(inp);
+        lab.appendChild(el("span", "huruf", huruf));
+        lab.appendChild(el("span", "teks", String(o).replace(/^\s*[A-Ea-e]\s*[.)]\s*/, "")));
+        grup.appendChild(lab);
       });
       li.appendChild(grup);
-      var tools = el("div", "soal-tools"), rl = el("label"), rc = el("input");
-      rc.type = "checkbox"; rc.name = "r" + s.no; rc.addEventListener("change", perbaruiNav);
-      rl.appendChild(rc); rl.appendChild(document.createTextNode(" Ragu-ragu"));
-      tools.appendChild(rl); li.appendChild(tools); box.appendChild(li);
+      box.appendChild(li);
       var nb = el("button", null, String(s.no)); nb.type = "button"; nb.setAttribute("aria-label", "Soal " + s.no);
       nb.addEventListener("click", function () { tampilSoal(idx, true); }); nav.appendChild(nb);
     });
@@ -724,7 +817,7 @@
     h.appendChild(el("p", null, "Waktu " + fmtWaktu(detik) + (j.waktu_menit ? " (target " + j.waktu_menit + " menit)." : ".")));
     if (salahYakin.length) h.appendChild(el("p", null, "Salah padahal yakin: soal " + salahYakin.join(", ") + ". Ini tanda salah konsep, bukan kurang teliti; baca pembahasannya lebih dulu."));
     if (benarRagu.length) h.appendChild(el("p", null, "Benar tetapi ragu: soal " + benarRagu.join(", ") + ". Konsepnya belum kokoh, ulangi nanti."));
-    h.appendChild(el("p", "read-note", "Pilih nomor soal di bawah teks untuk membaca pembahasan tiap soal."));
+    h.appendChild(el("p", "read-note", "Pilih nomor soal di bagian bawah untuk membaca pembahasan tiap soal."));
     var ringkas = j.id + " | jawaban: " + (j.soal || []).map(function (s) { return s.no + "." + (jawab[s.no] || "-"); }).join(" ") +
       " | skor " + benar + "/" + total + " | waktu " + fmtWaktu(detik) + " | ragu: " + (ragu.length ? ragu.join(",") : "-");
     var salin = el("button", "btn btn-small", "Salin ringkasan hasil");
@@ -749,6 +842,10 @@
     if (!lt.selesai && lt.cur === lt.n - 1) kumpulkanLatihan(); else tampilSoal(lt.cur + 1, true);
   });
   document.getElementById("lt-prev").addEventListener("click", function () { tampilSoal(lt.cur - 1, true); });
+  document.getElementById("lt-bacaan-head").addEventListener("click", function () {
+    var bc = document.getElementById("lt-bacaan"), t = bc.classList.toggle("tutup");
+    this.setAttribute("aria-expanded", String(!t));
+  });
   document.getElementById("lt-minus").addEventListener("click", function () { setReadSize(readSize() - .1); });
   document.getElementById("lt-plus").addEventListener("click", function () { setReadSize(readSize() + .1); });
 
