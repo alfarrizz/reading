@@ -1,0 +1,30 @@
+{
+ "id": "fisika-01",
+ "jawaban": [
+  {
+   "no": 1,
+   "kunci": "B",
+   "bahas": "Kurva memotong sumbu V di 12 V saat $I = 0$, jadi $\\varepsilon = 12$ V. Besar kemiringan $= \\frac{12\\ \\text{V}}{24\\ \\text{A}}$, sehingga $r = 0{,}5\\ \\Omega$. Jebakan: membalik rasio ($\\frac{24}{12} = 2$) atau mengira 24 (arus hubung singkat) sebagai GGL."
+  },
+  {
+   "no": 2,
+   "kunci": "D",
+   "bahas": "Puncak Gambar 1(b) ada di $I = 12$ A, saat $V = 6$ V: $P = VI = 6 \\times 12 = 72$ W. Dengan rumus, $P_{maks} = \\frac{\\varepsilon^2}{4r} = \\frac{12^2}{4 \\times 0{,}5} = 72$ W. Jebakan: 144 W berasal dari $\\varepsilon \\times 12$ A, yaitu memakai GGL, bukan tegangan terminal."
+  },
+  {
+   "no": 3,
+   "kunci": "E",
+   "bahas": "Daya maksimum terjadi saat $R = r = 0{,}5\\ \\Omega$ (pada $I = 12$ A). Efisiensi $\\eta = \\frac{V}{\\varepsilon} = \\frac{6}{12} = 50\\%$. Efisiensi 100% hanya tercapai saat tidak ada arus (tidak ada daya terbuang di $r$), tetapi saat itu daya beban juga nol."
+  },
+  {
+   "no": 4,
+   "kunci": "C",
+   "bahas": "Dua baterai identik paralel: GGL tetap 12 V, hambatan dalam menjadi $r' = \\frac{r}{2} = 0{,}25\\ \\Omega$. Maka $P_{maks} = \\frac{\\varepsilon^2}{4r'} = \\frac{12^2}{4 \\times 0{,}25} = 144$ W, dua kali lipat, bukan tetap 72 W. Jebakan: 576 W berasal dari memakai $\\frac{\\varepsilon^2}{r'}$ tanpa faktor 4."
+  },
+  {
+   "no": 5,
+   "kunci": "A",
+   "bahas": "Pada $R = 0$: $V = \\varepsilon - I r = 12 - 24 \\times 0{,}5 = 0$, sehingga $P = VI = 0$ (Gambar 1(b) turun ke nol di 24 A). Daya beban maksimum justru di $I = 12$ A, setengah arus hubung singkat. Opsi C salah: $I^2 r$ adalah daya yang terbuang di hambatan dalam, bukan daya beban."
+  }
+ ]
+}

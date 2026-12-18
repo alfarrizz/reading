@@ -1,0 +1,82 @@
+{
+ "id": "fisika-01",
+ "kat": "saintek",
+ "subtes": "Literasi Ilmu Pengetahuan",
+ "mapel": [
+  "fisika"
+ ],
+ "judul": "Hambatan dalam baterai dan daya keluaran",
+ "teks": [
+  "Baterai bukan sumber tegangan yang ideal. Di dalam baterai terdapat hambatan dalam $r$ yang membuat tegangan pada terminalnya turun ketika baterai mengalirkan arus. Jika gaya gerak listrik (GGL) baterai adalah $\\varepsilon$ dan arus yang mengalir adalah $I$, tegangan terminal dinyatakan dengan persamaan berikut.",
+  "$$V = \\varepsilon - I r$$",
+  "Tegangan terminal inilah yang tersedia bagi rangkaian luar. Daya yang diserap beban adalah $P = VI$, sedangkan sebagian daya lainnya terbuang sebagai kalor pada hambatan dalam. Dengan demikian, daya keluaran baterai dapat ditulis sebagai berikut.",
+  "$$P = \\varepsilon I - I^2 r$$",
+  "Sebuah baterai diuji dengan mengubah hambatan beban $R$ secara bertahap, lalu arus dan tegangan terminalnya dicatat. Hasilnya ditampilkan pada Gambar 1: bagian (a) menunjukkan tegangan terminal terhadap arus, dan bagian (b) menunjukkan daya keluaran terhadap arus. Pengujian berakhir pada arus 24 A, yaitu ketika kedua terminal baterai dihubung-singkat ($R = 0$). Efisiensi baterai didefinisikan sebagai perbandingan daya yang diserap beban terhadap daya total yang dihasilkan baterai, yaitu $\\eta = \\dfrac{VI}{\\varepsilon I}$."
+ ],
+ "sumber": "Disusun orisinal berdasarkan konsep GGL, hambatan dalam, dan transfer daya maksimum pada rangkaian arus searah; data bersifat ilustratif.",
+ "gambar": [
+  {
+   "id": "G1",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 548\" width=\"480\" height=\"548\" font-family=\"Arial, Helvetica, sans-serif\">\n<rect width=\"480\" height=\"548\" fill=\"#ffffff\"/>\n<text x=\"12\" y=\"20\" font-size=\"15\" font-weight=\"bold\" fill=\"#222\">(a) Tegangan terminal terhadap arus</text>\n<line x1=\"64\" y1=\"214.0\" x2=\"450\" y2=\"214.0\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"219.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">0</text>\n<line x1=\"64\" y1=\"199.0\" x2=\"450\" y2=\"199.0\" stroke=\"#ececec\"/>\n<line x1=\"64\" y1=\"184.0\" x2=\"450\" y2=\"184.0\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"189.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">2</text>\n<line x1=\"64\" y1=\"169.0\" x2=\"450\" y2=\"169.0\" stroke=\"#ececec\"/>\n<line x1=\"64\" y1=\"154.0\" x2=\"450\" y2=\"154.0\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"159.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">4</text>\n<line x1=\"64\" y1=\"139.0\" x2=\"450\" y2=\"139.0\" stroke=\"#ececec\"/>\n<line x1=\"64\" y1=\"124.0\" x2=\"450\" y2=\"124.0\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"129.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">6</text>\n<line x1=\"64\" y1=\"109.0\" x2=\"450\" y2=\"109.0\" stroke=\"#ececec\"/>\n<line x1=\"64\" y1=\"94.0\" x2=\"450\" y2=\"94.0\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"99.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">8</text>\n<line x1=\"64\" y1=\"79.0\" x2=\"450\" y2=\"79.0\" stroke=\"#ececec\"/>\n<line x1=\"64\" y1=\"64.0\" x2=\"450\" y2=\"64.0\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"69.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">10</text>\n<line x1=\"64\" y1=\"49.0\" x2=\"450\" y2=\"49.0\" stroke=\"#ececec\"/>\n<line x1=\"64\" y1=\"34.0\" x2=\"450\" y2=\"34.0\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"39.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">12</text>\n<line x1=\"64.0\" y1=\"34\" x2=\"64.0\" y2=\"214\" stroke=\"#d2d2d2\"/>\n<text x=\"64.0\" y=\"233\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">0</text>\n<line x1=\"96.2\" y1=\"34\" x2=\"96.2\" y2=\"214\" stroke=\"#efefef\"/>\n<line x1=\"128.3\" y1=\"34\" x2=\"128.3\" y2=\"214\" stroke=\"#d2d2d2\"/>\n<text x=\"128.3\" y=\"233\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">4</text>\n<line x1=\"160.5\" y1=\"34\" x2=\"160.5\" y2=\"214\" stroke=\"#efefef\"/>\n<line x1=\"192.7\" y1=\"34\" x2=\"192.7\" y2=\"214\" stroke=\"#d2d2d2\"/>\n<text x=\"192.7\" y=\"233\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">8</text>\n<line x1=\"224.8\" y1=\"34\" x2=\"224.8\" y2=\"214\" stroke=\"#efefef\"/>\n<line x1=\"257.0\" y1=\"34\" x2=\"257.0\" y2=\"214\" stroke=\"#d2d2d2\"/>\n<text x=\"257.0\" y=\"233\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">12</text>\n<line x1=\"289.2\" y1=\"34\" x2=\"289.2\" y2=\"214\" stroke=\"#efefef\"/>\n<line x1=\"321.3\" y1=\"34\" x2=\"321.3\" y2=\"214\" stroke=\"#d2d2d2\"/>\n<text x=\"321.3\" y=\"233\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">16</text>\n<line x1=\"353.5\" y1=\"34\" x2=\"353.5\" y2=\"214\" stroke=\"#efefef\"/>\n<line x1=\"385.7\" y1=\"34\" x2=\"385.7\" y2=\"214\" stroke=\"#d2d2d2\"/>\n<text x=\"385.7\" y=\"233\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">20</text>\n<line x1=\"417.8\" y1=\"34\" x2=\"417.8\" y2=\"214\" stroke=\"#efefef\"/>\n<line x1=\"450.0\" y1=\"34\" x2=\"450.0\" y2=\"214\" stroke=\"#d2d2d2\"/>\n<text x=\"450.0\" y=\"233\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">24</text>\n<line x1=\"64\" y1=\"34\" x2=\"64\" y2=\"214\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"64\" y1=\"214\" x2=\"450\" y2=\"214\" stroke=\"#222\" stroke-width=\"2\"/>\n<path d=\"M64.0,34.0 L68.0,35.9 L72.0,37.8 L76.1,39.6 L80.1,41.5 L84.1,43.4 L88.1,45.2 L92.1,47.1 L96.2,49.0 L100.2,50.9 L104.2,52.8 L108.2,54.6 L112.2,56.5 L116.3,58.4 L120.3,60.2 L124.3,62.1 L128.3,64.0 L132.4,65.9 L136.4,67.8 L140.4,69.6 L144.4,71.5 L148.4,73.4 L152.5,75.2 L156.5,77.1 L160.5,79.0 L164.5,80.9 L168.5,82.8 L172.6,84.6 L176.6,86.5 L180.6,88.4 L184.6,90.2 L188.6,92.1 L192.7,94.0 L196.7,95.9 L200.7,97.8 L204.7,99.6 L208.8,101.5 L212.8,103.4 L216.8,105.2 L220.8,107.1 L224.8,109.0 L228.9,110.9 L232.9,112.8 L236.9,114.6 L240.9,116.5 L244.9,118.4 L249.0,120.2 L253.0,122.1 L257.0,124.0 L261.0,125.9 L265.0,127.8 L269.1,129.6 L273.1,131.5 L277.1,133.4 L281.1,135.2 L285.1,137.1 L289.2,139.0 L293.2,140.9 L297.2,142.8 L301.2,144.6 L305.2,146.5 L309.3,148.4 L313.3,150.2 L317.3,152.1 L321.3,154.0 L325.4,155.9 L329.4,157.8 L333.4,159.6 L337.4,161.5 L341.4,163.4 L345.5,165.2 L349.5,167.1 L353.5,169.0 L357.5,170.9 L361.5,172.8 L365.6,174.6 L369.6,176.5 L373.6,178.4 L377.6,180.2 L381.6,182.1 L385.7,184.0 L389.7,185.9 L393.7,187.8 L397.7,189.6 L401.8,191.5 L405.8,193.4 L409.8,195.2 L413.8,197.1 L417.8,199.0 L421.9,200.9 L425.9,202.8 L429.9,204.6 L433.9,206.5 L437.9,208.4 L442.0,210.2 L446.0,212.1 L450.0,214.0\" fill=\"none\" stroke=\"#1f5fbf\" stroke-width=\"3.5\"/>\n<text x=\"257.0\" y=\"254\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">Arus I (A)</text>\n<text transform=\"translate(16,124.0) rotate(-90)\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">Tegangan terminal V (volt)</text>\n<text x=\"12\" y=\"300\" font-size=\"15\" font-weight=\"bold\" fill=\"#222\">(b) Daya keluaran terhadap arus</text>\n<line x1=\"64\" y1=\"494.0\" x2=\"450\" y2=\"494.0\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"499.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">0</text>\n<line x1=\"64\" y1=\"482.8\" x2=\"450\" y2=\"482.8\" stroke=\"#ececec\"/>\n<line x1=\"64\" y1=\"471.5\" x2=\"450\" y2=\"471.5\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"476.5\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">10</text>\n<line x1=\"64\" y1=\"460.2\" x2=\"450\" y2=\"460.2\" stroke=\"#ececec\"/>\n<line x1=\"64\" y1=\"449.0\" x2=\"450\" y2=\"449.0\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"454.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">20</text>\n<line x1=\"64\" y1=\"437.8\" x2=\"450\" y2=\"437.8\" stroke=\"#ececec\"/>\n<line x1=\"64\" y1=\"426.5\" x2=\"450\" y2=\"426.5\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"431.5\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">30</text>\n<line x1=\"64\" y1=\"415.2\" x2=\"450\" y2=\"415.2\" stroke=\"#ececec\"/>\n<line x1=\"64\" y1=\"404.0\" x2=\"450\" y2=\"404.0\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"409.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">40</text>\n<line x1=\"64\" y1=\"392.8\" x2=\"450\" y2=\"392.8\" stroke=\"#ececec\"/>\n<line x1=\"64\" y1=\"381.5\" x2=\"450\" y2=\"381.5\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"386.5\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">50</text>\n<line x1=\"64\" y1=\"370.2\" x2=\"450\" y2=\"370.2\" stroke=\"#ececec\"/>\n<line x1=\"64\" y1=\"359.0\" x2=\"450\" y2=\"359.0\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"364.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">60</text>\n<line x1=\"64\" y1=\"347.8\" x2=\"450\" y2=\"347.8\" stroke=\"#ececec\"/>\n<line x1=\"64\" y1=\"336.5\" x2=\"450\" y2=\"336.5\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"341.5\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">70</text>\n<line x1=\"64\" y1=\"325.2\" x2=\"450\" y2=\"325.2\" stroke=\"#ececec\"/>\n<line x1=\"64\" y1=\"314.0\" x2=\"450\" y2=\"314.0\" stroke=\"#c9c9c9\"/>\n<text x=\"56\" y=\"319.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#222\">80</text>\n<line x1=\"64.0\" y1=\"314\" x2=\"64.0\" y2=\"494\" stroke=\"#d2d2d2\"/>\n<text x=\"64.0\" y=\"513\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">0</text>\n<line x1=\"96.2\" y1=\"314\" x2=\"96.2\" y2=\"494\" stroke=\"#efefef\"/>\n<line x1=\"128.3\" y1=\"314\" x2=\"128.3\" y2=\"494\" stroke=\"#d2d2d2\"/>\n<text x=\"128.3\" y=\"513\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">4</text>\n<line x1=\"160.5\" y1=\"314\" x2=\"160.5\" y2=\"494\" stroke=\"#efefef\"/>\n<line x1=\"192.7\" y1=\"314\" x2=\"192.7\" y2=\"494\" stroke=\"#d2d2d2\"/>\n<text x=\"192.7\" y=\"513\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">8</text>\n<line x1=\"224.8\" y1=\"314\" x2=\"224.8\" y2=\"494\" stroke=\"#efefef\"/>\n<line x1=\"257.0\" y1=\"314\" x2=\"257.0\" y2=\"494\" stroke=\"#d2d2d2\"/>\n<text x=\"257.0\" y=\"513\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">12</text>\n<line x1=\"289.2\" y1=\"314\" x2=\"289.2\" y2=\"494\" stroke=\"#efefef\"/>\n<line x1=\"321.3\" y1=\"314\" x2=\"321.3\" y2=\"494\" stroke=\"#d2d2d2\"/>\n<text x=\"321.3\" y=\"513\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">16</text>\n<line x1=\"353.5\" y1=\"314\" x2=\"353.5\" y2=\"494\" stroke=\"#efefef\"/>\n<line x1=\"385.7\" y1=\"314\" x2=\"385.7\" y2=\"494\" stroke=\"#d2d2d2\"/>\n<text x=\"385.7\" y=\"513\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">20</text>\n<line x1=\"417.8\" y1=\"314\" x2=\"417.8\" y2=\"494\" stroke=\"#efefef\"/>\n<line x1=\"450.0\" y1=\"314\" x2=\"450.0\" y2=\"494\" stroke=\"#d2d2d2\"/>\n<text x=\"450.0\" y=\"513\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">24</text>\n<line x1=\"64\" y1=\"314\" x2=\"64\" y2=\"494\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"64\" y1=\"494\" x2=\"450\" y2=\"494\" stroke=\"#222\" stroke-width=\"2\"/>\n<path d=\"M64.0,494.0 L68.0,487.3 L72.0,480.8 L76.1,474.4 L80.1,468.1 L84.1,462.0 L88.1,456.0 L92.1,450.2 L96.2,444.5 L100.2,438.9 L104.2,433.5 L108.2,428.3 L112.2,423.1 L116.3,418.1 L120.3,413.3 L124.3,408.6 L128.3,404.0 L132.4,399.6 L136.4,395.3 L140.4,391.1 L144.4,387.1 L148.4,383.3 L152.5,379.5 L156.5,375.9 L160.5,372.5 L164.5,369.2 L168.5,366.0 L172.6,363.0 L176.6,360.1 L180.6,357.4 L184.6,354.8 L188.6,352.3 L192.7,350.0 L196.7,347.8 L200.7,345.8 L204.7,343.9 L208.8,342.1 L212.8,340.5 L216.8,339.0 L220.8,337.7 L224.8,336.5 L228.9,335.4 L232.9,334.5 L236.9,333.8 L240.9,333.1 L244.9,332.6 L249.0,332.3 L253.0,332.1 L257.0,332.0 L261.0,332.1 L265.0,332.3 L269.1,332.6 L273.1,333.1 L277.1,333.8 L281.1,334.5 L285.1,335.4 L289.2,336.5 L293.2,337.7 L297.2,339.0 L301.2,340.5 L305.2,342.1 L309.3,343.9 L313.3,345.8 L317.3,347.8 L321.3,350.0 L325.4,352.3 L329.4,354.8 L333.4,357.4 L337.4,360.1 L341.4,363.0 L345.5,366.0 L349.5,369.2 L353.5,372.5 L357.5,375.9 L361.5,379.5 L365.6,383.3 L369.6,387.1 L373.6,391.1 L377.6,395.3 L381.6,399.6 L385.7,404.0 L389.7,408.6 L393.7,413.3 L397.7,418.1 L401.8,423.1 L405.8,428.3 L409.8,433.5 L413.8,438.9 L417.8,444.5 L421.9,450.2 L425.9,456.0 L429.9,462.0 L433.9,468.1 L437.9,474.4 L442.0,480.8 L446.0,487.3 L450.0,494.0\" fill=\"none\" stroke=\"#d9541e\" stroke-width=\"3.5\"/>\n<text x=\"257.0\" y=\"534\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">Arus I (A)</text>\n<text transform=\"translate(16,404.0) rotate(-90)\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">Daya keluaran P (watt)</text>\n</svg>",
+   "keterangan": "Gambar 1. (a) Tegangan terminal dan (b) daya keluaran baterai terhadap arus (data ilustratif)"
+  }
+ ],
+ "waktu_menit": 10,
+ "soal": [
+  {
+   "no": 1,
+   "tanya": "Berdasarkan Gambar 1(a), GGL $\\varepsilon$ dan hambatan dalam $r$ baterai berturut-turut adalah …",
+   "opsi": [
+    "A. 12 V dan 2 Ω",
+    "B. 12 V dan 0,5 Ω",
+    "C. 24 V dan 0,5 Ω",
+    "D. 24 V dan 2 Ω",
+    "E. 12 V dan 24 Ω"
+   ]
+  },
+  {
+   "no": 2,
+   "tanya": "Daya terbesar yang dapat diserap beban dari baterai ini adalah …",
+   "opsi": [
+    "A. 36 W",
+    "B. 48 W",
+    "C. 96 W",
+    "D. 72 W",
+    "E. 144 W"
+   ]
+  },
+  {
+   "no": 3,
+   "tanya": "Pada saat daya yang diserap beban maksimum, hambatan beban $R$ dan efisiensi $\\eta$ baterai berturut-turut adalah …",
+   "opsi": [
+    "A. 1 Ω dan 50%",
+    "B. 1 Ω dan 75%",
+    "C. 0,5 Ω dan 100%",
+    "D. 0 Ω dan 0%",
+    "E. 0,5 Ω dan 50%"
+   ]
+  },
+  {
+   "no": 4,
+   "tanya": "Dua baterai identik dengan karakteristik seperti pada Gambar 1 disusun paralel, lalu dihubungkan ke beban yang hambatannya dapat diatur. Daya terbesar yang dapat diserap beban sekarang adalah …",
+   "opsi": [
+    "A. 36 W",
+    "B. 72 W",
+    "C. 144 W",
+    "D. 288 W",
+    "E. 576 W"
+   ]
+  },
+  {
+   "no": 5,
+   "tanya": "Seorang siswa menyimpulkan: \"Agar daya yang diserap beban sebesar mungkin, hambatan beban harus dibuat sekecil mungkin karena arus yang mengalir menjadi paling besar.\" Tanggapan yang paling tepat adalah …",
+   "opsi": [
+    "A. Salah, karena saat $R = 0$ tegangan terminal nol sehingga daya beban juga nol; daya maksimum dicapai pada arus yang lebih kecil daripada arus hubung singkat.",
+    "B. Benar, karena $P = VI$ dan $I$ mencapai nilai terbesar pada $R = 0$.",
+    "C. Benar, karena $P = I^2 r$ terus naik seiring bertambahnya $I$.",
+    "D. Salah, karena arus terbesar justru terjadi pada hambatan beban yang paling besar.",
+    "E. Salah, karena hambatan dalam baterai menghilang ketika $R$ mengecil."
+   ]
+  }
+ ]
+}
