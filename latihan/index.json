@@ -19,6 +19,14 @@
    "mapel": "fisika",
    "soal": 5,
    "waktu_menit": null
+  },
+  {
+   "id": "kimia-01",
+   "judul": "Pemulihan fosfat dari air limbah melalui pembentukan struvit",
+   "kat": "saintek",
+   "mapel": "kimia",
+   "soal": 5,
+   "waktu_menit": null
   }
  ]
 }
