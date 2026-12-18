@@ -43,6 +43,17 @@
    "mapel": "sastra",
    "soal": 5,
    "waktu_menit": null
+  }, 
+  {
+   "id": "bio-fis-02",
+   "judul": "Ketika Mesin Membaca Retina: Makna Hasil Skrining Berbasis Kecerdasan Buatan",
+   "kat": "saintek",
+   "mapel": [
+    "biologi",
+    "fisika"
+   ],
+   "soal": 5,
+   "waktu_menit": null
   }
  ]
 }
