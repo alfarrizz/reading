@@ -1,0 +1,80 @@
+{
+  "id": "bio-kim-02",
+  "kat": "saintek",
+  "subtes": "Literasi Ilmu Pengetahuan",
+  "mapel": [
+    "biologi", 
+    " kimia"
+  ], 
+  "judul": "Mengukur Potensial Osmotik Sel Tumbuhan melalui Plasmolisis",
+  "teks": [
+    "Sel tumbuhan dibungkus dinding sel yang kaku, sedangkan sebagian besar ruang di dalamnya ditempati vakuola sentral yang dibatasi membran tonoplas. Kombinasi kedua struktur ini membuat sel tumbuhan menanggapi lingkungan berair dengan cara yang berbeda dari sel hewan. Ketika sel hewan ditempatkan di air murni, sel dapat membengkak hingga pecah. Sel tumbuhan umumnya tidak pecah karena dinding sel menahan pengembangan protoplas. Tahanan itu menimbulkan tekanan turgor yang menopang jaringan herba dan mengatur gerak sel penjaga stomata. Sebaliknya, ketika sel tumbuhan berada dalam larutan yang lebih pekat, air keluar dari vakuola dan protoplas menyusut hingga terlepas dari dinding sel. Peristiwa ini disebut plasmolisis.",
+    "Arah perpindahan air melintasi membran yang bersifat selektif permeabel ditentukan oleh potensial air ($\\Psi_w$), yaitu jumlah potensial osmotik ($\\Psi_s$) dan potensial tekanan ($\\Psi_p$): $\\Psi_w = \\Psi_s + \\Psi_p$. Air bergerak spontan dari wilayah berpotensial air lebih tinggi ke wilayah berpotensial air lebih rendah hingga keduanya sama. Potensial osmotik larutan bernilai negatif dan dihitung dengan persamaan van 't Hoff, $\\Psi_s = -i\\,C\\,R\\,T$, dengan $i$ faktor van 't Hoff, $C$ molaritas zat terlarut, $R$ tetapan gas, dan $T$ suhu mutlak. Pada percobaan di bawah, hasil kali $RT$ dibulatkan menjadi 25 L·bar/mol sehingga $\\Psi_s$ dinyatakan dalam bar, dan $\\Psi_p$ larutan di wadah terbuka dianggap nol. Faktor $i$ menyatakan jumlah partikel efektif yang dihasilkan satu satuan rumus zat terlarut. Sukrosa tidak terurai di dalam air sehingga $i = 1$. Nilai ideal $i$ untuk NaCl adalah 2, yaitu bila setiap satuan rumus terurai menjadi dua ion yang bergerak bebas tanpa saling memengaruhi.",
+    "Seorang siswa menentukan potensial osmotik cairan sel epidermis sisik umbi bawang merah (Allium cepa). Warna ungu pada sel berasal dari antosianin yang larut dalam vakuola sehingga batas protoplas mudah diamati. Irisan epidermis direndam selama 30 menit dalam larutan sukrosa dengan konsentrasi bervariasi, kemudian 100 sel dihitung di bawah mikroskop. Keadaan plasmolisis insipien, yaitu saat protoplas baru akan terlepas dari dinding sel dan $\\Psi_p = 0$, ditetapkan secara operasional sebagai konsentrasi larutan yang membuat 50% sel terplasmolisis. Pada keadaan itu, $\\Psi_s$ cairan sel sama dengan $\\Psi_s$ larutan luar. Percobaan kemudian diulang dengan NaCl sebagai pembanding. Data pada Tabel 1 sampai Tabel 3 bersifat ilustratif.",
+    "Tabel 1. Sel terplasmolisis pada larutan sukrosa setelah 30 menit (dari 100 sel)\n\n| Konsentrasi sukrosa (M) | 0,10 | 0,15 | 0,20 | 0,25 | 0,30 | 0,40 |\n|---|---|---|---|---|---|---|\n| Sel terplasmolisis (%) | 0 | 4 | 22 | 50 | 78 | 100 |",
+    "Tabel 2. Sel terplasmolisis pada larutan NaCl setelah 30 menit (dari 100 sel)\n\n| Konsentrasi NaCl (M) | 0,08 | 0,11 | 0,14 | 0,17 | 0,20 |\n|---|---|---|---|---|---|\n| Sel terplasmolisis (%) | 4 | 21 | 50 | 80 | 96 |",
+    "Pengamatan dilanjutkan untuk melihat kestabilan plasmolisis. Irisan direndam dalam sukrosa 0,40 M atau NaCl 0,30 M, lalu persentase sel yang masih terplasmolisis dicatat pada tiga waktu pengamatan.",
+    "Tabel 3. Sel terplasmolisis menurut lama perendaman (dari 100 sel)\n\n| Perlakuan | 30 menit (%) | 90 menit (%) | 180 menit (%) |\n|---|---|---|---|\n| Sukrosa 0,40 M | 100 | 100 | 100 |\n| NaCl 0,30 M | 100 | 85 | 40 |",
+    "Sebagai kontrol, sebagian irisan direbus selama lima menit sebelum direndam dalam sukrosa 0,40 M. Tidak satu pun sel pada irisan rebus menunjukkan plasmolisis, dan larutan perendam perlahan berubah menjadi ungu."
+  ],
+  "sumber": "Konsep potensial air, plasmolisis, dan persamaan van 't Hoff mengacu pada Taiz, L., Zeiger, E., Møller, I.M., & Murphy, A. (2015). Plant Physiology and Development (6th ed.). Sinauer Associates. Seluruh data pada Tabel 1–3 bersifat ilustratif dan bukan hasil penelitian nyata.",
+  "kredit": "Teks orisinal; tidak memuat karya berhak cipta pihak lain.",
+  "waktu_menit": 12,
+  "soal": [
+    {
+      "no": 1,
+      "tanya": "Berdasarkan Tabel 1 dan ketentuan operasional pada bacaan, potensial osmotik rata-rata cairan sel epidermis tersebut adalah ...",
+      "opsi": [
+        "A. −10,00 bar",
+        "B. −7,50 bar",
+        "C. −6,25 bar",
+        "D. −5,00 bar",
+        "E. −3,75 bar"
+      ]
+    },
+    {
+      "no": 2,
+      "tanya": "Irisan epidermis yang sama kemudian direndam dalam larutan sukrosa 0,10 M hingga tercapai kesetimbangan. Jika volume sel dianggap sama dengan volumenya saat plasmolisis insipien, potensial tekanan sel pada kesetimbangan adalah ...",
+      "opsi": [
+        "A. +3,75 bar",
+        "B. +2,50 bar",
+        "C. +6,25 bar",
+        "D. −3,75 bar",
+        "E. +8,75 bar"
+      ]
+    },
+    {
+      "no": 3,
+      "tanya": "Dengan menganggap $\\Psi_s$ cairan sel pada plasmolisis insipien sama untuk kedua larutan, nilai faktor van 't Hoff NaCl dari data dan penjelasannya yang paling tepat adalah ...",
+      "opsi": [
+        "A. $i \\approx 0{,}56$; satu satuan rumus NaCl menyumbang kurang dari satu partikel efektif dibandingkan sukrosa.",
+        "B. $i \\approx 1{,}79$; NaCl hanya terionisasi sebagian di dalam air sehingga jumlah partikel efektif kurang dari dua.",
+        "C. $i \\approx 2{,}00$; NaCl terionisasi sempurna sehingga satu satuan rumus selalu menyumbang tepat dua partikel.",
+        "D. $i \\approx 3{,}57$; setiap ion Na⁺ dan Cl⁻ menyumbang dua partikel efektif sehingga jumlahnya berlipat.",
+        "E. $i \\approx 1{,}79$; NaCl terurai menjadi dua ion, tetapi tarikan antarion menurunkan jumlah partikel efektif."
+      ]
+    },
+    {
+      "no": 4,
+      "tanya": "Berdasarkan Tabel 3 dan data lain pada bacaan, kesimpulan yang paling tepat mengenai turunnya persentase sel terplasmolisis pada NaCl 0,30 M adalah ...",
+      "opsi": [
+        "A. Sel dalam NaCl mati sehingga protoplasnya mengembang kembali dan menempel pada dinding sel.",
+        "B. Ion Na⁺ dan Cl⁻ perlahan masuk ke dalam sel sehingga $\\Psi_s$ cairan sel menurun dan air kembali masuk.",
+        "C. NaCl melonggarkan dinding sel sehingga $\\Psi_p$ meningkat dan protoplas kembali menekan dinding.",
+        "D. $\\Psi_s$ NaCl 0,30 M lebih tinggi daripada sukrosa 0,40 M sehingga air perlahan masuk kembali ke sel.",
+        "E. Membran sel menjadi lebih permeabel terhadap air sehingga arah perpindahan air berbalik ke dalam sel."
+      ]
+    },
+    {
+      "no": 5,
+      "tanya": "Hasil pada irisan kontrol yang direbus paling tepat ditafsirkan bahwa ...",
+      "opsi": [
+        "A. dinding sel sudah cukup menahan perpindahan air sehingga sel mati tidak dapat mengalami plasmolisis.",
+        "B. antosianin yang merembes menurunkan potensial osmotik larutan luar sehingga selisih potensial air terhadap sel hilang.",
+        "C. panas meningkatkan tekanan turgor sehingga protoplas terus terdorong dan menempel pada dinding sel.",
+        "D. plasmolisis memerlukan membran hidup yang selektif permeabel; pada membran rusak, zat terlarut dan pigmen melintas bebas.",
+        "E. sukrosa 0,40 M menjadi hipotonik terhadap sel yang telah direbus karena potensial osmotik sel turun akibat panas."
+      ]
+    }
+  ]
+}
