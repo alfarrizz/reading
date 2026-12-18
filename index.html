@@ -92,6 +92,28 @@
   .saran-bar .read-note { margin: 0; }
   .foot { margin-top: 30px; font-size: .86rem; color: var(--ink-soft); display: grid; gap: 6px; }
 
+  /* ---- Literasi Ilmu Pengetahuan (latihan soal) ---- */
+  :root { --rose: #ffd6dd; }
+  #bc-lang { flex-wrap: wrap; overflow-x: visible; }
+  figure.gambar { margin: 18px 0 0; }
+  figure.gambar img { display: block; width: 100%; max-width: 680px; height: auto; margin: 0 auto; background: #fff; border: 2px solid var(--ink); border-radius: 12px; }
+  figure.gambar figcaption { margin-top: 6px; font-size: .88rem; color: var(--ink-soft); text-align: center; }
+  .timer { font: 700 1rem var(--font-brand); border: 2px solid var(--ink); border-radius: 999px; padding: 4px 12px; background: var(--butter); }
+  .soal-list { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+  .soal { background: var(--white); border: 2px solid var(--ink); border-radius: 16px; padding: 14px 16px; display: grid; gap: 10px; box-shadow: 3px 3px 0 var(--ink); }
+  .soal-q { font-weight: 600; }
+  .opsi-grup { display: grid; gap: 8px; }
+  .opsi { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; min-height: 46px; border: 2px solid var(--ink); border-radius: 12px; background: var(--paper); cursor: pointer; }
+  .opsi input { margin-top: 5px; width: 18px; height: 18px; flex: none; accent-color: var(--ink); }
+  .opsi.dipilih { background: var(--lavender); }
+  .opsi.benar { background: var(--mint); }
+  .opsi.salah { background: var(--rose); }
+  .soal-tools { font-size: .88rem; color: var(--ink-soft); }
+  .bahas { border: 2px dashed var(--ink); border-radius: 12px; padding: 10px 12px; background: var(--white); font-size: .95rem; }
+  .hasil { background: var(--butter); border: 2px solid var(--ink); border-radius: 16px; padding: 16px; display: grid; gap: 8px; box-shadow: 3px 3px 0 var(--ink); }
+  .hasil[hidden] { display: none; }
+  .hasil h2 { font-size: 1.3rem; font-weight: 800; }
+
   @media (min-width: 900px) { body { font-size: 17px; } .main { padding-top: 36px; } .reads { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .read-card { transition: none; } }
 </style>
@@ -149,6 +171,48 @@
     <p class="reader-src" id="rd-src"></p>
     <div class="solve-actions">
       <button class="btn btn-main" type="button" id="rd-done">Selesai baca</button>
+    </div>
+  </div>
+
+  <!-- LITERASI ILMU PENGETAHUAN: PILIH MAPEL -->
+  <div class="view" id="view-lip-mapel" hidden>
+    <header class="page-title">
+      <a class="back-link" href="#reading">&larr; Literasi Ilmu Pengetahuan</a>
+      <h1 id="lm-title"></h1>
+      <p id="lm-desc"></p>
+    </header>
+    <ul class="reads" id="lm-list"></ul>
+  </div>
+
+  <!-- LITERASI ILMU PENGETAHUAN: DAFTAR TEKS -->
+  <div class="view" id="view-lip-daftar" hidden>
+    <header class="page-title">
+      <a class="back-link" id="ld-back" href="#reading">&larr; Kembali</a>
+      <h1 id="ld-title"></h1>
+      <p id="ld-desc"></p>
+    </header>
+    <ul class="reads" id="ld-list"></ul>
+  </div>
+
+  <!-- LITERASI ILMU PENGETAHUAN: LATIHAN -->
+  <div class="view reader" id="view-lip-latihan" hidden>
+    <header>
+      <a class="back-link" id="lt-back" href="#reading">&larr; Kembali</a>
+      <div class="read-meta" id="lt-meta"></div>
+      <h1 id="lt-title"></h1>
+    </header>
+    <div class="reader-tools">
+      <button class="btn btn-small" type="button" id="lt-minus" aria-label="Perkecil huruf">A&minus;</button>
+      <button class="btn btn-small" type="button" id="lt-plus" aria-label="Perbesar huruf">A+</button>
+      <span class="timer" id="lt-timer" aria-label="Waktu pengerjaan">00:00</span>
+    </div>
+    <section class="hasil" id="lt-hasil" hidden></section>
+    <article class="reader-body" id="lt-body"></article>
+    <p class="reader-src" id="lt-src"></p>
+    <ol class="soal-list" id="lt-soal"></ol>
+    <div class="solve-actions">
+      <button class="btn btn-main" type="button" id="lt-kumpul">Kumpulkan jawaban</button>
+      <button class="btn" type="button" id="lt-ulang" hidden>Kerjakan ulang</button>
     </div>
   </div>
 
@@ -211,6 +275,7 @@
   try { curArt = JSON.parse(sessionStorage.getItem("lh-cur") || "null"); } catch (e) { curArt = null; }
 
   function muatArtikel() {
+    if (bcLang === "lip") { artTok++; artLoading = false; renderReading(); return; } // latihan LIP tidak memakai daftar artikel
     var tok = ++artTok;
     artLoading = true; artError = ""; ART = []; artUpdate = "";
     renderReading();
@@ -237,8 +302,11 @@
 
   function renderReading() {
     var list = document.getElementById("reads");
-    chipRow(document.getElementById("bc-lang"), [{ k: "id", label: "Indonesia" }, { k: "en", label: "English" }], bcLang, function (k) { bcLang = k; if (k !== "id") bcPer = 0; pilihFilter(); });
-    chipRow(document.getElementById("bc-kat"), [{ k: "saintek", label: "Saintek" }, { k: "soshum", label: "Soshum" }], bcKat, function (k) { bcKat = k; pilihFilter(); });
+    chipRow(document.getElementById("bc-lang"), [{ k: "id", label: "Indonesia" }, { k: "en", label: "English" }, { k: "lip", label: "Literasi Ilmu Pengetahuan" }], bcLang, function (k) { bcLang = k; if (k !== "id") bcPer = 0; if (k === "lip") { artTok++; renderReading(); } else pilihFilter(); });
+    chipRow(document.getElementById("bc-kat"), [{ k: "saintek", label: "Saintek" }, { k: "soshum", label: "Soshum" }], bcLang === "lip" ? "" : bcKat, function (k) {
+      if (bcLang === "lip") { location.hash = "#lip-" + k; return; } // LIP: buka halaman pilihan mapel
+      bcKat = k; pilihFilter();
+    });
     var perBox = document.getElementById("bc-per");
     perBox.hidden = bcLang !== "id";
     document.getElementById("bc-note").hidden = bcLang !== "id" || !bcPer;
@@ -246,6 +314,14 @@
     document.getElementById("bc-update").textContent = artUpdate;
 
     list.innerHTML = "";
+    if (bcLang === "lip") {
+      document.getElementById("bc-update").textContent = "";
+      var lih = el("li"), eh = el("p", "empty");
+      eh.appendChild(el("strong", null, "Literasi Ilmu Pengetahuan"));
+      eh.appendChild(document.createTextNode("Latihan soal berbasis teks, gambar, dan data. Pilih Saintek atau Soshum di atas untuk memilih mata pelajaran."));
+      lih.appendChild(eh); list.appendChild(lih);
+      return;
+    }
     if (artLoading) { list.appendChild(el("li", null, "Memuat artikel...")); return; }
     var shown = ART.filter(function (a) { return !DIBACA[a.link]; });
     if (!shown.length) {
@@ -282,7 +358,7 @@
   function readSize() { return parseFloat(simpanGet("lh-read-size", "1.05")) || 1.05; }
   function setReadSize(v) {
     v = Math.min(1.6, Math.max(.9, v));
-    document.getElementById("rd-body").style.setProperty("--read-size", v + "rem");
+    ["rd-body", "lt-body"].forEach(function (id) { document.getElementById(id).style.setProperty("--read-size", v + "rem"); });
     simpanSet("lh-read-size", String(v));
   }
   function openBaca() {
@@ -325,6 +401,262 @@
     }).catch(function () { if (tok === openTok) cadangan(); });
   }
 
+  // ---------- Literasi Ilmu Pengetahuan (latihan soal) ----------
+  // Data: latihan/index.json (daftar), latihan/<id>.json (teks + soal), latihan/<id>.kunci.json (kunci, dimuat setelah dikumpulkan)
+  var LIP_MAPEL = {
+    saintek: { label: "Saintek", desc: "Pilih mata pelajaran. Campuran berisi teks lintas mapel, misalnya biologi + kimia atau fisika + kimia.",
+      items: [{ k: "fisika", label: "Fisika" }, { k: "kimia", label: "Kimia" }, { k: "biologi", label: "Biologi" }, { k: "campuran", label: "Campuran" }] },
+    soshum: { label: "Soshum", desc: "Pilih mata pelajaran.",
+      items: [{ k: "ekonomi", label: "Ekonomi" }, { k: "geografi", label: "Geografi" }, { k: "sastra", label: "Sastra (puisi)" }, { k: "sejarah", label: "Sejarah" }] }
+  };
+  var LIP_NAMA = { fisika: "Fisika", kimia: "Kimia", biologi: "Biologi", ekonomi: "Ekonomi", geografi: "Geografi", sastra: "Sastra", sejarah: "Sejarah" };
+  var LIP = null, lipLoading = false, lipError = "", lipCbs = [];
+  var lt = { tok: 0, timer: null, t0: 0, paket: null, selesai: false };
+
+  function muatLip(cb) {
+    if (LIP) { cb(); return; }
+    lipCbs.push(cb);
+    if (lipLoading) return;
+    lipLoading = true;
+    getJson("latihan/index.json").then(function (j) { LIP = (j && j.paket) || []; lipError = ""; })
+      .catch(function () { LIP = null; lipError = "Daftar latihan belum bisa dimuat. Periksa koneksi, lalu muat ulang halaman."; })
+      .then(function () { lipLoading = false; var c = lipCbs; lipCbs = []; c.forEach(function (f) { f(); }); });
+  }
+  function lipKategori(p) { var m = [].concat(p.mapel || []); return p.kat === "saintek" && m.length > 1 ? "campuran" : (m[0] || ""); }
+  function lipLabelMapel(p) { return [].concat(p.mapel || []).map(function (m) { return LIP_NAMA[m] || m; }).join(" + "); }
+  function lipHasil() { try { return JSON.parse(simpanGet("lh-lip-hasil", "{}")) || {}; } catch (e) { return {}; } }
+  function fmtWaktu(d) { var m = Math.floor(d / 60), s = d % 60; return (m < 10 ? "0" : "") + m + ":" + (s < 10 ? "0" : "") + s; }
+  function hentikanTimer() { if (lt.timer) { clearInterval(lt.timer); lt.timer = null; } }
+  function jalankanTimer() {
+    hentikanTimer();
+    var out = document.getElementById("lt-timer");
+    out.textContent = fmtWaktu(Math.floor((Date.now() - lt.t0) / 1000));
+    lt.timer = setInterval(function () { out.textContent = fmtWaktu(Math.floor((Date.now() - lt.t0) / 1000)); }, 1000);
+  }
+  function parseLip(name) {
+    var p = name.split("-");
+    if (p[0] !== "lip") return null;
+    if (p.length === 2 && p[1] === "latihan") return { t: "latihan" };
+    var k = LIP_MAPEL[p[1]]; if (!k) return null;
+    if (p.length === 2) return { t: "mapel", kat: p[1] };
+    if (p.length === 3 && k.items.some(function (i) { return i.k === p[2]; })) return { t: "daftar", kat: p[1], mapel: p[2] };
+    return null;
+  }
+
+  function openLipMapel(kat) {
+    bcLang = "lip";
+    var m = LIP_MAPEL[kat];
+    document.title = "Literasi Ilmu Pengetahuan " + m.label + " - LumenHist Reading";
+    document.getElementById("lm-title").textContent = "Literasi Ilmu Pengetahuan: " + m.label;
+    document.getElementById("lm-desc").textContent = m.desc;
+    function gambar() {
+      var list = document.getElementById("lm-list"); list.innerHTML = "";
+      m.items.forEach(function (it) {
+        var li = el("li"), a = el("a", "read-card");
+        a.href = "#lip-" + kat + "-" + it.k;
+        a.appendChild(el("h3", null, it.label));
+        var n = LIP ? LIP.filter(function (p) { return p.kat === kat && lipKategori(p) === it.k; }).length : null;
+        a.appendChild(el("span", "read-meta", n === null ? (lipError || "Memuat...") : n + " teks"));
+        li.appendChild(a); list.appendChild(li);
+      });
+    }
+    gambar(); muatLip(gambar);
+  }
+
+  function openLipDaftar(kat, mapel) {
+    bcLang = "lip";
+    var item = LIP_MAPEL[kat].items.filter(function (i) { return i.k === mapel; })[0];
+    document.title = item.label + " - Literasi Ilmu Pengetahuan";
+    var back = document.getElementById("ld-back");
+    back.href = "#lip-" + kat; back.textContent = "\u2190 " + LIP_MAPEL[kat].label;
+    document.getElementById("ld-title").textContent = item.label;
+    document.getElementById("ld-desc").textContent = "Pilih teks, kerjakan soalnya di sini, lalu kumpulkan untuk melihat kunci dan pembahasan.";
+    function gambar() {
+      var list = document.getElementById("ld-list"); list.innerHTML = "";
+      if (!LIP) { list.appendChild(el("li", null, lipError || "Memuat latihan...")); return; }
+      var ada = LIP.filter(function (p) { return p.kat === kat && lipKategori(p) === mapel; });
+      if (!ada.length) {
+        var li0 = el("li"), e = el("p", "empty");
+        e.appendChild(el("strong", null, "Belum ada teks untuk " + item.label));
+        e.appendChild(document.createTextNode("Teks baru akan ditambahkan secara bertahap."));
+        li0.appendChild(e); list.appendChild(li0); return;
+      }
+      var hasil = lipHasil();
+      ada.forEach(function (p) {
+        var li = el("li"), a = el("a", "read-card");
+        a.href = "#lip-latihan";
+        a.addEventListener("click", function () { try { sessionStorage.setItem("lh-lip-cur", p.id); } catch (e) {} });
+        var meta = el("div", "read-meta");
+        meta.appendChild(el("span", "tag lang", lipLabelMapel(p)));
+        if (p.soal) meta.appendChild(el("span", "tag", p.soal + " soal"));
+        if (p.waktu_menit) meta.appendChild(el("span", null, "target " + p.waktu_menit + " menit"));
+        a.appendChild(meta);
+        a.appendChild(el("h3", null, p.judul));
+        var r = hasil[p.id];
+        if (r && r.length) { var l = r[r.length - 1]; a.appendChild(el("span", "read-meta", "Terakhir: " + l.benar + "/" + l.total + " \u00b7 " + fmtWaktu(l.detik))); }
+        li.appendChild(a); list.appendChild(li);
+      });
+    }
+    gambar(); muatLip(gambar);
+  }
+
+  function openLatihan() {
+    bcLang = "lip";
+    var id = null;
+    try { id = sessionStorage.getItem("lh-lip-cur"); } catch (e) {}
+    if (!id) { location.replace("#reading"); return; }
+    var tok = ++lt.tok; hentikanTimer(); lt.selesai = false; lt.paket = null;
+    var body = document.getElementById("lt-body");
+    body.innerHTML = ""; document.getElementById("lt-soal").innerHTML = "";
+    document.getElementById("lt-hasil").hidden = true;
+    document.getElementById("lt-kumpul").hidden = true; document.getElementById("lt-ulang").hidden = true;
+    document.getElementById("lt-timer").textContent = "00:00";
+    document.getElementById("lt-title").textContent = "";
+    document.getElementById("lt-meta").innerHTML = ""; document.getElementById("lt-src").textContent = "";
+    body.appendChild(el("p", null, "Memuat latihan..."));
+    getJson("latihan/" + encodeURIComponent(id) + ".json").then(function (j) {
+      if (tok !== lt.tok) return;
+      if (!j || !j.soal) throw new Error("kosong");
+      lt.paket = j; renderLatihan(j);
+    }).catch(function () {
+      if (tok !== lt.tok) return;
+      body.innerHTML = ""; body.appendChild(el("p", null, "Latihan belum bisa dimuat. Periksa koneksi, lalu muat ulang halaman."));
+    });
+  }
+
+  function renderLatihan(j) {
+    document.title = j.judul + " - LumenHist Reading";
+    document.getElementById("lt-title").textContent = j.judul;
+    var kat = j.kat === "soshum" ? "soshum" : "saintek";
+    var back = document.getElementById("lt-back");
+    back.href = "#lip-" + kat + "-" + lipKategori(j); back.textContent = "\u2190 Daftar teks";
+    var meta = document.getElementById("lt-meta"); meta.innerHTML = "";
+    meta.appendChild(el("span", "tag lang", LIP_MAPEL[kat].label));
+    meta.appendChild(el("span", "tag", lipLabelMapel(j)));
+    meta.appendChild(el("span", null, (j.soal || []).length + " soal" + (j.waktu_menit ? " \u00b7 target " + j.waktu_menit + " menit" : "")));
+    setReadSize(readSize());
+
+    var body = document.getElementById("lt-body"); body.innerHTML = "";
+    var teks = typeof j.teks === "string" ? j.teks.split(/\n{2,}/) : (j.teks || []);
+    teks.forEach(function (par) { par = String(par).trim(); if (par) body.appendChild(el("p", null, par)); });
+    (j.gambar || []).forEach(function (g) {
+      var srcImg = String(g.src || "");
+      if (!/^[\w\/.\-]+\.(svg|png|jpe?g|webp)$/i.test(srcImg) || srcImg.indexOf("..") !== -1) return;
+      var f = el("figure", "gambar"), im = el("img");
+      im.src = srcImg; im.alt = g.keterangan || "Gambar soal";
+      f.appendChild(im);
+      if (g.keterangan) f.appendChild(el("figcaption", null, g.keterangan));
+      body.appendChild(f);
+    });
+    document.getElementById("lt-src").textContent = j.sumber ? "(" + j.sumber + ")" : "";
+
+    var box = document.getElementById("lt-soal"); box.innerHTML = "";
+    (j.soal || []).forEach(function (s) {
+      var li = el("li", "soal"); li.setAttribute("data-no", String(s.no));
+      li.appendChild(el("p", "soal-q", s.no + ". " + s.tanya));
+      var grup = el("div", "opsi-grup");
+      (s.opsi || []).forEach(function (o) {
+        var lab = el("label", "opsi"), inp = el("input");
+        inp.type = "radio"; inp.name = "q" + s.no; inp.value = String(o).charAt(0).toUpperCase();
+        inp.addEventListener("change", function () {
+          Array.prototype.forEach.call(grup.children, function (c) { c.classList.remove("dipilih"); });
+          lab.classList.add("dipilih");
+        });
+        lab.appendChild(inp); lab.appendChild(el("span", null, o)); grup.appendChild(lab);
+      });
+      li.appendChild(grup);
+      var tools = el("div", "soal-tools"), rl = el("label"), rc = el("input");
+      rc.type = "checkbox"; rc.name = "r" + s.no;
+      rl.appendChild(rc); rl.appendChild(document.createTextNode(" Ragu-ragu"));
+      tools.appendChild(rl); li.appendChild(tools); box.appendChild(li);
+    });
+
+    document.getElementById("lt-hasil").hidden = true;
+    var kumpul = document.getElementById("lt-kumpul");
+    kumpul.hidden = false; kumpul.disabled = false;
+    document.getElementById("lt-ulang").hidden = true;
+    lt.selesai = false; lt.t0 = Date.now(); jalankanTimer();
+    window.scrollTo(0, 0);
+  }
+
+  function salinTeks(teks, btn) {
+    function ok() { btn.textContent = "Tersalin"; }
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(teks).then(ok, function () {}); return; }
+    var ta = document.createElement("textarea"); ta.value = teks; document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); ok(); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  function kumpulkanLatihan() {
+    var j = lt.paket; if (!j || lt.selesai) return;
+    var jawab = {}, ragu = [], kosong = 0;
+    (j.soal || []).forEach(function (s) {
+      var c = document.querySelector('input[name="q' + s.no + '"]:checked');
+      jawab[s.no] = c ? c.value : "";
+      if (!c) kosong++;
+      var r = document.querySelector('input[name="r' + s.no + '"]');
+      if (r && r.checked) ragu.push(s.no);
+    });
+    if (kosong && !window.confirm(kosong + " soal belum dijawab. Tetap kumpulkan?")) return;
+    lt.selesai = true; hentikanTimer();
+    var detik = Math.floor((Date.now() - lt.t0) / 1000);
+    var kumpul = document.getElementById("lt-kumpul"); kumpul.disabled = true;
+    getJson("latihan/" + encodeURIComponent(j.id) + ".kunci.json").then(function (k) {
+      tampilkanHasil(j, k, jawab, ragu, detik);
+    }).catch(function () {
+      lt.selesai = false; kumpul.disabled = false; jalankanTimer();
+      window.alert("Kunci belum bisa dimuat. Periksa koneksi, lalu tekan Kumpulkan jawaban lagi.");
+    });
+  }
+
+  function tampilkanHasil(j, k, jawab, ragu, detik) {
+    var map = {}; (k.jawaban || []).forEach(function (x) { map[x.no] = x; });
+    var box = document.getElementById("lt-soal");
+    var benar = 0, salahYakin = [], benarRagu = [], total = (j.soal || []).length;
+    (j.soal || []).forEach(function (s) {
+      var info = map[s.no] || {}, key = info.kunci || "", pilih = jawab[s.no];
+      var ok = !!pilih && pilih === key, isRagu = ragu.indexOf(s.no) !== -1;
+      if (ok) benar++;
+      if (pilih && !ok && !isRagu) salahYakin.push(s.no);
+      if (ok && isRagu) benarRagu.push(s.no);
+      var li = box.querySelector('li[data-no="' + s.no + '"]');
+      if (!li) return;
+      Array.prototype.forEach.call(li.querySelectorAll("label.opsi"), function (lab) {
+        var inp = lab.querySelector("input"); inp.disabled = true;
+        if (inp.value === key) lab.classList.add("benar"); else if (inp.value === pilih) lab.classList.add("salah");
+      });
+      var cb = li.querySelector('input[type="checkbox"]'); if (cb) cb.disabled = true;
+      var b = el("div", "bahas");
+      b.appendChild(el("strong", null, (pilih ? (ok ? "Benar. " : "Salah, kunci " + key + ". ") : "Tidak dijawab, kunci " + key + ". ")));
+      b.appendChild(document.createTextNode(info.bahas || ""));
+      li.appendChild(b);
+    });
+
+    var h = document.getElementById("lt-hasil"); h.innerHTML = "";
+    h.appendChild(el("h2", null, "Skor " + benar + " dari " + total));
+    h.appendChild(el("p", null, "Waktu " + fmtWaktu(detik) + (j.waktu_menit ? " (target " + j.waktu_menit + " menit)." : ".")));
+    if (salahYakin.length) h.appendChild(el("p", null, "Salah padahal yakin: soal " + salahYakin.join(", ") + ". Ini tanda salah konsep, bukan kurang teliti; baca pembahasannya lebih dulu."));
+    if (benarRagu.length) h.appendChild(el("p", null, "Benar tetapi ragu: soal " + benarRagu.join(", ") + ". Konsepnya belum kokoh, ulangi nanti."));
+    var ringkas = j.id + " | jawaban: " + (j.soal || []).map(function (s) { return s.no + "." + (jawab[s.no] || "-"); }).join(" ") +
+      " | skor " + benar + "/" + total + " | waktu " + fmtWaktu(detik) + " | ragu: " + (ragu.length ? ragu.join(",") : "-");
+    var salin = el("button", "btn btn-small", "Salin ringkasan hasil");
+    salin.type = "button"; salin.addEventListener("click", function () { salinTeks(ringkas, salin); });
+    h.appendChild(salin); h.hidden = false;
+
+    var all = lipHasil(), arr = all[j.id] || [];
+    arr.push({ benar: benar, total: total, detik: detik, t: Date.now(), jawab: jawab, ragu: ragu });
+    all[j.id] = arr.slice(-10); simpanSet("lh-lip-hasil", JSON.stringify(all));
+
+    document.getElementById("lt-kumpul").hidden = true;
+    document.getElementById("lt-ulang").hidden = false;
+    window.scrollTo(0, 0);
+  }
+
+  document.getElementById("lt-kumpul").addEventListener("click", kumpulkanLatihan);
+  document.getElementById("lt-ulang").addEventListener("click", openLatihan);
+  document.getElementById("lt-minus").addEventListener("click", function () { setReadSize(readSize() - .1); });
+  document.getElementById("lt-plus").addEventListener("click", function () { setReadSize(readSize() + .1); });
+
   // ---------- tombol ----------
   document.getElementById("rd-done").addEventListener("click", function () { tandaiDibaca(curArt); location.hash = "#reading"; });
   document.getElementById("rd-minus").addEventListener("click", function () { setReadSize(readSize() - .1); });
@@ -354,13 +686,19 @@
   var loadedOnce = false;
   function route() {
     var name = (location.hash || "#reading").slice(1);
-    if (name !== "baca") name = "reading";
-    document.getElementById("view-reading").hidden = name !== "reading";
-    document.getElementById("view-baca").hidden = name !== "baca";
-    if (name === "reading") {
+    var lip = parseLip(name);
+    var view = name === "baca" ? "baca" : (lip ? "lip-" + lip.t : "reading");
+    ["reading", "baca", "lip-mapel", "lip-daftar", "lip-latihan"].forEach(function (v) {
+      document.getElementById("view-" + v).hidden = v !== view;
+    });
+    if (view !== "lip-latihan") hentikanTimer();
+    if (view === "reading") {
       document.title = "Reading - LumenHist Academy";
       if (!loadedOnce) { loadedOnce = true; muatArtikel(); } else renderReading();
-    } else openBaca();
+    } else if (view === "baca") openBaca();
+    else if (view === "lip-mapel") openLipMapel(lip.kat);
+    else if (view === "lip-daftar") openLipDaftar(lip.kat, lip.mapel);
+    else openLatihan();
     window.scrollTo(0, 0);
   }
   window.addEventListener("hashchange", route);
