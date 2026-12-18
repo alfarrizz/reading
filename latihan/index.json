@@ -1,0 +1,16 @@
+{
+ "diperbarui": "2026-12-18",
+ "paket": [
+  {
+   "id": "bio-kim-01",
+   "judul": "Etanol sebagai penawar keracunan metanol",
+   "kat": "saintek",
+   "mapel": [
+    "biologi",
+    "kimia"
+   ],
+   "soal": 5,
+   "waktu_menit": 10
+  }
+ ]
+}
