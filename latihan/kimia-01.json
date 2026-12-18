@@ -1,0 +1,84 @@
+{
+  "id": "kimia-01",
+  "kat": "saintek",
+  "subtes": "Literasi Ilmu Pengetahuan",
+  "mapel": [
+    "kimia"
+  ],
+  "judul": "Pemulihan fosfat dari air limbah melalui pembentukan struvit",
+  "teks": [
+    "Air limbah dari kegiatan peternakan dan pengolahan pangan dapat mengandung fosfat serta ion amonium dalam jumlah tinggi. Jika dibuang tanpa pengolahan memadai, kedua zat hara tersebut dapat mempercepat eutrofikasi: pertumbuhan alga meningkat, bahan organik kemudian terurai, dan oksigen terlarut dapat berkurang. Salah satu pendekatan untuk mengurangi beban fosfat sekaligus memperoleh produk yang berpotensi dimanfaatkan sebagai pupuk adalah presipitasi struvit.",
+    "Struvit merupakan kristal magnesium amonium fosfat heksahidrat dengan rumus $\\\\mathrm{MgNH_4PO_4\\\\cdot 6H_2O}$. Dalam penyederhanaan stoikiometri, pembentukannya dapat dituliskan sebagai reaksi antara ion magnesium, amonium, dan fosfat dengan perbandingan mol 1 : 1 : 1. Untuk larutan yang spesies fosfat dominannya berupa hidrogen fosfat, salah satu bentuk persamaan ioniknya adalah:",
+    "$$\\\\mathrm{Mg^{2+}+NH_4^++HPO_4^{2-}+6H_2O\\\\rightarrow MgNH_4PO_4\\\\cdot 6H_2O(s)+H^+}$$",
+    "Reaksi tersebut menunjukkan bahwa pembentukan padatan tidak hanya ditentukan oleh banyaknya ion yang tersedia. Kesetimbangan asam-basa ikut menentukan spesies fosfat di dalam larutan. Pada pH yang lebih rendah, sebagian besar fosfat berada sebagai $\\\\mathrm{H_2PO_4^-}$ atau $\\\\mathrm{HPO_4^{2-}}$, sedangkan fraksi $\\\\mathrm{PO_4^{3-}}$ meningkat ketika pH dinaikkan. Kenaikan pH umumnya dapat mendorong pembentukan struvit, tetapi kondisi terlalu basa juga menimbulkan persoalan: kesetimbangan amonium-amonia bergeser ke arah amonia terlarut ($\\\\mathrm{NH_3}$), yang lebih mudah lepas ke udara, sementara ion magnesium dapat bersaing membentuk endapan magnesium hidroksida.",
+    "Sebuah kelompok peneliti menguji pengaruh pH dengan menggunakan volume air limbah, konsentrasi awal ion, suhu, dan waktu pengadukan yang sama. Hanya pH yang diubah. Persentase fosfat yang tersisihkan dihitung dari selisih konsentrasi fosfat sebelum dan sesudah proses. Hasil pengukuran dirangkum pada Gambar 1. Data tersebut merupakan hasil percobaan ilustratif untuk keperluan analisis, bukan nilai universal untuk semua jenis air limbah.",
+    "Pada kondisi terbaik dari tiga kondisi yang diuji, peneliti kemudian melakukan percobaan stoikiometri menggunakan 20 mmol fosfat, 24 mmol magnesium, dan 22 mmol amonium. Untuk memperkirakan batas atas hasil, diasumsikan bahwa seluruh ion pereaksi dapat bereaksi mengikuti perbandingan 1 : 1 : 1 dan tidak ada reaksi samping. Massa molar struvit dapat dianggap sebesar 245,4 g/mol. Dalam praktik, hasil aktual dapat lebih rendah karena pembentukan kristal tidak selalu sempurna, adanya ion pengganggu, serta kehilangan padatan saat pemisahan.",
+    "Dengan demikian, penentuan kondisi operasi perlu mempertimbangkan dua hal sekaligus: penyisihan fosfat dari air dan selektivitas pembentukan kristal. Persentase penyisihan yang tinggi belum otomatis berarti seluruh magnesium dan amonium berubah menjadi struvit murni. Analisis yang baik harus membedakan data pengamatan, prediksi stoikiometri, dan kemungkinan proses samping."
+  ],
+  "sumber": "Disusun orisinal untuk latihan Literasi Ilmu Pengetahuan berdasarkan prinsip kesetimbangan asam-basa, kelarutan, presipitasi struvit, dan stoikiometri; data grafik bersifat ilustratif.",
+  "gambar": [
+    {
+      "id": "G1",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"720\" height=\"430\" viewBox=\"0 0 720 430\">\n<rect width=\"720\" height=\"430\" fill=\"#ffffff\"/>\n<text x=\"360\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"20\" font-weight=\"bold\" fill=\"#202020\">Pengaruh pH terhadap penyisihan fosfat</text>\n<text x=\"360\" y=\"55\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\" fill=\"#555\">Kondisi percobaan dan konsentrasi awal dibuat sama</text>\n<line x1=\"95\" y1=\"330\" x2=\"650\" y2=\"330\" stroke=\"#222\" stroke-width=\"2\"/>\n<line x1=\"95\" y1=\"90\" x2=\"95\" y2=\"330\" stroke=\"#222\" stroke-width=\"2\"/>\n<g font-family=\"Arial\" font-size=\"13\" fill=\"#333\">\n<text x=\"82\" y=\"335\" text-anchor=\"end\">0</text>\n<text x=\"82\" y=\"287\" text-anchor=\"end\">20</text>\n<text x=\"82\" y=\"239\" text-anchor=\"end\">40</text>\n<text x=\"82\" y=\"191\" text-anchor=\"end\">60</text>\n<text x=\"82\" y=\"143\" text-anchor=\"end\">80</text>\n<text x=\"82\" y=\"95\" text-anchor=\"end\">100</text>\n<text x=\"230\" y=\"354\" text-anchor=\"middle\">8,5</text>\n<text x=\"390\" y=\"354\" text-anchor=\"middle\">9,5</text>\n<text x=\"550\" y=\"354\" text-anchor=\"middle\">10,5</text>\n</g>\n<g stroke=\"#dddddd\" stroke-width=\"1\">\n<line x1=\"95\" y1=\"282\" x2=\"650\" y2=\"282\"/><line x1=\"95\" y1=\"234\" x2=\"650\" y2=\"234\"/>\n<line x1=\"95\" y1=\"186\" x2=\"650\" y2=\"186\"/><line x1=\"95\" y1=\"138\" x2=\"650\" y2=\"138\"/>\n<line x1=\"95\" y1=\"90\" x2=\"650\" y2=\"90\"/>\n</g>\n<polyline points=\"230,157.2 390,123.6 550,183.6\" fill=\"none\" stroke=\"#2463a6\" stroke-width=\"4\"/>\n<g fill=\"#2463a6\" stroke=\"#ffffff\" stroke-width=\"2\">\n<circle cx=\"230\" cy=\"157.2\" r=\"7\"/><circle cx=\"390\" cy=\"123.6\" r=\"7\"/><circle cx=\"550\" cy=\"183.6\" r=\"7\"/>\n</g>\n<g font-family=\"Arial\" font-size=\"15\" font-weight=\"bold\" fill=\"#202020\">\n<text x=\"230\" y=\"143\" text-anchor=\"middle\">72%</text><text x=\"390\" y=\"109\" text-anchor=\"middle\">86%</text><text x=\"550\" y=\"169\" text-anchor=\"middle\">61%</text>\n</g>\n<text x=\"372\" y=\"395\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\" fill=\"#222\">pH larutan</text>\n<text transform=\"translate(25 210) rotate(-90)\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\" fill=\"#222\">Fosfat tersisihkan (%)</text>\n</svg>",
+      "keterangan": "Gambar 1. Persentase fosfat yang tersisihkan pada tiga nilai pH dalam kondisi percobaan yang sama."
+    }
+  ],
+  "waktu_menit": 12,
+  "soal": [
+    {
+      "no": 1,
+      "tanya": "Berdasarkan Gambar 1, kesimpulan yang paling kuat didukung oleh data percobaan adalah ...",
+      "opsi": [
+        "A. Kenaikan pH selalu meningkatkan penyisihan fosfat karena fraksi $\\\\mathrm{PO_4^{3-}}$ terus bertambah.",
+        "B. Penyisihan fosfat tertinggi pada rentang yang diuji terjadi pada pH 9,5, sehingga pengaruh pH tidak bersifat meningkat terus-menerus.",
+        "C. pH 8,5 tidak memungkinkan pembentukan struvit karena seluruh fosfat berada sebagai $\\\\mathrm{H_2PO_4^-}$. ",
+        "D. Penurunan penyisihan pada pH 10,5 membuktikan bahwa konsentrasi magnesium awal lebih rendah daripada dua percobaan lain.",
+        "E. Perbedaan persentase penyisihan hanya dapat dijelaskan oleh perubahan suhu selama percobaan."
+      ]
+    },
+    {
+      "no": 2,
+      "tanya": "Berdasarkan jumlah pereaksi pada percobaan stoikiometri, zat yang menjadi pereaksi pembatas dan jumlah maksimum struvit yang dapat terbentuk berturut-turut adalah ...",
+      "opsi": [
+        "A. Magnesium dan 24 mmol",
+        "B. Amonium dan 22 mmol",
+        "C. Fosfat dan 20 mmol",
+        "D. Magnesium dan 20 mmol",
+        "E. Fosfat dan 24 mmol"
+      ]
+    },
+    {
+      "no": 3,
+      "tanya": "Jika seluruh 20 mmol fosfat bereaksi sempurna dan tidak terjadi reaksi samping, massa maksimum struvit yang dihasilkan adalah ...",
+      "opsi": [
+        "A. 2,45 g",
+        "B. 3,68 g",
+        "C. 4,12 g",
+        "D. 4,91 g",
+        "E. 5,89 g"
+      ]
+    },
+    {
+      "no": 4,
+      "tanya": "Penurunan penyisihan fosfat pada pH 10,5 dibandingkan pH 9,5 paling masuk akal dijelaskan oleh ...",
+      "opsi": [
+        "A. Semua ion fosfat berubah menjadi gas sehingga tidak dapat membentuk padatan.",
+        "B. Magnesium dan amonium tidak lagi memiliki muatan listrik pada kondisi basa.",
+        "C. Struvit berubah menjadi unsur-unsur penyusunnya secara spontan pada setiap pH di atas 10.",
+        "D. Reaksi presipitasi berhenti karena air tidak lagi dapat bertindak sebagai pelarut ion.",
+        "E. Sebagian amonium bergeser menjadi amonia dan magnesium berpotensi membentuk endapan pesaing seperti magnesium hidroksida."
+      ]
+    },
+    {
+      "no": 5,
+      "tanya": "Untuk memastikan bahwa perbedaan penyisihan fosfat pada Gambar 1 terutama disebabkan oleh pH, rancangan percobaan lanjutan yang paling tepat adalah ...",
+      "opsi": [
+        "A. Mengubah pH sekaligus suhu dan konsentrasi magnesium agar rentang hasil lebih lebar.",
+        "B. Mempertahankan semua variabel selain pH, melakukan pengulangan pada setiap pH, lalu membandingkan rata-rata dan variasi hasil.",
+        "C. Menggunakan satu sampel pada setiap pH, tetapi memperpanjang waktu pengadukan hanya pada pH 10,5.",
+        "D. Mengganti jenis air limbah pada setiap pH agar hasil mewakili lebih banyak sumber pencemar.",
+        "E. Mengukur massa endapan saja tanpa mengukur konsentrasi fosfat sebelum dan sesudah perlakuan."
+      ]
+    }
+  ]
+}

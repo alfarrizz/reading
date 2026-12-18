@@ -1,0 +1,30 @@
+{
+  "id": "kimia-01",
+  "jawaban": [
+    {
+      "no": 1,
+      "kunci": "B",
+      "bahas": "Grafik menunjukkan penyisihan 72% pada pH 8,5, meningkat menjadi 86% pada pH 9,5, lalu turun menjadi 61% pada pH 10,5. Jadi, pH 9,5 memberikan hasil tertinggi di antara kondisi yang diuji. Data ini tidak mendukung anggapan bahwa kenaikan pH selalu meningkatkan penyisihan. Perlu diingat bahwa kesimpulan dibatasi pada tiga kondisi dan kondisi percobaan tersebut, bukan berarti pH 9,5 selalu optimum untuk semua air limbah."
+    },
+    {
+      "no": 2,
+      "kunci": "C",
+      "bahas": "Perbandingan reaksi adalah Mg²⁺ : NH₄⁺ : fosfat = 1 : 1 : 1. Jumlah awalnya masing-masing 24 mmol, 22 mmol, dan 20 mmol. Fosfat memiliki jumlah mol paling sedikit sehingga menjadi pereaksi pembatas. Karena perbandingan molnya satu banding satu, jumlah maksimum struvit yang dapat terbentuk adalah 20 mmol. Magnesium dan amonium tersisa secara teoritis jika tidak ada reaksi samping."
+    },
+    {
+      "no": 3,
+      "kunci": "D",
+      "bahas": "Dari soal sebelumnya, jumlah maksimum struvit adalah 20 mmol = 0,020 mol. Massa dihitung dengan m = n × Mr = 0,020 mol × 245,4 g/mol = 4,908 g, atau sekitar 4,91 g. Nilai ini merupakan hasil teoritis maksimum, bukan jaminan massa produk aktual, karena proses kristalisasi dan pemisahan dapat menimbulkan kehilangan."
+    },
+    {
+      "no": 4,
+      "kunci": "E",
+      "bahas": "Pada pH yang makin basa, kesetimbangan NH₄⁺ ⇌ NH₃ + H⁺ bergeser ke arah NH₃. Amonia lebih mudah berpindah ke fase gas sehingga jumlah amonium yang tersedia untuk membentuk struvit dapat berkurang. Selain itu, Mg²⁺ dapat bereaksi dengan OH⁻ membentuk Mg(OH)₂ yang bersaing menggunakan magnesium. Kedua proses tersebut dapat menurunkan selektivitas pembentukan struvit. Grafik sendiri menunjukkan penurunan hasil, sedangkan mekanisme ini merupakan penjelasan kimia yang masuk akal berdasarkan uraian teks."
+    },
+    {
+      "no": 5,
+      "kunci": "B",
+      "bahas": "Untuk menguji pengaruh satu variabel, variabel lain seperti suhu, konsentrasi awal pereaksi, volume, waktu pengadukan, dan metode pemisahan harus dijaga tetap. Pengulangan diperlukan agar hasil tidak bergantung pada variasi acak satu kali pengukuran. Membandingkan rata-rata beserta variasinya membuat kesimpulan tentang pengaruh pH lebih dapat dipercaya. Mengubah beberapa variabel sekaligus akan membuat penyebab perbedaan hasil sulit diidentifikasi."
+    }
+  ]
+}
