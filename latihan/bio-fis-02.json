@@ -2,7 +2,9 @@
   "id": "saintek-02",
   "kat": "saintek",
   "subtes": "Literasi Ilmu Pengetahuan",
-  "mapel": "Kedokteran dan Teknologi (Teknologi Biomedis)",
+  "mapel": [
+    "biologi", "fisika"
+  ], 
   "judul": "Ketika Mesin Membaca Retina: Makna Hasil Skrining Berbasis Kecerdasan Buatan",
   "teks": [
     "Retinopati diabetik adalah kerusakan pembuluh darah retina akibat kadar gula darah yang tinggi dalam jangka panjang. Penyakit ini sering tidak bergejala pada tahap awal, tetapi dapat berujung pada kebutaan bila terlambat ditangani. Karena itu, pasien diabetes dianjurkan menjalani skrining berkala berupa pemotretan fundus retina. Keterbatasan jumlah dokter spesialis mata di fasilitas kesehatan tingkat pertama mendorong pengembangan perangkat lunak kecerdasan buatan yang membaca foto fundus dan memberinya skor 0–100. Foto dinyatakan positif apabila skornya mencapai atau melampaui suatu ambang, dan pasien dengan hasil positif dirujuk ke dokter mata.",
