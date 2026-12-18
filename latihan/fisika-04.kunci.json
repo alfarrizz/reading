@@ -1,29 +1,29 @@
 {
   "id": "fisika-04",
-  "kunci": [
+  "jawaban": [
     {
       "no": 1,
-      "jawaban": "A",
+      "kunci": "A",
       "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal menanyakan mengapa $E/M$ maksimum cincin tidak bergantung pada massa.\n\nLangkah 2 — Menemukan bukti:\nParagraf 1: $I = MR^2$ untuk cincin. Paragraf 2: $\\sigma = \\rho v^2$ dan $v_{maks} = \\sqrt{\\sigma_{maks}/\\rho}$.\n\nLangkah 3 — Menganalisis:\n$E = \\tfrac{1}{2}MR^2\\omega^2 = \\tfrac{1}{2}Mv^2$, sehingga $E/M = \\tfrac{1}{2}v^2$. Pada batas aman, $v^2 = \\sigma_{maks}/\\rho$. Massa dan jari-jari tidak muncul, jadi nilainya hanya ditentukan oleh bahan.\n\nLangkah 4 — Menentukan jawaban:\nJawaban A benar.\n\nMengapa opsi lain salah?\nB. Keliru karena $v_{maks}$ tidak bergantung pada massa. Energi total justru bertambah sebanding dengan massa.\nC. Bertentangan dengan teks: $\\sigma = \\rho v^2$ tidak memuat massa total.\nD. Keliru karena $I = MR^2$ jelas bergantung pada massa.\nE. Keliru karena energi bergantung pada $I$, dan $I$ ditentukan oleh sebaran massa (bandingkan cincin dan piringan)."
     },
     {
       "no": 2,
-      "jawaban": "B",
+      "kunci": "B",
       "bahas": "Langkah 1 — Memahami pertanyaan:\nEnergi maksimum cincin komposit 50 kg, dalam kWh.\n\nLangkah 2 — Menemukan bukti:\n$\\sigma_{maks} = 1.296 \\times 10^6$ Pa dan $\\rho = 1.600$ kg/m³. Rumusnya $v_{maks} = \\sqrt{\\sigma_{maks}/\\rho}$ dan $E = \\tfrac{1}{2}Mv^2$.\n\nLangkah 3 — Menganalisis:\n$v_{maks}^2 = 1,296\\times10^6/1.600 = 8,1\\times10^5$ m²/s², jadi $v_{maks} = 900$ m/s.\n$E = \\tfrac{1}{2}(50)(8,1\\times10^5) = 2,025\\times10^7$ J = 20,25 MJ.\nKonversi: $20,25/3,6 = 5,625 \\approx 5,6$ kWh.\n\nLangkah 4 — Menentukan jawaban:\nJawaban B.\n\nMengapa opsi lain salah?\nA. Memakai $I$ piringan ($\\tfrac{1}{2}MR^2$), padahal bentuknya cincin.\nC. Melupakan faktor $\\tfrac{1}{2}$ pada energi kinetik.\nD. Hasil dalam MJ (20,3) tidak dikonversi ke kWh.\nE. Memakai $Mv^2$ tanpa $\\tfrac{1}{2}$ lalu tidak mengonversi satuan (40,5 MJ)."
     },
     {
       "no": 3,
-      "jawaban": "D",
+      "kunci": "D",
       "bahas": "Langkah 1 — Memahami pertanyaan:\nWaktu mencapai laju sudut maksimum yang aman dengan torsi motor dan torsi gesek.\n\nLangkah 2 — Menemukan bukti:\nCincin baja: $M = 100$ kg, $R = 0,6$ m, $\\sigma_{maks} = 720$ MPa, $\\rho = 8.000$ kg/m³. Paragraf 4: $\\alpha = \\tau_{neto}/I$, torsi gesek melawan putaran.\n\nLangkah 3 — Menganalisis:\n$v_{maks} = \\sqrt{720\\times10^6/8.000} = 300$ m/s, jadi $\\omega_{maks} = 300/0,6 = 500$ rad/s.\n$I = MR^2 = 100(0,36) = 36$ kg·m².\n$\\tau_{neto} = 120 - 20 = 100$ N·m, sehingga $\\alpha = 100/36$ rad/s².\n$t = \\omega/\\alpha = 500\\times36/100 = 180$ s.\n\nLangkah 4 — Menentukan jawaban:\nJawaban D.\n\nMengapa opsi lain salah?\nA. Memakai $I$ piringan (18 kg·m²) sehingga hasilnya setengah.\nB. Menjumlahkan torsi gesek dengan torsi motor (140 N·m), padahal gesek melawan gerak.\nC. Mengabaikan torsi gesek (120 N·m saja).\nE. Mengurangkan torsi gesek dua kali (80 N·m)."
     },
     {
       "no": 4,
-      "jawaban": "E",
+      "kunci": "E",
       "bahas": "Langkah 1 — Memahami pertanyaan:\nLaju sudut akhir dan energi yang hilang pada pengopelan mendadak.\n\nLangkah 2 — Menemukan bukti:\nParagraf 4: tidak ada torsi luar sehingga momentum sudut kekal, sedangkan sebagian energi kinetik berubah menjadi panas dan bunyi. Data: $I_1 = 36$, $\\omega_1 = 500$ rad/s, $I_2 = 12$ kg·m².\n\nLangkah 3 — Menganalisis:\n$I_1\\omega_1 = (I_1+I_2)\\omega'$ sehingga $\\omega' = 36(500)/48 = 375$ rad/s.\n$E_{awal} = \\tfrac{1}{2}(36)(500)^2 = 4,5$ MJ.\n$E_{akhir} = \\tfrac{1}{2}(48)(375)^2 = 3,375$ MJ.\nEnergi hilang $= 4,5 - 3,375 = 1,125$ MJ.\n\nLangkah 4 — Menentukan jawaban:\nJawaban E.\n\nMengapa opsi lain salah?\nA. Mengira $\\omega$ tetap, padahal $I$ total bertambah.\nB. Mengambil rata-rata laju sudut (250 rad/s), bukan hasil kekekalan momentum sudut.\nC. Menyamakan kekekalan momentum sudut dengan kekekalan energi.\nD. Menganggap energi akhir (3,375 MJ) sebagai energi yang hilang."
     },
     {
       "no": 5,
-      "jawaban": "C",
+      "kunci": "C",
       "bahas": "Langkah 1 — Memahami pertanyaan:\nLama beban 75 kW dilayani ketika energi hanya dapat diambil dari rentang 500 hingga 250 rad/s.\n\nLangkah 2 — Menemukan bukti:\nParagraf 5: energi berguna adalah selisih energi pada batas atas dan batas bawah rentang kerja generator.\n\nLangkah 3 — Menganalisis:\n$E_{500} = \\tfrac{1}{2}(36)(500)^2 = 4,5$ MJ.\n$E_{250} = \\tfrac{1}{2}(36)(250)^2 = 1,125$ MJ.\nEnergi berguna $= 3,375$ MJ (75% dari total, karena energi sebanding dengan $\\omega^2$).\n$t = E/P = 3,375\\times10^6/75.000 = 45$ s.\n\nLangkah 4 — Menentukan jawaban:\nJawaban C.\n\nMengapa opsi lain salah?\nA. Memakai energi pada 250 rad/s (1,125 MJ), yaitu energi yang tersisa, bukan yang terpakai.\nB. Mengira separuh laju berarti separuh energi (2,25 MJ), padahal energi sebanding $\\omega^2$.\nD. Memakai seluruh energi 4,5 MJ, padahal energi di bawah 250 rad/s tidak dapat diambil.\nE. Melupakan faktor $\\tfrac{1}{2}$ pada energi kinetik, sehingga energi dihitung dua kali lipat."
     }
   ]
