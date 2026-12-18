@@ -205,6 +205,33 @@
   .lt-btn-next.belum { background: #e3e5ec; color: var(--ink-soft); }
   .lt-btn-prev:disabled, .lt-btn-next:disabled { opacity: .45; cursor: default; }
 
+  /* ---- ukuran lebih ringkas + tabel ---- */
+  .lt-scroll { padding: 12px 14px 20px; }
+  .lt-bacaan { border-radius: 22px; padding: 2px 18px 18px; margin-bottom: 18px; }
+  .lt-bacaan-head { min-height: 46px; padding: 10px 0 4px; }
+  .lt-bacaan .lt-teks p { line-height: 1.85; }
+  .soal { gap: 10px; }
+  .soal-head strong { font-size: 1.15rem; }
+  .soal-tools .alat { min-width: 58px; padding: 7px 10px; border-radius: 18px; font-size: .8rem; }
+  .soal-tools .alat svg { width: 20px; height: 20px; }
+  .soal-q { font-size: var(--read-size, 1.05rem); line-height: 1.7; }
+  .opsi-grup { gap: 8px; }
+  .opsi { gap: 12px; padding: 10px 14px; min-height: 0; border-radius: 16px; font-size: calc(var(--read-size, 1.05rem) - .05rem); line-height: 1.55; font-weight: 400; }
+  .opsi .huruf { width: 32px; height: 32px; font-size: .9rem; }
+  .opsi.dipilih { box-shadow: 0 2px 0 var(--ink); }
+  .bahas { border-radius: 16px; padding: 12px 14px; }
+  .lt-bawah { grid-template-columns: 54px 1fr; gap: 10px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); }
+  .lt-btn-prev, .lt-btn-next { min-height: 50px; font-size: 1rem; }
+  .lt-btn-prev { font-size: 1.3rem; }
+  .tabel-wrap { overflow-x: auto; margin: .4em 0 1em; border: 1.5px solid #cfd3de; border-radius: 12px; -webkit-overflow-scrolling: touch; }
+  .tabel-wrap table { border-collapse: collapse; width: 100%; min-width: max-content; font-size: .92rem; line-height: 1.5; white-space: normal; }
+  .tabel-wrap th, .tabel-wrap td { padding: 7px 12px; border-bottom: 1px solid #e3e5ec; border-right: 1px solid #e3e5ec; vertical-align: top; font-weight: 400; }
+  .tabel-wrap th { background: var(--lavender); font-weight: 700; border-bottom: 1.5px solid #cfd3de; }
+  .tabel-wrap tr > :last-child { border-right: 0; }
+  .tabel-wrap tbody tr:last-child td { border-bottom: 0; }
+  .tabel-wrap tbody tr:nth-child(even) td { background: #f8f9fb; }
+  .opsi .tabel-wrap { margin: .3em 0; }
+
   @media (min-width: 900px) { body { font-size: 17px; } .main { padding-top: 36px; } .reads { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .read-card { transition: none; } }
 </style>
@@ -350,6 +377,45 @@
     if (cls) n.className = cls;
     if (text != null) n.textContent = text;
     return n;
+  }
+  // teks biasa + tabel markdown (| a | b | dengan baris pemisah |---|---|)
+  function barisTabel(l) { return /^\s*\|.*\|\s*$/.test(l); }
+  function pisahSel(l) {
+    l = l.trim().replace(/^\|/, "").replace(/\|$/, "");
+    return l.split(/(?<!\\)\|/).map(function (c) { return c.replace(/\\\|/g, "|").trim(); });
+  }
+  function isPemisah(l) { return barisTabel(l) && pisahSel(l).every(function (c) { return /^:?-{2,}:?$/.test(c); }); }
+  function buatTabel(rows) {
+    var rata = pisahSel(rows[1]).map(function (c) { return /^:-+:$/.test(c) ? "center" : /-:$/.test(c) ? "right" : "left"; });
+    var wrap = el("div", "tabel-wrap"), t = el("table"), tr, i;
+    function isi(cells, tag) {
+      tr = el("tr");
+      for (i = 0; i < rata.length; i++) { var c = el(tag, null, cells[i] || ""); c.style.textAlign = rata[i]; tr.appendChild(c); }
+      return tr;
+    }
+    var th = el("thead"); th.appendChild(isi(pisahSel(rows[0]), "th")); t.appendChild(th);
+    var tb = el("tbody");
+    rows.slice(2).forEach(function (r) { tb.appendChild(isi(pisahSel(r), "td")); });
+    t.appendChild(tb); wrap.appendChild(t);
+    return wrap;
+  }
+  // tulis teks ke box: potongan biasa jadi <tag class=cls>, tabel markdown jadi <table>
+  function isiBlok(box, text, tag, cls) {
+    var lines = String(text == null ? "" : text).split("\n"), buf = [], i = 0;
+    function tutup() {
+      var t = buf.join("\n").replace(/^\n+|\n+$/g, "");
+      buf = [];
+      if (t) box.appendChild(el(tag, cls, t));
+    }
+    while (i < lines.length) {
+      if (barisTabel(lines[i]) && i + 1 < lines.length && isPemisah(lines[i + 1]) && !isPemisah(lines[i])) {
+        tutup();
+        var rows = [lines[i], lines[i + 1]]; i += 2;
+        while (i < lines.length && barisTabel(lines[i])) { rows.push(lines[i]); i++; }
+        box.appendChild(buatTabel(rows));
+      } else { buf.push(lines[i]); i++; }
+    }
+    tutup();
   }
   function chipRow(box, items, current, onPick) {
     box.innerHTML = "";
@@ -699,7 +765,7 @@
     document.getElementById("lt-bacaan-head").hidden = false; document.getElementById("lt-bacaan-head").setAttribute("aria-expanded", "true");
     document.getElementById("lt-bawah").hidden = false;
     var teks = typeof j.teks === "string" ? j.teks.split(/\n{2,}/) : (j.teks || []);
-    teks.forEach(function (par) { par = String(par).trim(); if (par) body.appendChild(el("p", null, par)); });
+    teks.forEach(function (par) { par = String(par).trim(); if (par) isiBlok(body, par, "p", null); });
     (j.gambar || []).forEach(function (g) { var f = buatGambar(g); if (f) body.appendChild(f); });
     if (j.sumber) body.appendChild(el("p", "reader-src", "(" + j.sumber + ")"));
 
@@ -719,7 +785,7 @@
       bRagu.addEventListener("click", function () { rc.checked = !rc.checked; bRagu.classList.toggle("aktif", rc.checked); bRagu.setAttribute("aria-pressed", String(rc.checked)); perbaruiNav(); });
       tools.appendChild(bRagu); tools.appendChild(rc);
       li.appendChild(tools);
-      li.appendChild(el("p", "soal-q", s.tanya));
+      isiBlok(li, s.tanya, "p", "soal-q");
       var grup = el("div", "opsi-grup");
       (s.opsi || []).forEach(function (o) {
         var lab = el("label", "opsi"), inp = el("input"), huruf = String(o).charAt(0).toUpperCase();
@@ -730,7 +796,7 @@
         });
         lab.appendChild(inp);
         lab.appendChild(el("span", "huruf", huruf));
-        lab.appendChild(el("span", "teks", String(o).replace(/^\s*[A-Ea-e]\s*[.)]\s*/, "")));
+        var tk = el("span", "teks"); isiBlok(tk, String(o).replace(/^\s*[A-Ea-e]\s*[.)]\s*/, ""), "span", null); lab.appendChild(tk);
         grup.appendChild(lab);
       });
       li.appendChild(grup);
@@ -797,7 +863,7 @@
       var cb = li.querySelector('input[type="checkbox"]'); if (cb) cb.disabled = true;
       var b = el("div", "bahas");
       b.appendChild(el("strong", null, (pilih ? (ok ? "Benar. " : "Salah, kunci " + key + ". ") : "Tidak dijawab, kunci " + key + ". ")));
-      b.appendChild(document.createTextNode(info.bahas || ""));
+      isiBlok(b, info.bahas || "", "span", null);
       li.appendChild(b);
     });
 
