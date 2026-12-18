@@ -1,0 +1,75 @@
+{
+  "id": "fisika-02",
+  "kat": "saintek",
+  "subtes": "Literasi Ilmu Pengetahuan",
+  "mapel": "fisika",
+  "judul": "Venturimeter: Membaca Debit dari Selisih Tekanan",
+  "teks": [
+    "Zat cair yang mengalir dalam pipa memenuhi dua hukum dasar. Untuk zat cair yang tak termampatkan, kekekalan massa menghasilkan persamaan kontinuitas: debit Q = A × v bernilai sama di setiap penampang pipa, dengan A luas penampang dan v kecepatan rata-rata aliran. Kekekalan energi pada aliran ideal, yaitu aliran tunak, tak termampatkan, dan tanpa kekentalan, menghasilkan persamaan Bernoulli: P + ½ρv² + ρgh bernilai tetap sepanjang suatu garis alir, dengan P tekanan, ρ massa jenis, g percepatan gravitasi, dan h ketinggian. Setiap suku berdimensi energi per satuan volume, sehingga kenaikan satu suku harus diimbangi penurunan suku lainnya.",
+    "Venturimeter adalah pipa dengan bagian yang menyempit, disebut leher, yang dipakai untuk mengukur debit tanpa menghentikan aliran. Pada pipa horizontal, suku ρgh di kedua titik ukur sama besar sehingga saling meniadakan. Misalkan bagian lebar berdiameter 20 cm dan leher berdiameter 10 cm, sehingga perbandingan luas penampangnya A1 : A2 = 4 : 1. Dari persamaan kontinuitas dan persamaan Bernoulli diperoleh P1 − P2 = ½ρ(v2² − v1²) dengan v2 = (A1/A2) × v1. Artinya, beda tekanan yang dibaca pada manometer berbanding lurus dengan kuadrat kecepatan di bagian lebar, sehingga debit dapat dihitung hanya dari beda tekanan.",
+    "Pada fluida nyata, kekentalan dan pusaran di sekitar leher mengubah sebagian energi mekanik menjadi panas, sehingga persamaan Bernoulli tidak terpenuhi sepenuhnya. Perbandingan antara debit sebenarnya dan debit ideal yang dihitung dari beda tekanan terukur disebut koefisien alir (Cd). Nilai Cd tidak konstan untuk semua kondisi: nilainya bergantung antara lain pada bilangan Reynolds, yaitu perbandingan pengaruh inersia terhadap pengaruh kekentalan. Dalam kalibrasi di laboratorium menggunakan air pada aliran turbulen, venturimeter dengan dimensi di atas memiliki Cd = 0,96.",
+    "Ada pula batas lain yang tidak berasal dari ketelitian alat. Jika tekanan mutlak di leher turun hingga mencapai tekanan uap jenuh zat cair, terbentuk gelembung uap secara lokal yang disebut kavitasi. Gelembung itu pecah ketika terbawa ke daerah bertekanan lebih tinggi, merusak dinding pipa, dan membuat hubungan antara beda tekanan dan debit tidak lagi dapat dipakai. Tekanan uap jenuh air pada suhu 20 °C sekitar 2,3 kPa (mutlak).",
+    "Sebuah instalasi memasang venturimeter tersebut pada pipa air horizontal. Massa jenis air 1.000 kg/m³, suhu air 20 °C, dan tekanan mutlak di bagian lebar 130 kPa.",
+    "(Seluruh angka dalam teks ini bersifat ilustratif untuk keperluan latihan dan bukan hasil penelitian nyata.)"
+  ],
+  "sumber": "Persamaan kontinuitas, persamaan Bernoulli, prinsip venturimeter, koefisien alir, bilangan Reynolds, dan kavitasi mengacu pada buku teks mekanika fluida standar (mis. Munson dkk., Fundamentals of Fluid Mechanics; White, Fluid Mechanics). Nilai tekanan uap jenuh air pada 20 °C (sekitar 2,3 kPa) sesuai tabel sifat termofisika air standar. Skenario instalasi, dimensi alat, dan nilai Cd disusun orisinal dan bersifat ilustratif.",
+  "kredit": "",
+  "waktu_menit": 12,
+  "soal": [
+    {
+      "no": 1,
+      "tanya": "Berdasarkan teks, pernyataan yang paling tepat mengenai beda tekanan terukur P1 − P2 pada venturimeter yang mengalirkan fluida nyata adalah ...",
+      "opsi": [
+        "A. Seluruh P1 − P2 terpakai untuk menaikkan energi kinetik zat cair, sehingga kecepatan sebenarnya sama dengan kecepatan ideal.",
+        "B. P1 − P2 menjadi lebih kecil daripada nilai idealnya karena gesekan menahan penurunan tekanan di leher, sehingga debit terhitung terlalu kecil.",
+        "C. P1 − P2 tidak lagi bergantung pada kecepatan aliran karena energi mekanik berubah menjadi panas, sehingga debit tidak dapat dihitung.",
+        "D. P1 − P2 tetap berkaitan dengan kuadrat kecepatan, tetapi massa jenis zat cair di leher menjadi lebih besar daripada di bagian lebar.",
+        "E. Sebagian P1 − P2 terpakai untuk mengimbangi energi yang hilang menjadi panas, sehingga kecepatan sebenarnya lebih rendah daripada hasil perhitungan ideal."
+      ]
+    },
+    {
+      "no": 2,
+      "tanya": "Manometer menunjukkan P1 − P2 = 30 kPa. Dengan π ≈ 3,14, debit air sebenarnya yang melalui venturimeter adalah sekitar ...",
+      "opsi": [
+        "A. 15,7 L/s",
+        "B. 60,3 L/s",
+        "C. 62,8 L/s",
+        "D. 65,4 L/s",
+        "E. 140 L/s"
+      ]
+    },
+    {
+      "no": 3,
+      "tanya": "Tekanan mutlak di bagian lebar dijaga tetap 130 kPa, sedangkan debit dinaikkan bertahap. Dengan π ≈ 3,14, debit sebenarnya maksimum agar kavitasi belum terjadi di leher adalah sekitar ...",
+      "opsi": [
+        "A. 257 L/s",
+        "B. 135 L/s",
+        "C. 130 L/s",
+        "D. 124 L/s",
+        "E. 120 L/s"
+      ]
+    },
+    {
+      "no": 4,
+      "tanya": "Seorang teknisi mengganti pipa leher berdiameter 10 cm dengan yang berdiameter 8 cm, sedangkan bagian lebar tetap 20 cm. Pada kecepatan 2 m/s di bagian lebar dan tekanan mutlak 130 kPa di bagian lebar, perubahan yang paling tepat dibandingkan dengan leher semula adalah ...",
+      "opsi": [
+        "A. Beda tekanan menurun karena aliran lebih terhambat, sehingga debit maksimum tanpa kavitasi meningkat.",
+        "B. Beda tekanan tetap sekitar 30 kPa karena debit tidak berubah, dan batas debit tanpa kavitasi juga tidak berubah.",
+        "C. Beda tekanan naik menjadi sekitar 76 kPa sehingga pembacaan lebih peka, tetapi debit maksimum tanpa kavitasi menjadi lebih kecil.",
+        "D. Beda tekanan naik menjadi sekitar 47 kPa sebanding dengan rasio luas penampang, dan debit maksimum tanpa kavitasi menjadi lebih kecil.",
+        "E. Beda tekanan naik menjadi sekitar 76 kPa sehingga pembacaan lebih peka, dan debit maksimum tanpa kavitasi ikut naik karena kecepatan di leher lebih tinggi."
+      ]
+    },
+    {
+      "no": 5,
+      "tanya": "Seorang insinyur ingin memakai venturimeter yang sama untuk mengukur aliran minyak yang jauh lebih kental daripada air. Langkah yang paling sesuai dengan isi teks adalah ...",
+      "opsi": [
+        "A. Memakai massa jenis minyak dalam perhitungan dan mengkalibrasi ulang Cd pada rentang laju aliran minyak, karena Cd bergantung pada bilangan Reynolds.",
+        "B. Mengganti massa jenis dengan nilai minyak, tetapi tetap memakai Cd = 0,96 karena Cd hanya ditentukan oleh bentuk geometri alat.",
+        "C. Memakai persamaan dan Cd = 0,96 tanpa perubahan, karena minyak juga merupakan zat cair yang tak termampatkan.",
+        "D. Meninggalkan prinsip kekekalan energi sepenuhnya, karena persamaan Bernoulli hanya berlaku untuk air pada aliran turbulen.",
+        "E. Memperkecil diameter leher agar beda tekanan lebih besar sehingga pengaruh kekentalan minyak dapat diabaikan dalam perhitungan."
+      ]
+    }
+  ]
+}
