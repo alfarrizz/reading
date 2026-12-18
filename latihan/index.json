@@ -35,6 +35,14 @@
    "mapel": "biologi",
    "soal": 5,
    "waktu_menit": null
+  },
+  {
+   "id": "sastra-01",
+   "judul": "Padamu Jua — Amir Hamzah",
+   "kat": "soshum",
+   "mapel": "sastra",
+   "soal": 5,
+   "waktu_menit": null
   }
  ]
 }
