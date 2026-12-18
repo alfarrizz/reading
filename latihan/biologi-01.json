@@ -28,55 +28,55 @@
       "no": 1,
       "tanya": "Berdasarkan Gambar 1, kesimpulan yang paling tepat adalah ...",
       "opsi": [
-        "A. Biomassa bibit meningkat sebanding dengan salinitas pada seluruh rentang perlakuan.",
-        "B. Salinitas 0 ppt merupakan kondisi terbaik karena tidak ada ion Na⁺ yang masuk ke akar.",
-        "C. Pada percobaan ini, indeks biomassa tertinggi ditemukan pada 15 ppt, tetapi hasil tersebut tidak cukup untuk menetapkan optimum universal bagi spesies tersebut.",
-        "D. Penurunan biomassa pada 45 ppt membuktikan bahwa seluruh bibit mengalami kematian sebelum pengukuran.",
-        "E. Salinitas tidak memengaruhi pertumbuhan karena semua kelompok menerima intensitas cahaya yang sama."
+        "A. Indeks biomassa bertambah pada setiap kenaikan salinitas, meskipun besar pertambahannya berbeda.",
+        "B. Indeks biomassa tertinggi berada pada 30 ppt, lalu turun ketika salinitas mencapai 45 ppt.",
+        "C. Indeks biomassa tertinggi ditemukan pada 15 ppt; hasil ini berlaku untuk kondisi uji, bukan otomatis untuk semua habitat.",
+        "D. Indeks biomassa pada 0 ppt paling tinggi karena larutan tanpa garam selalu paling mendukung pertumbuhan mangrove.",
+        "E. Indeks biomassa relatif sama pada semua perlakuan karena faktor lingkungan selain salinitas dikendalikan."
       ]
     },
     {
       "no": 2,
       "tanya": "Tanah mangrove dapat tampak jenuh air, tetapi akar tetap mengalami kesulitan menyerap air ketika salinitas pori tanah meningkat. Penjelasan yang paling sesuai adalah ...",
       "opsi": [
-        "A. Garam menaikkan potensial air tanah sehingga air bergerak menjauhi akar.",
-        "B. Larutan tanah yang lebih pekat memiliki potensial air lebih rendah, sehingga gradien potensial air untuk masuk ke akar menjadi kurang menguntungkan.",
-        "C. Ion Na⁺ mengubah air menjadi senyawa yang tidak dapat melewati membran biologis.",
-        "D. Kadar garam tinggi selalu menutup seluruh saluran air pada membran akar secara permanen.",
-        "E. Air hanya dapat diserap akar jika konsentrasi garam tanah sama dengan konsentrasi sitoplasma."
+        "A. Potensial air tanah menjadi lebih tinggi sehingga air cenderung bergerak dari akar menuju larutan tanah.",
+        "B. Larutan tanah yang lebih pekat memiliki potensial air lebih rendah, sehingga gradien masuknya air ke akar menjadi kurang menguntungkan.",
+        "C. Ion terlarut mengikat seluruh molekul air sehingga air tidak lagi dapat bergerak melewati membran akar.",
+        "D. Salinitas tinggi menaikkan tekanan turgor sel akar sehingga penyerapan air terhambat oleh tekanan dari dalam sel.",
+        "E. Potensial air tanah dan akar menjadi sama karena keberadaan garam mempercepat tercapainya kesetimbangan."
       ]
     },
     {
       "no": 3,
       "tanya": "Mengapa akumulasi prolin atau gula terlarut dapat membantu sel mangrove menghadapi salinitas tanpa menimbulkan gangguan ionik sebesar akumulasi Na⁺ di sitoplasma?",
       "opsi": [
-        "A. Osmolit kompatibel membantu penyesuaian osmotik dan, pada konsentrasi fisiologis, relatif tidak mengganggu fungsi makromolekul sel.",
-        "B. Prolin mengubah seluruh Na⁺ menjadi ion K⁺ melalui reaksi enzimatik.",
-        "C. Gula terlarut menghilangkan kebutuhan sel terhadap membran plasma.",
-        "D. Osmolit kompatibel meningkatkan potensial air sitoplasma hingga air keluar dari sel.",
-        "E. Prolin menggantikan fungsi vakuola sebagai tempat penyimpanan seluruh ion anorganik."
+        "A. Osmolit kompatibel membantu penyesuaian osmotik dan relatif sedikit mengganggu fungsi makromolekul pada kadar fisiologis.",
+        "B. Prolin mengikat semua ion Na⁺ menjadi kompleks netral sehingga ion tersebut tidak lagi memengaruhi potensial osmotik.",
+        "C. Gula terlarut meningkatkan potensial air sel agar air dari tanah yang lebih pekat dapat masuk secara spontan.",
+        "D. Osmolit kompatibel menggantikan pompa ion membran sehingga sel tidak perlu lagi mengatur distribusi Na⁺ dan K⁺.",
+        "E. Akumulasi prolin mengubah Na⁺ menjadi garam padat yang kemudian dapat disimpan tanpa batas di sitoplasma."
       ]
     },
     {
       "no": 4,
       "tanya": "Pernyataan yang paling tepat membedakan sekresi garam oleh daun dan kompartementasi ion ke dalam vakuola adalah ...",
       "opsi": [
-        "A. Keduanya mengeluarkan Na⁺ langsung ke atmosfer melalui stomata.",
-        "B. Sekresi garam memindahkan ion ke permukaan tumbuhan, sedangkan kompartementasi vakuola memisahkan ion dari sitoplasma di dalam sel.",
-        "C. Sekresi garam hanya berlangsung di akar, sedangkan vakuola hanya terdapat pada daun.",
-        "D. Kompartementasi vakuola menghancurkan ion Na⁺ melalui reaksi metabolisme.",
-        "E. Keduanya merupakan proses pasif yang tidak memerlukan protein transpor membran."
+        "A. Sekresi garam dan kompartementasi vakuola sama-sama memindahkan ion dari sitoplasma ke ruang di luar tumbuhan.",
+        "B. Sekresi garam membawa ion ke permukaan tumbuhan, sedangkan kompartementasi menyimpannya di vakuola dalam sel.",
+        "C. Sekresi garam berlangsung dengan menguapkan ion melalui stomata, sedangkan vakuola mengubah ion menjadi molekul organik.",
+        "D. Sekresi garam terutama menyimpan ion di vakuola daun, sedangkan kompartementasi mengeluarkannya melalui kelenjar permukaan.",
+        "E. Sekresi garam dan kompartementasi merupakan proses yang identik karena keduanya menurunkan jumlah total Na⁺ dalam tumbuhan."
       ]
     },
     {
       "no": 5,
       "tanya": "Indeks biomassa pada 15 ppt adalah 100, sedangkan pada 45 ppt adalah 50. Jika indeks pada 15 ppt dijadikan acuan, penurunan relatif indeks biomassa pada 45 ppt adalah ...",
       "opsi": [
-        "A. 25%",
-        "B. 40%",
-        "C. 50%",
-        "D. 75%",
-        "E. 100%"
+        "A. 25%, karena selisih indeks dibagi dua kali nilai indeks awal.",
+        "B. 40%, karena selisih 50 dibagi jumlah kedua indeks, yaitu 150.",
+        "C. 50%, karena selisih 50 dibandingkan dengan indeks acuan 100.",
+        "D. 75%, karena indeks akhir merupakan setengah dari indeks awal.",
+        "E. 100%, karena indeks biomassa pada 45 ppt tinggal separuh nilai acuan."
       ]
     }
   ]
