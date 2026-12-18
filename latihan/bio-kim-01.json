@@ -1,0 +1,81 @@
+{
+ "id": "bio-kim-01",
+ "kat": "saintek",
+ "subtes": "Literasi Ilmu Pengetahuan",
+ "mapel": [
+  "biologi",
+  "kimia"
+ ],
+ "judul": "Etanol sebagai penawar keracunan metanol",
+ "teks": [
+  "Metanol (CH₃OH) berbahaya bagi manusia, tetapi bukan metanol itu sendiri yang paling beracun, melainkan hasil metabolismenya. Di hati, enzim alkohol dehidrogenase (ADH) mengoksidasi metanol menjadi formaldehida, yang kemudian diubah menjadi asam format. Asam format menurunkan pH darah dan menghambat pernapasan sel sehingga dapat merusak saraf mata dan menyebabkan kebutaan.",
+  "Laju reaksi enzim pada konsentrasi substrat [S] dinyatakan dengan V = (Vmaks × [S]) / (Km + [S]). Vmaks adalah laju maksimum ketika seluruh enzim jenuh oleh substrat, sedangkan Km adalah konsentrasi substrat ketika laju reaksi mencapai setengah Vmaks; semakin kecil Km, semakin kuat enzim mengikat substratnya. Inhibitor kompetitif bersaing dengan substrat untuk menempati sisi aktif sehingga menaikkan nilai Km tampak tanpa mengubah Vmaks. Inhibitor nonkompetitif mengikat bagian enzim selain sisi aktif sehingga menurunkan Vmaks tanpa mengubah Km.",
+  "ADH juga mengoksidasi etanol (C₂H₅OH) dan mengikatnya lebih kuat daripada metanol. Karena itu, pada kasus keracunan metanol, etanol dapat diberikan agar ADH lebih banyak terpakai untuk etanol, sehingga pembentukan formaldehida melambat dan sebagian metanol sempat dikeluarkan melalui ginjal sebelum diubah menjadi zat beracun. Gambar 1 menunjukkan laju pembentukan formaldehida oleh ADH pada berbagai konsentrasi metanol, tanpa etanol (kurva K) dan dengan etanol pada konsentrasi tetap (kurva E). Pada percobaan lanjutan dengan metanol 300 mM (di luar rentang Gambar 1), laju yang tercatat adalah 59,6 µmol/menit pada kondisi K dan 58,8 µmol/menit pada kondisi E."
+ ],
+ "sumber": "Disusun orisinal berdasarkan konsep kinetika enzim Michaelis–Menten dan toksikologi metanol; data bersifat ilustratif.",
+ "gambar": [
+  {
+   "id": "G1",
+   "src": "latihan/gambar/bio-kim-01-g1.svg",
+   "keterangan": "Gambar 1. Laju kerja ADH pada berbagai konsentrasi metanol (data ilustratif)"
+  }
+ ],
+ "waktu_menit": 10,
+ "soal": [
+  {
+   "no": 1,
+   "tanya": "Pada konsentrasi metanol 6 mM, keberadaan etanol menurunkan laju pembentukan formaldehida sekitar …",
+   "opsi": [
+    "A. 15%",
+    "B. 20%",
+    "C. 25%",
+    "D. 33%",
+    "E. 50%"
+   ]
+  },
+  {
+   "no": 2,
+   "tanya": "Berdasarkan teks dan Gambar 1, nilai Km ADH untuk metanol pada kondisi K dan kondisi E berturut-turut adalah …",
+   "opsi": [
+    "A. 2 mM dan 6 mM",
+    "B. 6 mM dan 2 mM",
+    "C. 2 mM dan 2 mM",
+    "D. 30 mM dan 60 mM",
+    "E. 60 mM dan 30 mM"
+   ]
+  },
+  {
+   "no": 3,
+   "tanya": "Pernyataan yang paling tepat tentang pengaruh etanol terhadap ADH berdasarkan data pada teks adalah …",
+   "opsi": [
+    "A. Etanol bersifat inhibitor kompetitif karena Km tampak naik sedangkan Vmaks tetap.",
+    "B. Etanol bersifat inhibitor nonkompetitif karena Km tampak naik.",
+    "C. Etanol bersifat inhibitor nonkompetitif karena Vmaks turun.",
+    "D. Etanol bersifat inhibitor kompetitif karena Vmaks naik.",
+    "E. Etanol bukan inhibitor karena laju reaksi tetap meningkat saat metanol dinaikkan."
+   ]
+  },
+  {
+   "no": 4,
+   "tanya": "Agar laju pembentukan formaldehida pada kondisi E sama dengan laju pada kondisi K saat konsentrasi metanol 4 mM, konsentrasi metanol pada kondisi E harus sebesar …",
+   "opsi": [
+    "A. 4 mM",
+    "B. 6 mM",
+    "C. 8 mM",
+    "D. 12 mM",
+    "E. 18 mM"
+   ]
+  },
+  {
+   "no": 5,
+   "tanya": "Seorang mahasiswa menyimpulkan: \"Jika etanol sudah diberikan, metanol dalam jumlah berapa pun tidak akan lagi dimetabolisme oleh ADH.\" Tanggapan yang paling tepat adalah …",
+   "opsi": [
+    "A. Benar, karena etanol mengikat ADH secara permanen sehingga enzim tidak aktif lagi.",
+    "B. Benar, karena Vmaks ADH turun menjadi nol saat ada etanol.",
+    "C. Salah, karena pada konsentrasi metanol yang jauh lebih tinggi laju kondisi E tetap mendekati Vmaks yang sama; etanol hanya memperlambat, bukan menghentikan.",
+    "D. Salah, karena etanol justru mempercepat metabolisme metanol dengan menaikkan Vmaks.",
+    "E. Salah, karena etanol hanya berpengaruh jika konsentrasi metanol di bawah Km."
+   ]
+  }
+ ]
+}
