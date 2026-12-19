@@ -124,6 +124,14 @@
    "mapel": "sastra", 
    "soal": 5,
    "waktu_menit": null
+  }, 
+  {
+   "id": "sejarah-01",
+   "judul": "Dari Kongres ke Ikrar: Membaca Ulang Sumpah Pemuda 1928",
+   "kat": "soshum",
+   "mapel": "sejarah", 
+   "soal": 5,
+   "waktu_menit": null
   }
  ]
 }
