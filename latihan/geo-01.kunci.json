@@ -1,0 +1,30 @@
+{
+  "id": "geo-01",
+  "jawaban": [
+    {
+      "no": 1,
+      "kunci": "C",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta alasan gempa dengan fokus sangat dalam tidak menimbulkan tsunami.\n\nLangkah 2 — Menemukan bukti:\nAlinea 1: tsunami terbentuk bila dasar laut mengalami perpindahan vertikal yang cukup besar pada area luas, dan gempa dengan fokus sangat dalam umumnya tidak mengubah bentuk dasar laut secara berarti.\n\nLangkah 3 — Menganalisis:\nTanpa deformasi dasar laut yang berarti, kolom air tidak terdorong atau tertarik dalam volume besar. Jadi syarat pembentukan tsunami tidak terpenuhi.\n\nLangkah 4 — Menentukan jawaban:\nJawaban C benar.\n\nMengapa opsi lain salah?\nA. Teks tidak menyebut ambang magnitudo tertentu. Penentunya adalah perpindahan vertikal dasar laut.\n\nB. Kedalaman air tidak menjadi syarat. Tsunami justru lazim bermula di laut dalam pada zona subduksi.\n\nD. Tsunami merambat jauh dengan sedikit kehilangan energi di laut dalam. Alasan ini tidak menjelaskan mengapa tsunami tidak terbentuk.\n\nE. Teks menyebut gempa dangkal di zona subduksi sudah cukup. Letusan gunung api hanyalah salah satu pemicu lain."
+    },
+    {
+      "no": 2,
+      "kunci": "D",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta total waktu tempuh gelombang melalui empat segmen.\n\nLangkah 2 — Menemukan bukti:\nAlinea 2: $c = \\sqrt{g\\,d}$ dengan $g = 10$ m/s². Tabel 1 memberi panjang dan kedalaman tiap segmen.\n\nLangkah 3 — Menganalisis:\nWaktu dihitung per segmen, $t = s/c$.\nSegmen 1: $c = 200$ m/s, $t = 60.000/200 = 300$ s.\nSegmen 2: $c = 100$ m/s, $t = 40.000/100 = 400$ s.\nSegmen 3: $c = 30$ m/s, $t = 18.000/30 = 600$ s.\nSegmen 4: $c = 10$ m/s, $t = 2.000/10 = 200$ s.\nTotal = 1.500 s = 25 menit.\n\nLangkah 4 — Menentukan jawaban:\nJawaban D benar.\n\nMengapa opsi lain salah?\nA. Memakai laju segmen 1 (200 m/s) untuk seluruh 120 km, padahal laju turun di perairan dangkal.\n\nB. Merata-ratakan kedalaman lebih dulu (sekitar 2.350 m, $c \\approx 153$ m/s). Cara ini mengabaikan perlambatan di segmen dangkal.\n\nC. Memakai laju segmen 2 (100 m/s) untuk seluruh jarak.\n\nE. Memakai laju segmen 3 (30 m/s) untuk seluruh jarak, sehingga waktu terlalu lama."
+    },
+    {
+      "no": 3,
+      "kunci": "B",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta amplitudo di kedalaman 10 m dari amplitudo awal 0,5 m di kedalaman 4.000 m.\n\nLangkah 2 — Menemukan bukti:\nHukum Green pada alinea 2: $H_2/H_1 = (d_1/d_2)^{1/4}$. Amplitudo awal 0,5 m pada alinea 3.\n\nLangkah 3 — Menganalisis:\n$H_2/H_1 = (4.000/10)^{1/4} = 400^{1/4} = \\sqrt{20} \\approx 4{,}47$. Jadi $H_2 \\approx 0{,}5 \\times 4{,}47 \\approx 2{,}2$ m.\n\nLangkah 4 — Menentukan jawaban:\nJawaban B benar.\n\nMengapa opsi lain salah?\nA. Membalik rasio ($0{,}5/4{,}47 \\approx 0{,}11$). Amplitudo seharusnya membesar saat perairan makin dangkal.\n\nC. Memakai pangkat $1/3$ ($0{,}5 \\times 400^{1/3} \\approx 3{,}7$), bukan $1/4$.\n\nD. Memakai pangkat $1/2$ ($0{,}5 \\times 20 = 10$), bukan $1/4$.\n\nE. Menganggap amplitudo berbanding lurus dengan rasio kedalaman ($0{,}5 \\times 400 = 200$)."
+    },
+    {
+      "no": 4,
+      "kunci": "E",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta penilaian apakah bukit dan gedung evakuasi dapat dicapai warga paling lambat sebelum gelombang tiba.\n\nLangkah 2 — Menemukan bukti:\nGelombang tiba pada menit ke-25 (soal 2). Peringatan diterima menit ke-5. Laju warga 1 m/s. Jarak bukit 1,8 km dan gedung 300 m (Tabel 2).\n\nLangkah 3 — Menganalisis:\nBukit: $1.800 \\text{ m} / 1 \\text{ m/s} = 1.800$ s = 30 menit. Waktu ini melampaui 25 menit, bahkan bila warga bergerak sejak gempa. Gedung: 300 s = 5 menit. Bila berangkat pada menit ke-5, warga tiba pada menit ke-10, jauh sebelum gelombang.\n\nLangkah 4 — Menentukan jawaban:\nJawaban E benar.\n\nMengapa opsi lain salah?\nA. Jarak kurang dari 2 km menyesatkan. Dengan 1 m/s, waktu tempuh 30 menit, lebih lama dari 25 menit.\n\nB. Lima menit adalah keterlambatan peringatan, bukan waktu efektif evakuasi. Sisa waktu 20 menit cukup untuk gedung.\n\nC. Berangkat pada menit ke-5 berarti tiba pada menit ke-35, terlambat 10 menit dari waktu tiba gelombang.\n\nD. Bukit tidak dapat dicapai tepat waktu, sehingga ketinggiannya tidak relevan."
+    },
+    {
+      "no": 5,
+      "kunci": "A",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta alasan sistem peringatan berbasis parameter gempa tidak memadai untuk tsunami akibat runtuhnya Anak Krakatau.\n\nLangkah 2 — Menemukan bukti:\nAlinea 1: tsunami dapat dipicu longsoran atau letusan gunung api, termasuk runtuhnya Anak Krakatau 2018. Alinea 4: sistem memperkirakan potensi tsunami terutama dari magnitudo, kedalaman, dan lokasi gempa tektonik.\n\nLangkah 3 — Menganalisis:\nPemicu longsoran tidak menghasilkan parameter gempa tektonik yang besar, sehingga dasar perkiraan sistem tidak mencerminkan potensi bahayanya.\n\nLangkah 4 — Menentukan jawaban:\nJawaban A benar.\n\nMengapa opsi lain salah?\nB. Tidak ada informasi dalam teks tentang gempa besar yang bersamaan, dan itu bukan mekanisme yang dibahas.\n\nC. Perairan dangkal tidak menghalangi tsunami. Gelombang tetap merambat, hanya dengan laju lebih rendah ($c = \\sqrt{g\\,d}$).\n\nD. Laju gelombang ditentukan oleh kedalaman, bukan oleh pemicunya. Teks juga tidak menyebut laju yang lebih cepat.\n\nE. Teks tidak menyebut cakupan pemantauan wilayah. Keterbatasan yang dibahas terletak pada dasar perkiraan, yaitu parameter gempa."
+    }
+  ]
+}
