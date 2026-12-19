@@ -1,0 +1,77 @@
+{
+  "id": "geo-01",
+  "kat": "soshum",
+  "subtes": "Literasi Ilmu Pengetahuan",
+  "mapel": [
+    "geografi"
+  ],
+  "judul": "Waktu yang Tersisa: Gempa Bumi, Tsunami, dan Geografi Evakuasi",
+  "teks": [
+    "Indonesia terletak pada pertemuan tiga lempeng besar, yaitu Indo-Australia, Eurasia, dan Pasifik. Di sepanjang palung di sebelah barat Sumatra dan selatan Jawa, lempeng Indo-Australia menunjam ke bawah lempeng Eurasia. Gesekan pada bidang kontak kedua lempeng menahan pergerakan hingga tegangan yang terkumpul dilepaskan sebagai gempa. Namun, tidak setiap gempa laut menimbulkan tsunami. Tsunami terbentuk bila dasar laut mengalami perpindahan vertikal yang cukup besar pada area yang luas sehingga mendorong atau menarik kolom air di atasnya. Kondisi ini lazim pada gempa dangkal berkekuatan besar di zona subduksi. Gempa yang fokusnya sangat dalam umumnya tidak mengubah bentuk dasar laut secara berarti. Tsunami juga dapat dipicu oleh longsoran bawah laut atau letusan gunung api, seperti runtuhnya sebagian tubuh Anak Krakatau pada 22 Desember 2018 yang menimbulkan tsunami di pesisir Selat Sunda.",
+    "Di laut dalam, tsunami merambat sebagai gelombang dengan panjang gelombang ratusan kilometer dan amplitudo yang biasanya kurang dari satu meter, sehingga hampir tidak terasa oleh kapal di laut lepas. Karena panjang gelombangnya jauh melampaui kedalaman laut, tsunami berperilaku sebagai gelombang perairan dangkal yang laju rambatnya $c = \\sqrt{g\\,d}$, dengan $g$ percepatan gravitasi (dibulatkan 10 m/s²) dan $d$ kedalaman air. Laju ini menurun ketika gelombang memasuki perairan dangkal, sedangkan energi gelombang terkonsentrasi sehingga amplitudo bertambah. Dengan mengabaikan gesekan dasar laut, perubahan lebar perairan, dan pecahnya gelombang, perbandingan amplitudo pada dua kedalaman dinyatakan oleh hukum Green: $H_2 / H_1 = (d_1 / d_2)^{1/4}$.",
+    "Perhatikan sebuah kota pesisir hipotetis yang berjarak 120 km dari episentrum gempa bawah laut. Lintasan gelombang menuju kota dibagi menjadi empat segmen. Kedalaman rata-rata tiap segmen dianggap tetap sehingga laju gelombang pada segmen itu juga tetap. Amplitudo gelombang di laut dalam pada segmen pertama diperkirakan 0,5 m. Seluruh waktu dalam skenario ini dihitung sejak gempa terjadi. Data pada Tabel 1 dan Tabel 2 bersifat ilustratif.",
+    "Tabel 1. Segmen lintasan gelombang dari episentrum menuju kota\n\n| Segmen | Panjang (km) | Kedalaman rata-rata (m) |\n|---|---|---|\n| 1 | 60 | 4.000 |\n| 2 | 40 | 1.000 |\n| 3 | 18 | 90 |\n| 4 | 2 | 10 |",
+    "Sistem peringatan dini tsunami di Indonesia memperkirakan potensi tsunami terutama dari parameter gempa tektonik, yaitu magnitudo, kedalaman, dan lokasi episentrum, lalu memverifikasinya dengan pengamatan muka air laut. Pada skenario ini, peringatan diasumsikan baru diterima warga 5 menit setelah gempa. Kelompok warga yang paling lambat, yaitu lansia dan anak-anak, bergerak dengan laju 1 m/s menuju tempat evakuasi. Tempat evakuasi yang tersedia ditunjukkan pada Tabel 2.",
+    "Tabel 2. Tempat evakuasi dan jaraknya dari permukiman\n\n| Tempat evakuasi | Jarak dari permukiman |\n|---|---|\n| Bukit di belakang kota | 1,8 km |\n| Gedung evakuasi vertikal | 300 m |"
+  ],
+  "sumber": "Konsep tsunami, hukum Green, dan peringatan dini mengacu pada Bryant, E. (2014). Tsunami: The Underrated Hazard (3rd ed.). Springer; Grilli, S.T., dkk. (2019). Modelling of the tsunami from the December 22, 2018 lateral collapse of Anak Krakatau volcano in the Sunda Straits, Indonesia. Scientific Reports, 9, 11946; serta informasi sistem peringatan dini tsunami InaTEWS dari Badan Meteorologi, Klimatologi, dan Geofisika (BMKG). Seluruh data pada Tabel 1 dan Tabel 2 bersifat ilustratif dan bukan data nyata.",
+  "kredit": "Teks orisinal; tidak memuat karya berhak cipta pihak lain.",
+  "waktu_menit": 13,
+  "soal": [
+    {
+      "no": 1,
+      "tanya": "Sebuah gempa berkekuatan besar terjadi di laut dengan fokus sekitar 200 km di bawah permukaan dan tidak menimbulkan tsunami. Penjelasan yang paling sesuai dengan bacaan adalah ...",
+      "opsi": [
+        "A. magnitudo gempa itu masih di bawah ambang yang diperlukan karena tsunami hanya terbentuk pada magnitudo di atas 8.",
+        "B. tsunami tidak dapat terbentuk bila pusat gempa berada di laut yang kedalaman airnya lebih dari 1.000 m.",
+        "C. fokus yang sangat dalam tidak menggeser dasar laut secara vertikal dalam skala besar sehingga air laut tidak terdorong.",
+        "D. gelombang yang terbentuk teredam sebelum mencapai pantai karena jarak tempuhnya terlalu jauh dari episentrum.",
+        "E. gempa pada zona subduksi hanya menimbulkan tsunami bila disertai letusan gunung api bawah laut."
+      ]
+    },
+    {
+      "no": 2,
+      "tanya": "Berdasarkan Tabel 1 dan persamaan pada bacaan, perkiraan waktu tiba gelombang tsunami pertama di kota tersebut sejak gempa terjadi adalah ...",
+      "opsi": [
+        "A. 10 menit",
+        "B. 13 menit",
+        "C. 20 menit",
+        "D. 25 menit",
+        "E. 67 menit"
+      ]
+    },
+    {
+      "no": 3,
+      "tanya": "Dengan menggunakan hukum Green, perkiraan amplitudo gelombang di segmen 4 yang berkedalaman 10 m, dibandingkan amplitudo di segmen 1 yang berkedalaman 4.000 m, adalah sekitar ...",
+      "opsi": [
+        "A. 0,11 m",
+        "B. 2,2 m",
+        "C. 3,7 m",
+        "D. 10 m",
+        "E. 200 m"
+      ]
+    },
+    {
+      "no": 4,
+      "tanya": "Berdasarkan Tabel 1, Tabel 2, dan asumsi pada bacaan, kesimpulan yang paling tepat mengenai evakuasi kelompok warga yang paling lambat adalah ...",
+      "opsi": [
+        "A. Bukit dapat dicapai tepat waktu karena jaraknya kurang dari 2 km sehingga gedung evakuasi vertikal tidak diperlukan.",
+        "B. Bukit maupun gedung evakuasi tidak dapat dicapai karena waktu efektif evakuasi hanya 5 menit setelah peringatan.",
+        "C. Bukit dapat dicapai bila warga berangkat saat peringatan diterima karena selisih waktunya hanya beberapa menit.",
+        "D. Bukit dan gedung evakuasi sama-sama dapat dicapai, tetapi bukit lebih aman karena letaknya lebih tinggi.",
+        "E. Gedung evakuasi dapat dicapai dalam sisa waktu, sedangkan bukit tidak, bahkan bila warga bergerak sejak gempa."
+      ]
+    },
+    {
+      "no": 5,
+      "tanya": "Berdasarkan bacaan, runtuhnya Anak Krakatau pada 2018 menunjukkan keterbatasan sistem peringatan dini yang bertumpu pada parameter gempa karena ...",
+      "opsi": [
+        "A. pemicu tsunami berupa longsoran tidak tercermin pada magnitudo, kedalaman, dan lokasi gempa tektonik yang menjadi dasar perkiraan.",
+        "B. gempa tektonik yang jauh lebih besar terjadi bersamaan sehingga menutupi sinyal tsunami pada alat pengamat muka air laut.",
+        "C. Selat Sunda terlalu dangkal sehingga gelombang tsunami tidak dapat terbentuk dan merambat ke pesisir sekitarnya.",
+        "D. gelombang akibat longsoran merambat lebih cepat daripada tsunami akibat gempa sehingga peringatan tidak sempat dikirim.",
+        "E. sistem peringatan hanya memantau zona subduksi di barat Sumatra dan selatan Jawa sehingga wilayah selat tidak terpantau."
+      ]
+    }
+  ]
+}
