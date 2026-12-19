@@ -132,6 +132,14 @@
    "mapel": "sejarah", 
    "soal": 5,
    "waktu_menit": null
+  }, 
+  {
+   "id": "fisika-05",
+   "judul": "Mendengar Tumbukan Dua Lubang Hitam: Membaca Laporan Deteksi GW150914",
+   "kat": "saintek",
+   "mapel": "fisika", 
+   "soal": 5,
+   "waktu_menit": null
   }
  ]
 }
