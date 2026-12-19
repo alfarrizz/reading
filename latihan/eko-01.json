@@ -1,0 +1,78 @@
+{
+  "id": "eko-01",
+  "kat": "soshum",
+  "subtes": "Literasi Ilmu Pengetahuan",
+  "mapel": [
+    "ekonomi"
+  ],
+  "judul": "Ketika Uang Dihitung dengan Keliru: Empat Financial Fallacy dalam Keputusan Keuangan",
+  "teks": [
+    "Teori ekonomi arus utama menggambarkan pelaku ekonomi sebagai pengambil keputusan yang membandingkan biaya dan manfaat tambahan dari setiap pilihan, lalu memilih yang memberi nilai bersih terbesar. Penelitian ekonomi perilaku sejak 1970-an menunjukkan bahwa penyimpangan dari standar ini bersifat sistematis, bukan acak. Penyimpangan tersebut sering disebut financial fallacy, yaitu kekeliruan penalaran yang berulang dalam keputusan keuangan, misalnya dalam berinvestasi, berutang, atau menghentikan suatu proyek. Kekeliruan itu tidak berarti pelakunya kurang cerdas. Ia muncul karena penalaran mengikuti jalan pintas mental yang pada banyak situasi bekerja baik, tetapi pada situasi tertentu menghasilkan keputusan yang merugikan.",
+    "Salah satu kekeliruan yang paling banyak diteliti ialah kekeliruan biaya tenggelam (sunk cost fallacy). Biaya tenggelam adalah biaya yang sudah dikeluarkan dan tidak dapat dipulihkan, apa pun keputusan yang diambil sekarang. Karena nilainya sama pada semua pilihan, biaya ini tidak seharusnya memengaruhi pilihan. Yang relevan hanyalah biaya dan manfaat yang akan terjadi di masa depan. Kekeliruan terjadi ketika seseorang melanjutkan suatu kegiatan semata-mata agar pengeluaran sebelumnya tidak terbuang. Meskipun demikian, tindakan di masa lalu dapat menjadi relevan bila mengubah biaya atau manfaat di masa depan, misalnya karena pembatalan kontrak dikenai denda. Dalam kasus itu, yang dihitung adalah denda yang akan datang, bukan uang yang sudah keluar.",
+    "Seorang pengusaha kopi, Pak Raka, membeli mesin sangrai bekas seharga Rp60 juta secara tunai. Mesin itu tidak dapat dijual kembali (nilai sisa nol), kemudian rusak. Untuk 12 bulan ke depan ia menghadapi dua pilihan, dengan nilai waktu uang dan pajak diabaikan. Arus kas bersih pada Tabel 1 adalah pendapatan dikurangi biaya operasional bulanan, belum termasuk biaya yang masih harus dikeluarkan di awal. Setelah 12 bulan, mesin yang diperbaiki sudah usang dan tidak bernilai. Data pada tabel ini bersifat ilustratif.",
+    "Tabel 1. Pilihan Pak Raka untuk 12 bulan ke depan\n\n| Pilihan | Biaya awal yang masih harus dikeluarkan | Arus kas bersih |\n|---|---|---|\n| Memperbaiki mesin | Rp20 juta | Rp8 juta per bulan |\n| Menyewa jasa sangrai | Rp0 | Rp9 juta per bulan |",
+    "Kekeliruan kedua adalah kekeliruan penjudi (gambler's fallacy), yaitu keyakinan bahwa setelah suatu hasil acak muncul beberapa kali berturut-turut, hasil sebaliknya menjadi sudah waktunya muncul. Kekeliruan ini bersumber dari anggapan bahwa deret acak yang pendek pun harus tampak seimbang, yang oleh Tversky dan Kahneman disebut keyakinan pada hukum bilangan kecil. Padahal pada kejadian yang saling bebas, peluang suatu hasil pada percobaan berikutnya tidak dipengaruhi hasil sebelumnya.",
+    "Seorang teman menawarkan permainan kepada Pak Raka. Sebuah koin adil dilempar berulang kali. Pemain bertaruh pada satu sisi. Bila menang, ia menerima uang sebesar taruhannya. Bila kalah, ia kehilangan taruhannya. Teman itu menyarankan strategi gandakan: taruhan awal Rp1 juta, setiap kali kalah taruhan berikutnya dua kali lipat, dan permainan berhenti pada kemenangan pertama. Menurutnya, kalah berkali-kali makin kecil kemungkinannya sehingga strategi ini hampir pasti untung. Modal Pak Raka Rp15 juta. Bila sisa modal tidak cukup untuk taruhan berikutnya, permainan berhenti dan kerugian diterima.",
+    "Kekeliruan ketiga adalah akuntansi mental (mental accounting), yaitu kecenderungan memperlakukan uang secara berbeda menurut label atau asalnya, padahal uang bersifat dapat dipertukarkan. Sebagai contoh, seorang pegawai menyimpan Rp10 juta dalam tabungan berbunga 3% per tahun sebagai dana darurat, sementara ia memiliki tagihan kartu kredit Rp10 juta berbunga 24% per tahun. Ia dapat melunasi seluruh tagihan dari tabungan tanpa penalti. Saldo kedua rekening dianggap tetap selama setahun dan bunga dihitung sederhana. Kekeliruan keempat adalah efek disposisi (disposition effect), yaitu kecenderungan investor menjual aset yang sudah untung terlalu cepat dan menahan aset yang sudah rugi terlalu lama karena enggan merealisasikan kerugian. Pola ini ditemukan pada data rekening efek investor ritel di Amerika Serikat."
+  ],
+  "sumber": "Arkes, H.R., & Blumer, C. (1985). The psychology of sunk cost. Organizational Behavior and Human Decision Processes, 35(1), 124–140. Tversky, A., & Kahneman, D. (1971). Belief in the law of small numbers. Psychological Bulletin, 76(2), 105–110. Thaler, R.H. (1999). Mental accounting matters. Journal of Behavioral Decision Making, 12(3), 183–206. Shefrin, H., & Statman, M. (1985). The disposition to sell winners too early and ride losers too long. The Journal of Finance, 40(3), 777–790. Odean, T. (1998). Are investors reluctant to realize their losses? The Journal of Finance, 53(5), 1775–1798. Kasus Pak Raka, permainan koin, serta contoh tabungan dan kartu kredit bersifat hipotetis dan ilustratif.",
+  "kredit": "Teks orisinal; tidak memuat karya berhak cipta pihak lain.",
+  "waktu_menit": 13,
+  "soal": [
+    {
+      "no": 1,
+      "tanya": "Berdasarkan bacaan dan Tabel 1, keputusan Pak Raka yang rasional beserta alasannya adalah ...",
+      "opsi": [
+        "A. Memilih perbaikan, karena arus kas Rp96 juta setelah perbaikan lebih besar daripada biaya perbaikan Rp20 juta.",
+        "B. Memilih perbaikan, karena menghentikan penggunaan mesin berarti mengakui kerugian Rp60 juta yang telah dikeluarkan.",
+        "C. Memilih sewa jasa, karena arus kasnya Rp108 juta melampaui Rp96 juta hasil perbaikan, dengan selisih Rp12 juta.",
+        "D. Memilih sewa jasa, karena nilai bersihnya Rp108 juta melampaui nilai bersih perbaikan Rp76 juta, dengan selisih Rp32 juta.",
+        "E. Memilih perbaikan, karena Rp96 juta dikurangi total biaya Rp80 juta tetap menghasilkan laba sebesar Rp16 juta."
+      ]
+    },
+    {
+      "no": 2,
+      "tanya": "Pak Raka telah kalah tiga kali berturut-turut dalam permainan koin adil tersebut. Peluang ia menang pada lemparan keempat adalah ...",
+      "opsi": [
+        "A. 0,125",
+        "B. 0,500",
+        "C. 0,875",
+        "D. 0,9375",
+        "E. 0,0625"
+      ]
+    },
+    {
+      "no": 3,
+      "tanya": "Dengan semua aturan permainan pada bacaan, nilai harapan keuntungan strategi gandakan bagi Pak Raka adalah ...",
+      "opsi": [
+        "A. +Rp1,00 juta, karena strategi ini selalu berakhir dengan kemenangan Rp1 juta.",
+        "B. +Rp0,94 juta, karena peluang menang 93,75% dikalikan keuntungan Rp1 juta.",
+        "C. −Rp0,94 juta, karena peluang kalah 6,25% dikalikan kerugian Rp15 juta.",
+        "D. −Rp15,00 juta, karena Pak Raka akan kehilangan seluruh modalnya pada akhirnya.",
+        "E. Rp0, karena keuntungan harapan Rp0,94 juta diimbangi kerugian harapan Rp0,94 juta."
+      ]
+    },
+    {
+      "no": 4,
+      "tanya": "Berdasarkan bacaan, kerugian bersih per tahun akibat akuntansi mental pegawai tersebut, dibandingkan bila ia melunasi tagihan dari tabungan, adalah ...",
+      "opsi": [
+        "A. Rp2,1 juta, yaitu selisih bunga kartu kredit dan bunga tabungan atas dana Rp10 juta.",
+        "B. Rp2,4 juta, yaitu seluruh bunga yang dibayarkan pada kartu kredit selama satu tahun.",
+        "C. Rp0,3 juta, yaitu bunga tabungan yang hilang bila dana dipakai melunasi tagihan.",
+        "D. Rp2,7 juta, yaitu jumlah bunga kartu kredit dan bunga tabungan selama satu tahun.",
+        "E. Rp0, karena tabungan dan tagihan kartu kredit tercatat pada rekening yang berbeda."
+      ]
+    },
+    {
+      "no": 5,
+      "tanya": "Manakah keputusan berikut yang tidak mencerminkan kekeliruan yang dibahas dalam bacaan?",
+      "opsi": [
+        "A. Pemilik toko menambah modal ke cabang yang proyeksi arus kas bersihnya negatif karena renovasi cabang itu sudah menghabiskan Rp200 juta.",
+        "B. Seorang karyawan menonton film membosankan sampai habis karena tiketnya sudah dibayar, padahal ia dapat memakai waktunya untuk kegiatan yang lebih ia sukai.",
+        "C. Pengembang menyelesaikan gedung yang telah menyerap Rp8 miliar karena biaya penyelesaian Rp2 miliar lebih kecil daripada selisih nilai gedung jadi Rp5 miliar dan bangunan setengah jadi Rp0,5 miliar.",
+        "D. Investor menahan saham yang turun 30% sampai harganya kembali ke harga beli, meskipun prospek perusahaan memburuk dan ada saham lain berprospek lebih baik.",
+        "E. Seorang pemain menaikkan taruhan pada sisi angka setelah koin adil jatuh pada sisi gambar lima kali berturut-turut karena yakin angka sudah waktunya keluar."
+      ]
+    }
+  ]
+}
