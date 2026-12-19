@@ -116,6 +116,14 @@
    "mapel": "ekonomi", 
    "soal": 5,
    "waktu_menit": null
+  }, 
+  {
+   "id": "sastra-02",
+   "judul": "Senja di Pelabuhan Kecil",
+   "kat": "soshum",
+   "mapel": "sastra", 
+   "soal": 5,
+   "waktu_menit": null
   }
  ]
 }
