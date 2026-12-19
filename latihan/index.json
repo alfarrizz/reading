@@ -108,6 +108,14 @@
    "mapel": "geografi", 
    "soal": 5,
    "waktu_menit": null
+  }, 
+  {
+   "id": "eko-01",
+   "judul": "Ketika Uang Dihitung dengan Keliru: Empat Financial Fallacy dalam Keputusan Keuangan",
+   "kat": "soshum",
+   "mapel": "ekonomi", 
+   "soal": 5,
+   "waktu_menit": null
   }
  ]
 }
