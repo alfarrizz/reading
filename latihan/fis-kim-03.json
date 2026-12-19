@@ -1,0 +1,78 @@
+{
+  "id": "fis-kim-03",
+  "kat": "saintek",
+  "subtes": "Literasi Ilmu Pengetahuan",
+  "mapel": [
+    "fisika",
+    "kimia"
+  ], 
+  "judul": "Atom sebagai Penjaga Waktu: Dari Cesium-133 hingga Jam Optik",
+  "teks": [
+    "Pada awal abad ke-20, gagasan tentang atom berubah drastis. Mekanika kuantum menunjukkan bahwa elektron dalam atom hanya menempati tingkat energi tertentu yang diskret. Atom menyerap atau memancarkan foton hanya bila energi foton sama dengan selisih dua tingkat energi, $hf = E_2 - E_1$. Karena itu, frekuensi $f$ yang berkaitan dengan suatu transisi menjadi ciri khas atom tersebut. Pemahaman ini melahirkan laser, semikonduktor, dan teknologi penentuan waktu yang kini menopang telekomunikasi, transaksi keuangan, dan navigasi satelit.",
+    "Setiap jam memerlukan osilator yang berulang secara stabil. Jam kuarsa memakai kristal yang bergetar pada frekuensi sekitar 32.768 Hz. Frekuensi getaran itu bergantung pada ukuran kristal, suhu, dan usianya sehingga dua kristal tidak pernah persis sama. Atom menawarkan osilator yang berbeda, sebab semua atom dari satu isotop identik dan frekuensi transisinya ditentukan oleh struktur atom itu sendiri. Sejak 1967, satu sekon didefinisikan sebagai 9.192.631.770 periode radiasi yang bersesuaian dengan transisi antara dua tingkat hiperhalus keadaan dasar atom cesium-133. Tingkat hiperhalus muncul dari interaksi spin elektron valensi (konfigurasi 6s¹) dengan spin inti, sehingga besarnya bergantung pada sifat inti dan berbeda antarisotop. Cesium-133 adalah satu-satunya isotop cesium yang stabil.",
+    "Atom yang bergerak mengalami pergeseran Doppler orde pertama sebesar $\\Delta f / f \\approx v/c$, dengan $v$ kecepatan atom dan $c$ kecepatan cahaya. Energi kinetik translasi rata-rata atom sebanding dengan suhu mutlak $T$, sehingga $v$ sebanding dengan $\\sqrt{T}$. Karena itu, atom cesium didinginkan dengan laser dari suhu ruang (sekitar 300 K) hingga sekitar 1 μK sebelum diukur. Pada jam fontain, atom yang telah dingin dilontarkan ke atas dan jatuh melewati rongga gelombang mikro. Waktu interaksi yang lebih lama membuat resonansi lebih sempit.",
+    "Mutu suatu osilator dinyatakan oleh faktor kualitas $Q = f/\\Delta f$, dengan $\\Delta f$ lebar garis resonansi. Lebar garis alami berbanding terbalik dengan umur keadaan tereksitasi $\\tau$, yaitu $\\Delta f \\approx 1/(2\\pi\\tau)$. Jam optik memakai transisi pada frekuensi sekitar 10¹⁴–10¹⁵ Hz dengan keadaan tereksitasi yang berumur panjang, misalnya pada atom Sr-87, Yb-171, dan ion Al⁺. Tabel 1 membandingkan tiga transisi hipotetis. Datanya bersifat ilustratif.",
+    "Tabel 1. Tiga transisi hipotetis sebagai kandidat osilator jam optik\n\n| Transisi | Frekuensi (Hz) | Umur keadaan tereksitasi (τ) |\n|---|---|---|\n| 1 | 5,0 × 10¹⁴ | 5 ns |\n| 2 | 4,3 × 10¹⁴ | 150 s |\n| 3 | 1,1 × 10¹⁵ | 20 s |",
+    "Satelit navigasi membawa jam atom. Posisi pengguna dihitung dari selisih waktu tempuh sinyal, dengan jarak $d = c\\,\\Delta t$. Menurut teori relativitas, jam satelit berjalan sekitar 45 μs per hari lebih cepat daripada jam di permukaan Bumi karena medan gravitasi di orbit lebih lemah. Pada saat yang sama, jam itu berjalan sekitar 7 μs per hari lebih lambat karena kecepatan orbitnya. Selisih bersih ini dikoreksi pada perangkat satelit. Tanpa koreksi, kesalahan waktu akan menumpuk dan berubah menjadi kesalahan jarak."
+  ],
+  "sumber": "Definisi sekon: BIPM, The International System of Units (SI Brochure), edisi ke-9, 2019. Jam optik: Ludlow, A.D., dkk. (2015). Optical atomic clocks. Reviews of Modern Physics, 87, 637. Koreksi relativistik pada GPS: Ashby, N. (2003). Relativity in the Global Positioning System. Living Reviews in Relativity, 6, 1. Data pada Tabel 1 bersifat ilustratif dan bukan hasil penelitian nyata.",
+  "kredit": "Teks orisinal; tidak memuat karya berhak cipta pihak lain.",
+  "waktu_menit": 13,
+  "soal": [
+    {
+      "no": 1,
+      "tanya": "Berdasarkan bacaan, alasan utama jam atom cesium-133 di laboratorium yang berbeda dapat menghasilkan frekuensi acuan yang sama adalah ...",
+      "opsi": [
+        "A. frekuensi transisi atom cesium jauh lebih tinggi daripada frekuensi getaran kristal kuarsa sehingga galat pengukurannya hilang.",
+        "B. frekuensi transisi ditentukan oleh struktur atom yang identik pada semua atom cesium-133, bukan oleh kondisi alat tertentu.",
+        "C. laser mendinginkan atom cesium hingga berhenti total sehingga tidak ada lagi pergeseran frekuensi pada pengukuran.",
+        "D. osilator kuarsa berkualitas tinggi dipasang di semua laboratorium sehingga frekuensi gelombang mikro selalu seragam.",
+        "E. setiap jam atom dikalibrasi secara berkala terhadap satu jam kuarsa induk yang disepakati secara internasional."
+      ]
+    },
+    {
+      "no": 2,
+      "tanya": "Jika koreksi relativistik diabaikan selama satu hari dan $c = 3 \\times 10^8$ m/s, kesalahan jarak semu yang menumpuk pada penentuan posisi adalah sekitar ...",
+      "opsi": [
+        "A. 2,1 km",
+        "B. 11,4 m",
+        "C. 13,5 km",
+        "D. 15,6 km",
+        "E. 11,4 km"
+      ]
+    },
+    {
+      "no": 3,
+      "tanya": "Atom cesium didinginkan dari 300 K menjadi 1 μK. Pergeseran Doppler orde pertama pada suhu 300 K kira-kira lebih besar daripada pada suhu 1 μK sebesar ...",
+      "opsi": [
+        "A. $3{,}0 \\times 10^{8}$ kali",
+        "B. $9{,}0 \\times 10^{16}$ kali",
+        "C. $1{,}7 \\times 10^{4}$ kali",
+        "D. $1{,}7 \\times 10^{2}$ kali",
+        "E. $3{,}0 \\times 10^{4}$ kali"
+      ]
+    },
+    {
+      "no": 4,
+      "tanya": "Berdasarkan Tabel 1 dan persamaan pada bacaan, urutan faktor kualitas $Q$ ketiga transisi dari yang tertinggi ke terendah adalah ...",
+      "opsi": [
+        "A. transisi 2 > transisi 3 > transisi 1",
+        "B. transisi 3 > transisi 1 > transisi 2",
+        "C. transisi 1 > transisi 3 > transisi 2",
+        "D. transisi 3 > transisi 2 > transisi 1",
+        "E. transisi 2 > transisi 1 > transisi 3"
+      ]
+    },
+    {
+      "no": 5,
+      "tanya": "Seorang siswa mengusulkan agar cesium-137 (pemancar beta yang meluruh menjadi barium-137) menggantikan cesium-133 sebagai acuan jam atom, dengan alasan sifat kimia keduanya sama. Evaluasi yang paling tepat berdasarkan bacaan adalah ...",
+      "opsi": [
+        "A. Layak, karena isotop dengan neutron lebih banyak memiliki elektron valensi lebih banyak sehingga transisinya lebih mudah diukur.",
+        "B. Layak, karena isotop dari unsur yang sama berperilaku kimia identik sehingga frekuensi hiperhalusnya juga identik.",
+        "C. Tidak layak, karena cesium-137 tidak dapat diuapkan menjadi berkas atom akibat sifat kimianya berbeda dari cesium-133.",
+        "D. Tidak layak, karena sifat inti yang berbeda mengubah frekuensi hiperhalus dan peluruhan inti mengubah atom sampel menjadi unsur lain.",
+        "E. Tidak layak, karena atom radioaktif tidak dapat menyerap foton gelombang mikro sehingga tidak mengalami transisi hiperhalus."
+      ]
+    }
+  ]
+}
