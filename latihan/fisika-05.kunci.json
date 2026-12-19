@@ -1,0 +1,30 @@
+{
+  "id": "fisika-05",
+  "jawaban": [
+    {
+      "no": 1,
+      "kunci": "C",
+      "bahas": "Teks memberi $\\Delta L = hL$ dengan $L = 4$ km $= 4 \\times 10^{3}$ m. Maka $\\Delta L = (1{,}0 \\times 10^{-21})(4 \\times 10^{3}) = 4 \\times 10^{-18}$ m. Dibandingkan jari-jari proton: $\\frac{4 \\times 10^{-18}}{8 \\times 10^{-16}} = \\frac{1}{200}$.\n\nMengapa opsi lain salah?\nA. Membagi $h$ dengan $L$, padahal rumusnya perkalian.\n\nB. Lupa mengubah 4 km menjadi 4.000 m.\n\nD. Salah pangkat sepuluh. Hasilnya 1.000 kali terlalu besar.\n\nE. Rasio terbalik. Perubahan panjang itu jauh lebih kecil daripada proton."
+    },
+    {
+      "no": 2,
+      "kunci": "D",
+      "bahas": "Frekuensi orbit setengah frekuensi gelombang, yaitu 75 Hz (alinea 3). Maka $\\omega = 6{,}3 \\times 75 \\approx 4{,}7 \\times 10^{2}$ rad/s dan $\\omega^2 \\approx 2{,}2 \\times 10^{5}$. Massa total $GM = 70 \\times 1{,}3 \\times 10^{20} = 9{,}1 \\times 10^{21}$. Dari $\\omega^2 r^3 = GM$, $r^3 \\approx 4{,}1 \\times 10^{16}$ m³ sehingga $r \\approx 3{,}4 \\times 10^{5}$ m, yaitu sekitar 350 km.\n\nMengapa opsi lain salah?\nA. Memakai $\\omega = 75$ rad/s tanpa faktor $2\\pi$.\n\nB. Memakai 150 Hz sebagai frekuensi orbit, padahal frekuensi orbit hanya setengahnya.\n\nC. Memakai massa 35 M⊙, bukan massa total 70 M⊙.\n\nE. Mengambil akar kuadrat, padahal seharusnya akar pangkat tiga."
+    },
+    {
+      "no": 3,
+      "kunci": "A",
+      "bahas": "Dari Tabel 1, $36 + 29 - 62 = 3$ M⊙, sesuai dengan energi 3,0 M⊙c². Maka $E = (3)(2 \\times 10^{30})(3 \\times 10^{8})^2 = 5{,}4 \\times 10^{47}$ J.\n\nMengapa opsi lain salah?\nB. Memakai $mc$, bukan $mc^2$.\n\nC. Memakai total massa awal. Yang berubah menjadi energi hanya selisih massa.\n\nD. Tabel menyebut 3,0 M⊙c², bukan 0,3. Tidak ada informasi tentang spin.\n\nE. Massa $6 \\times 10^{30}$ kg tidak sama dengan energi. Harus dikalikan $c^2$."
+    },
+    {
+      "no": 4,
+      "kunci": "E",
+      "bahas": "Selisih waktu maksimum adalah 10 ms, yaitu saat sumber berada di garis penghubung. Selisih 6,9 ms memberi $\\cos\\theta = \\frac{6{,}9}{10} = 0{,}69$, atau $\\theta \\approx 46^\\circ$. Satu selisih waktu hanya menentukan sudut, bukan satu arah, sehingga sumber berada pada lingkaran di langit.\n\nMengapa opsi lain salah?\nA. Dua detektor hanya menentukan sudut, bukan satu titik.\n\nB. Pada garis penghubung selisihnya 10 ms, bukan 6,9 ms.\n\nC. Pada bidang tegak lurus pembagi dua, selisih waktunya nol.\n\nD. Selisih waktu menentukan arah, bukan jarak. Jarak sumber ratusan Mpc (Tabel 1)."
+    },
+    {
+      "no": 5,
+      "kunci": "B",
+      "bahas": "Alinea 2 menjelaskan bahwa laju alarm palsu dihitung dengan menggeser data antardetektor dan menghitung seberapa sering derau saja menghasilkan kecocokan sekuat sinyal. Jadi angka itu menyatakan seberapa jarang kebetulan semacam itu muncul.\n\nMengapa opsi lain salah?\nA. Angka itu bukan lama operasi detektor.\n\nC. Angka itu bukan peluang keaslian. Ia menyatakan laju kebetulan derau.\n\nD. Penggabungan lubang hitam tidak periodik, dan angka itu tidak menyatakan jeda antarkejadian.\n\nE. Satuan tahun di sini adalah waktu pengamatan, bukan jarak."
+    }
+  ]
+}
