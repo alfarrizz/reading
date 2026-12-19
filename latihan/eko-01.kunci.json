@@ -1,0 +1,30 @@
+{
+  "id": "eko-01",
+  "jawaban": [
+    {
+      "no": 1,
+      "kunci": "D",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta pilihan yang rasional, alasannya, dan selisih nilainya.\n\nLangkah 2 — Menemukan bukti:\nAlinea 2: biaya yang sudah dikeluarkan tidak relevan, yang dihitung hanya biaya dan manfaat masa depan. Tabel 1: perbaikan Rp20 juta dengan arus kas Rp8 juta per bulan, sewa jasa Rp0 dengan Rp9 juta per bulan.\n\nLangkah 3 — Menganalisis:\nPerbaikan: $12 \\times 8 - 20 = 76$ juta. Sewa jasa: $12 \\times 9 - 0 = 108$ juta. Rp60 juta tidak dihitung karena sama pada kedua pilihan dan tidak dapat dipulihkan.\n\nLangkah 4 — Menentukan jawaban:\nJawaban D benar. Sewa jasa unggul Rp32 juta.\n\nMengapa opsi lain salah?\nA. Hanya membandingkan arus kas dengan biaya perbaikan dan tidak membandingkannya dengan pilihan sewa jasa.\n\nB. Contoh kekeliruan biaya tenggelam: memilih agar Rp60 juta tidak terbuang.\n\nC. Memilih sewa jasa dengan benar, tetapi selisihnya keliru karena biaya perbaikan Rp20 juta tidak dikurangkan dari arus kas perbaikan.\n\nE. Memasukkan Rp60 juta ke dalam perhitungan laba dan mengabaikan alternatif sewa jasa, sehingga terjebak biaya tenggelam."
+    },
+    {
+      "no": 2,
+      "kunci": "B",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta peluang menang pada lemparan keempat setelah tiga kekalahan.\n\nLangkah 2 — Menemukan bukti:\nAlinea 4: pada kejadian yang saling bebas, peluang hasil berikutnya tidak dipengaruhi hasil sebelumnya. Alinea 5: koin yang dipakai adil.\n\nLangkah 3 — Menganalisis:\nLemparan koin adil saling bebas, sehingga tiga kekalahan sebelumnya tidak mengubah peluang pada lemparan keempat. Peluangnya tetap 0,5.\n\nLangkah 4 — Menentukan jawaban:\nJawaban B benar.\n\nMengapa opsi lain salah?\nA. Itu peluang tiga kekalahan berturut-turut ($0{,}5^3$), bukan peluang menang pada lemparan berikutnya.\n\nC. Itu peluang menang setidaknya sekali dalam tiga lemparan ($1 - 0{,}5^3$). Peluang ini tidak berlaku untuk satu lemparan berikutnya.\n\nD. Itu peluang menang setidaknya sekali dalam empat lemparan ($1 - 0{,}5^4$), juga bukan peluang satu lemparan.\n\nE. Itu peluang empat kekalahan berturut-turut ($0{,}5^4$), dan tiga kekalahan sudah terjadi sehingga tidak relevan."
+    },
+    {
+      "no": 3,
+      "kunci": "E",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta nilai harapan keuntungan strategi gandakan dengan modal Rp15 juta.\n\nLangkah 2 — Menemukan bukti:\nAlinea 5: taruhan awal Rp1 juta dan digandakan setiap kalah, berhenti saat menang atau modal tidak cukup. Menang menerima sebesar taruhan. Modal Rp15 juta.\n\nLangkah 3 — Menganalisis:\nTaruhan yang mungkin adalah 1, 2, 4, dan 8 juta (total 15). Menang pada lemparan ke-$k$ memberi keuntungan bersih Rp1 juta, karena taruhan terakhir menutup semua kerugian dan menambah Rp1 juta. Peluang menang pada salah satu dari empat lemparan itu adalah $15/16 = 0{,}9375$. Bila kalah empat kali (peluang $1/16$), kerugiannya Rp15 juta. Maka nilai harapan = $\\frac{15}{16}(1) - \\frac{1}{16}(15) = 0$.\n\nLangkah 4 — Menentukan jawaban:\nJawaban E benar.\n\nMengapa opsi lain salah?\nA. Mengabaikan kemungkinan modal habis. Strategi ini tidak selalu berakhir menang.\n\nB. Hanya menghitung sisi untung dan mengabaikan kerugian Rp15 juta.\n\nC. Hanya menghitung sisi rugi dan mengabaikan keuntungan.\n\nD. Kerugian Rp15 juta hanya terjadi dengan peluang 6,25%, bukan pasti."
+    },
+    {
+      "no": 4,
+      "kunci": "A",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta kerugian bersih per tahun bila dana tetap dipisah dibandingkan bila tabungan dipakai melunasi tagihan.\n\nLangkah 2 — Menemukan bukti:\nAlinea 6: tabungan Rp10 juta berbunga 3%, tagihan Rp10 juta berbunga 24%, pelunasan dari tabungan tanpa penalti, dan bunga sederhana.\n\nLangkah 3 — Menganalisis:\nBunga tagihan: $10 \\times 24\\% = 2{,}4$ juta. Bunga tabungan: $10 \\times 3\\% = 0{,}3$ juta. Bila tabungan dipakai melunasi tagihan, bunga Rp0,3 juta hilang tetapi bunga Rp2,4 juta terhindar. Jadi memisahkan kedua dana merugikan $2{,}4 - 0{,}3 = 2{,}1$ juta per tahun.\n\nLangkah 4 — Menentukan jawaban:\nJawaban A benar.\n\nMengapa opsi lain salah?\nB. Mengabaikan bunga tabungan Rp0,3 juta yang tetap diterima.\n\nC. Hanya menghitung bunga tabungan yang hilang dan mengabaikan bunga kartu kredit yang terhindar.\n\nD. Menjumlahkan dua bunga yang arahnya berlawanan, padahal harus dikurangkan.\n\nE. Menerima label mental. Uang dapat dipertukarkan, sehingga selisih bunga tetap menjadi kerugian walaupun rekeningnya berbeda."
+    },
+    {
+      "no": 5,
+      "kunci": "C",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta satu keputusan yang bukan merupakan kekeliruan (biaya tenggelam, penjudi, akuntansi mental, atau efek disposisi).\n\nLangkah 2 — Menemukan bukti:\nAlinea 2: yang relevan hanyalah biaya dan manfaat di masa depan. Pada opsi C, penyelesaian memerlukan Rp2 miliar, gedung jadi bernilai Rp5 miliar, dan bangunan setengah jadi hanya Rp0,5 miliar.\n\nLangkah 3 — Menganalisis:\nMelanjutkan memberi $5 - 2 = 3$ miliar, sedangkan menghentikan hanya memberi Rp0,5 miliar. Pengembang memilih berdasarkan perbandingan masa depan, sedangkan Rp8 miliar tidak menjadi dasar keputusan.\n\nLangkah 4 — Menentukan jawaban:\nJawaban C benar.\n\nMengapa opsi lain salah?\nA. Melanjutkan karena Rp200 juta sudah keluar, padahal proyeksi arus kas negatif: kekeliruan biaya tenggelam.\n\nB. Menonton demi tiket yang sudah dibayar, padahal ada kegiatan yang lebih bernilai: biaya tenggelam.\n\nD. Menahan aset rugi sampai kembali ke harga beli padahal ada pilihan lebih baik: efek disposisi.\n\nE. Menganggap angka sudah waktunya keluar padahal lemparan koin saling bebas: kekeliruan penjudi."
+    }
+  ]
+}
