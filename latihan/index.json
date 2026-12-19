@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-18",
+ "diperbarui": "2026-12-19",
  "paket": [
   {
    "id": "bio-kim-01",
@@ -85,6 +85,17 @@
    "kat": "saintek",
    "mapel": [
     "biologi",
+    "kimia"
+   ],
+   "soal": 5,
+   "waktu_menit": null
+  }, 
+  {
+   "id": "fis-kim-03",
+   "judul": "Atom sebagai Penjaga Waktu: Dari Cesium-133 hingga Jam Optik",
+   "kat": "saintek",
+   "mapel": [
+    "fisika",
     "kimia"
    ],
    "soal": 5,
