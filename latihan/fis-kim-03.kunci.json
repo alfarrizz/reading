@@ -1,0 +1,30 @@
+{
+  "id": "fis-kim-03",
+  "jawaban": [
+    {
+      "no": 1,
+      "kunci": "B",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal menanyakan sumber keseragaman frekuensi acuan antarlaboratorium.\n\nLangkah 2 — Menemukan bukti:\nAlinea 2 menyatakan bahwa semua atom dari satu isotop identik dan frekuensi transisinya ditentukan oleh struktur atom itu sendiri, sedangkan frekuensi kuarsa bergantung pada ukuran, suhu, dan usia kristal.\n\nLangkah 3 — Menganalisis:\nKeseragaman berasal dari sifat atom yang sama di mana pun, bukan dari kualitas alat atau kalibrasi terhadap jam induk.\n\nLangkah 4 — Menentukan jawaban:\nJawaban B benar.\n\nMengapa opsi lain salah?\nA. Frekuensi tinggi memperhalus resolusi, tetapi tidak menjelaskan mengapa hasil antarlaboratorium seragam.\n\nC. Atom yang didinginkan tetap bergerak, hanya jauh lebih lambat. Pendinginan juga mengurangi pergeseran Doppler, bukan menjadi sumber keseragaman.\n\nD. Teks tidak menyatakan bahwa kuarsa menetapkan frekuensi atom. Atom justru menjadi acuan yang menggantikan kuarsa.\n\nE. Bertentangan dengan teks. Atom itu sendiri adalah acuan, sehingga tidak diperlukan jam kuarsa induk."
+    },
+    {
+      "no": 2,
+      "kunci": "E",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta kesalahan jarak semu setelah satu hari tanpa koreksi.\n\nLangkah 2 — Menemukan bukti:\nAlinea 5: jam satelit lebih cepat sekitar 45 μs/hari akibat gravitasi lebih lemah dan lebih lambat sekitar 7 μs/hari akibat kecepatan orbit. Jarak $d = c\\,\\Delta t$.\n\nLangkah 3 — Menganalisis:\nKedua efek berlawanan arah, sehingga selisih bersih = 45 − 7 = 38 μs. Maka $d = (3 \\times 10^8)(38 \\times 10^{-6}) = 1{,}14 \\times 10^4$ m = 11,4 km.\n\nLangkah 4 — Menentukan jawaban:\nJawaban E benar.\n\nMengapa opsi lain salah?\nA. Hanya memakai efek kecepatan (7 μs).\n\nB. Salah satuan, menganggap 38 μs sebagai 38 ns sehingga hasilnya 1000 kali lebih kecil.\n\nC. Hanya memakai efek gravitasi (45 μs).\n\nD. Menjumlahkan kedua efek (52 μs), padahal arahnya berlawanan."
+    },
+    {
+      "no": 3,
+      "kunci": "C",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta perbandingan pergeseran Doppler pada 300 K dan 1 μK.\n\nLangkah 2 — Menemukan bukti:\nAlinea 3: $\\Delta f/f \\approx v/c$ dan $v \\propto \\sqrt{T}$.\n\nLangkah 3 — Menganalisis:\nPergeseran sebanding dengan $v$, sehingga perbandingannya = $\\sqrt{T_1/T_2} = \\sqrt{300/10^{-6}} = \\sqrt{3 \\times 10^8} \\approx 1{,}7 \\times 10^4$.\n\nLangkah 4 — Menentukan jawaban:\nJawaban C benar.\n\nMengapa opsi lain salah?\nA. Menganggap pergeseran sebanding dengan $T$, padahal sebanding dengan $\\sqrt{T}$.\n\nB. Mengkuadratkan rasio suhu, kebalikan dari menarik akar.\n\nD. Kesalahan eksponen, yaitu menarik akar dari $3 \\times 10^4$, bukan $3 \\times 10^8$.\n\nE. Akar $10^8$ benar menjadi $10^4$, tetapi faktor $\\sqrt{3}$ diabaikan."
+    },
+    {
+      "no": 4,
+      "kunci": "A",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta urutan $Q = f/\\Delta f$ dari data frekuensi dan umur keadaan tereksitasi.\n\nLangkah 2 — Menemukan bukti:\nAlinea 4: $\\Delta f \\approx 1/(2\\pi\\tau)$. Data pada Tabel 1.\n\nLangkah 3 — Menganalisis:\nTransisi 1: $\\Delta f \\approx 3{,}2 \\times 10^{7}$ Hz, $Q \\approx 1{,}6 \\times 10^{7}$.\nTransisi 2: $\\Delta f \\approx 1{,}1 \\times 10^{-3}$ Hz, $Q \\approx 4 \\times 10^{17}$.\nTransisi 3: $\\Delta f \\approx 8 \\times 10^{-3}$ Hz, $Q \\approx 1{,}4 \\times 10^{17}$.\nFrekuensi hanya berbeda sekitar dua kali, sedangkan $\\tau$ berbeda hingga sekitar $10^{10}$ kali sehingga umur keadaan tereksitasi menjadi penentu.\n\nLangkah 4 — Menentukan jawaban:\nUrutan 2 > 3 > 1 sehingga jawaban A benar.\n\nMengapa opsi lain salah?\nB. Mengurutkan menurut frekuensi saja dan mengabaikan pengaruh $\\tau$ pada $\\Delta f$.\n\nC. Menempatkan transisi 1 tertinggi, padahal umurnya hanya 5 ns sehingga garisnya sangat lebar.\n\nD. Menempatkan transisi 3 di atas transisi 2. Frekuensi 3 memang lebih tinggi, tetapi $\\tau$ transisi 2 jauh lebih panjang sehingga $Q$-nya lebih besar.\n\nE. Menempatkan transisi 3 terendah, padahal $\\tau$ 20 s membuat $Q$-nya jauh di atas transisi 1."
+    },
+    {
+      "no": 5,
+      "kunci": "D",
+      "bahas": "Langkah 1 — Memahami pertanyaan:\nSoal meminta evaluasi pengganti Cs-133 dengan Cs-137 yang sifat kimianya sama.\n\nLangkah 2 — Menemukan bukti:\nAlinea 2: tingkat hiperhalus bergantung pada sifat inti dan berbeda antarisotop, serta Cs-133 satu-satunya isotop cesium yang stabil.\n\nLangkah 3 — Menganalisis:\nKesamaan sifat kimia berasal dari konfigurasi elektron yang sama, tetapi frekuensi hiperhalus ditentukan oleh inti, jadi berbeda. Cs-137 juga meluruh menjadi barium, sehingga atom acuan berubah menjadi unsur lain dan sampel tidak stabil sebagai acuan.\n\nLangkah 4 — Menentukan jawaban:\nJawaban D benar.\n\nMengapa opsi lain salah?\nA. Isotop memiliki jumlah proton dan elektron sama. Perbedaannya hanya pada neutron, sehingga elektron valensinya tidak bertambah.\n\nB. Sifat kimia identik, tetapi frekuensi hiperhalus bergantung pada sifat inti sehingga berbeda.\n\nC. Isotop berperilaku kimia hampir sama, jadi Cs-137 tidak dilarang karena sifat kimia.\n\nE. Tidak ada dasar dalam teks. Radioaktivitas tidak menghalangi penyerapan foton gelombang mikro. Masalahnya ada pada frekuensi yang berbeda dan peluruhan menjadi unsur lain."
+    }
+  ]
+}
